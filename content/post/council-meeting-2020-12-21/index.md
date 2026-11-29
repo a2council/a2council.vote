@@ -53,14 +53,14 @@ Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=10284&GI
 2. [Kitty Kahn](https://www.youtube.com/watch?v=-mH0rCiwGls&t=6201s) (1m 24s)
 3. [Kathy Boris](https://www.youtube.com/watch?v=-mH0rCiwGls&t=6304s) (2m 48s)
 4. [Joseph Spaulding](https://www.youtube.com/watch?v=-mH0rCiwGls&t=6492s) (0m 41s)
-5. [A Ward 4 resident](https://www.youtube.com/watch?v=-mH0rCiwGls&t=6549s) (0m 59s)
+5. [Brandon Dimcheff](https://www.youtube.com/watch?v=-mH0rCiwGls&t=6549s) (0m 59s)
 6. [Eric Sturgis](https://www.youtube.com/watch?v=-mH0rCiwGls&t=6624s) (0m 39s)
-7. [A Ward 2 resident](https://www.youtube.com/watch?v=-mH0rCiwGls&t=6695s) (2m 48s)
+7. [Eric Zechar](https://www.youtube.com/watch?v=-mH0rCiwGls&t=6725s) (1m 21s)
 
 **General Public Comment** ([start](https://www.youtube.com/watch?v=-mH0rCiwGls&t=17255s)):
 1. [Joe Spaulding](https://www.youtube.com/watch?v=-mH0rCiwGls&t=17331s) (2m 52s)
 2. [Ed Vielmetti](https://www.youtube.com/watch?v=-mH0rCiwGls&t=17520s) (1m 05s)
-3. [An unknown speaker](https://www.youtube.com/watch?v=-mH0rCiwGls&t=17612s) (3m 13s)
+3. [Unknown caller (Phone number ending in 936)](https://www.youtube.com/watch?v=-mH0rCiwGls&t=17612s) (3m 13s)
 4. [Ralph McKee](https://www.youtube.com/watch?v=-mH0rCiwGls&t=17821s) (2m 41s)
 5. [Alan Haber](https://www.youtube.com/watch?v=-mH0rCiwGls&t=18008s) (3m 06s)
 6. [Louis Vasquez](https://www.youtube.com/watch?v=-mH0rCiwGls&t=18215s) (2m 41s)

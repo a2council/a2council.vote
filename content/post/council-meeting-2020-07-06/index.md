@@ -53,7 +53,7 @@ Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=10273&GI
 **General Public Comment** ([start](https://www.youtube.com/watch?v=tMj4aLWGHrk&t=19371s)):
 1. [Joe Spalding](https://www.youtube.com/watch?v=tMj4aLWGHrk&t=19455s) (3m 12s)
 2. [Ralph McKee](https://www.youtube.com/watch?v=tMj4aLWGHrk&t=19658s) (1m 31s)
-3. [A caller on behalf of Survivor Speaks](https://www.youtube.com/watch?v=tMj4aLWGHrk&t=19763s) (3m 21s)
+3. [Trische Duckworth](https://www.youtube.com/watch?v=tMj4aLWGHrk&t=19763s) (3m 21s)
 4. [Kelly Vekermet-Smith](https://www.youtube.com/watch?v=tMj4aLWGHrk&t=19979s) (2m 11s)
 
 ### Votes

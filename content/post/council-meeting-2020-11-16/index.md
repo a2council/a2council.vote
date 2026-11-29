@@ -49,10 +49,10 @@ There were no public hearings on the agenda.
 2. [Joe Spaulding](https://www.youtube.com/watch?v=iYpwXjIaGHA&t=13874s) (2m 32s)
 3. [Kai Petainen](https://www.youtube.com/watch?v=iYpwXjIaGHA&t=14040s) (1m 57s)
 4. [Edward Vielmetti](https://www.youtube.com/watch?v=iYpwXjIaGHA&t=14182s) (1m 41s)
-5. [Zachary Storey](https://www.youtube.com/watch?v=iYpwXjIaGHA&t=14302s) (2m 13s)
-6. [Alan Haber](https://www.youtube.com/watch?v=iYpwXjIaGHA&t=14438s) (1m 18s)
-7. [Michelle Hughes](https://www.youtube.com/watch?v=iYpwXjIaGHA&t=14696s) (2m 45s)
-8. [Eric Sturgis](https://www.youtube.com/watch?v=iYpwXjIaGHA&t=14532s) (2m 25s)
+5. [Zachary Storey](https://www.youtube.com/watch?v=iYpwXjIaGHA&t=14302s) (3m 34s)
+6. [Alan Haber](https://www.youtube.com/watch?v=iYpwXjIaGHA&t=14537s) (2m 20s)
+7. [Michelle Hughes](https://www.youtube.com/watch?v=iYpwXjIaGHA&t=14703s) (0m 48s)
+8. [Eric Sturgis](https://www.youtube.com/watch?v=iYpwXjIaGHA&t=14772s) (1m 02s)
 
 ### Votes
 

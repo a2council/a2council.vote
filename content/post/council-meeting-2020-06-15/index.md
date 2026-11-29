@@ -47,7 +47,7 @@ Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=10272&GI
 ### Public Hearings ([start](https://www.youtube.com/watch?v=W7MYnU_P1lI&t=8460s))
 
 **[`PH-1`](https://a2gov.legistar.com/LegislationDetail.aspx?ID=4425212&GUID=FFB857B5-6845-4EFE-A4AE-8A98920F210D&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1&Options=&Search=): Resolution No. 4 - Confirming the Proposed Jackson Avenue Sidewalk Gap Project Special Assessment, District #61 (8 Votes Required)** ([start](https://www.youtube.com/watch?v=W7MYnU_P1lI&t=8504s)):
-1. [A homeowner on Traver Rd.](https://www.youtube.com/watch?v=W7MYnU_P1lI&t=8633s) (3m 16s)
+1. [Joe Lin](https://www.youtube.com/watch?v=W7MYnU_P1lI&t=8633s) (3m 16s)
 2. [Julie Lin](https://www.youtube.com/watch?v=W7MYnU_P1lI&t=8831s) (3m 01s)
 3. [Syaufu Ma](https://www.youtube.com/watch?v=W7MYnU_P1lI&t=9032s) (1m 53s)
 4. [Chingchi Chen](https://www.youtube.com/watch?v=W7MYnU_P1lI&t=9163s) (0m 50s)

@@ -55,7 +55,7 @@ Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=10333&GI
 1. [Robert George](https://www.youtube.com/watch?v=I41qLaGskBQ&t=4955s) (3m 01s)
 
 **General Public Comment** ([start](https://www.youtube.com/watch?v=I41qLaGskBQ&t=17507s)):
-1. [An unknown speaker](https://www.youtube.com/watch?v=I41qLaGskBQ&t=17586s) (2m 47s)
+1. [Kevin Grakowski](https://www.youtube.com/watch?v=I41qLaGskBQ&t=17586s) (2m 47s)
 2. [Joe Spaulding](https://www.youtube.com/watch?v=I41qLaGskBQ&t=17771s) (2m 16s)
 3. [Crystal Dupree](https://www.youtube.com/watch?v=I41qLaGskBQ&t=17928s) (2m 29s)
 4. [Zachary Storrey](https://www.youtube.com/watch?v=I41qLaGskBQ&t=18097s) (2m 27s)

@@ -62,7 +62,7 @@ Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=10270&GI
 1. [Syu-fa Ma](https://www.youtube.com/watch?v=pCg1z_swAu4&t=10152s) (3m 11s)
 2. [Melanie Cameron](https://www.youtube.com/watch?v=pCg1z_swAu4&t=10353s) (2m 53s)
 3. [Gary Abdirashid](https://www.youtube.com/watch?v=pCg1z_swAu4&t=10535s) (1m 24s)
-4. [A resident](https://www.youtube.com/watch?v=pCg1z_swAu4&t=10636s) (2m 48s)
+4. [Gary Abdirashid](https://www.youtube.com/watch?v=pCg1z_swAu4&t=10636s) (2m 48s)
 
 **General Public Comment** ([start](https://www.youtube.com/watch?v=pCg1z_swAu4&t=27598s)):
 1. [Erica Briggs, candidate for 5th Ward City Council](https://www.youtube.com/watch?v=pCg1z_swAu4&t=27664s) (1m 32s)

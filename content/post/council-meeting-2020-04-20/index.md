@@ -32,15 +32,15 @@ Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=10268&GI
 
 ### Public Comment
 
-**Public Commentary (Reserved Time)** ([start](https://www.youtube.com/watch?v=uEX-5vZeJYg&t=427s)):
-1. [Ralph McKee](https://www.youtube.com/watch?v=uEX-5vZeJYg&t=5137s) (3m 14s) (*Resolution Adopting the Living A2Zero Ann Arbor Carbon Neutrality Plan (CA-10)*)
-2. [Jan Wright](https://www.youtube.com/watch?v=uEX-5vZeJYg&t=5348s) (2m 13s) (*Resolution Adopting the Living A2Zero Ann Arbor Carbon Neutrality Plan (CA-10)*)
-3. [Kris Olsson](https://www.youtube.com/watch?v=uEX-5vZeJYg&t=5677s) (2m 30s) (*Resolution Adopting the Living A2Zero Ann Arbor Carbon Neutrality Plan (CA-10)*)
+**Public Commentary (Reserved Time)** ([start](https://www.youtube.com/watch?v=uEX-5vZeJYg&t=5120s)):
+1. [Ralph McKee](https://www.youtube.com/watch?v=uEX-5vZeJYg&t=5680s) (2m 27s) (*Resolution Adopting the Living A2Zero Ann Arbor Carbon Neutrality Plan (CA-10)*)
+2. [Jan Wright](https://www.youtube.com/watch?v=uEX-5vZeJYg&t=5146s) (2m 56s) (*Resolution Adopting the Living A2Zero Ann Arbor Carbon Neutrality Plan (CA-10)*)
+3. [Kris Olsson](https://www.youtube.com/watch?v=uEX-5vZeJYg&t=5348s) (2m 14s) (*Resolution Adopting the Living A2Zero Ann Arbor Carbon Neutrality Plan (CA-10)*)
 4. [Evan Redmond](https://www.youtube.com/watch?v=uEX-5vZeJYg&t=5494s) (2m 57s) (*Resolution Adopting the Living A2Zero Ann Arbor Carbon Neutrality Plan (CA-10)*)
 5. [Ken Garber](https://www.youtube.com/watch?v=uEX-5vZeJYg&t=5838s) (3m 05s) (*Resolution Adopting the Living A2Zero Ann Arbor Carbon Neutrality Plan (CA-10)*)
 6. [Ginny Rogers](https://www.youtube.com/watch?v=uEX-5vZeJYg&t=6042s) (2m 39s) (*Resolution Adopting the Living A2Zero Ann Arbor Carbon Neutrality Plan (CA-10)*)
 7. Jan Vogel (*Carbon Neutrality Budget (CA-10)*) (not present)
-8. [Mike Shriberg](https://www.youtube.com/watch?v=uEX-5vZeJYg&t=6859s) (3m 00s) (*Climate Change (CA-10)*)
+8. [Mike Shriberg](https://www.youtube.com/watch?v=uEX-5vZeJYg&t=6222s) (2m 52s) (*Climate Change (CA-10)*)
 9. [Nan Plummer](https://www.youtube.com/watch?v=uEX-5vZeJYg&t=6451s) (2m 49s) (*Resolution regarding 415 W. Washington - Support the Development of Affordable Housing in the City (CA-7)*)
 10. [Tom Stulberg](https://www.youtube.com/watch?v=uEX-5vZeJYg&t=6629s) (3m 07s) (*Resolution regarding 415 W. Washington - Support the Development of Affordable Housing in the City (CA-7)*)
 

@@ -56,9 +56,9 @@ Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=10279&GI
 3. [Alan Haber](https://www.youtube.com/watch?v=UqSqseg0T5g&t=18693s) (2m 27s)
 4. [Jamie Magiera](https://www.youtube.com/watch?v=UqSqseg0T5g&t=18924s) (1m 43s)
 5. [Kitty Kahn](https://www.youtube.com/watch?v=UqSqseg0T5g&t=19030s) (1m 49s)
-6. [A Ward 1 resident](https://www.youtube.com/watch?v=UqSqseg0T5g&t=19157s) (2m 53s)
+6. [Kitty Kahn](https://www.youtube.com/watch?v=UqSqseg0T5g&t=19157s) (2m 53s)
 7. [Eric Sturgis](https://www.youtube.com/watch?v=UqSqseg0T5g&t=19358s) (1m 48s)
-8. [An unknown speaker](https://www.youtube.com/watch?v=UqSqseg0T5g&t=19478s) (1m 48s)
+8. [Unknown caller (Phone number ending in 097)](https://www.youtube.com/watch?v=UqSqseg0T5g&t=19478s) (1m 48s)
 
 ### Votes
 
