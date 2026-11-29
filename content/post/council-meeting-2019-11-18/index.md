@@ -27,25 +27,25 @@ image:
 projects: []
 ---
 
-Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=9404&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1) and the [YouTube video](https://www.youtube.com/watch?v=plUqAJxddlU) of the meeting.
+Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=9404&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1) and the [Internet Archive CTN video](https://archive.org/details/ctnaa-City_Council_Meeting_11-18-19) of the meeting (the original YouTube stream is unavailable).
 
 The agenda includes 1 mayoral appointment(s), 25 consent agenda item(s), 3 public hearing(s), 3 ordinance second reading(s), 1 ordinance first reading(s), and 5 resolution(s).
 
-The meeting opened with 1 introduction(s): Analysis of the Financial Feasibility of Developing Under-Utilized (`INT-1`).
+The meeting opened with 1 introduction(s): [Analysis of the Financial Feasibility of Developing Under-Utilized](https://archive.org/details/ctnaa-City_Council_Meeting_11-18-19?start=525) (`INT-1`).
 
 ### Public Comment
 
-**General Public Comment (Reserved Time)** — 10 speakers:
-1. Rita Mitchell
-2. James D'Amour
-3. Michelle Hughes
-4. Dan Michniewicz
-5. Erica Briggs
-6. Ellen Rowe
-7. Christopher Dick
-8. Sarah Byers
-9. Kurt Sonen
-10. Ed Saunders
+**General Public Comment (Reserved Time)** ([start](https://archive.org/details/ctnaa-City_Council_Meeting_11-18-19?start=3192)) — 10 speakers:
+1. [Rita Mitchell](https://archive.org/details/ctnaa-City_Council_Meeting_11-18-19?start=3224) (3m 21s)
+2. [James D'Amour](https://archive.org/details/ctnaa-City_Council_Meeting_11-18-19?start=3427) (3m 14s)
+3. [Michelle Hughes](https://archive.org/details/ctnaa-City_Council_Meeting_11-18-19?start=3625) (2m 18s)
+4. [Dan Michniewicz](https://archive.org/details/ctnaa-City_Council_Meeting_11-18-19?start=3766) (3m 08s)
+5. [Erica Briggs](https://archive.org/details/ctnaa-City_Council_Meeting_11-18-19?start=3956) (3m 09s)
+6. [Ellen Rowe](https://archive.org/details/ctnaa-City_Council_Meeting_11-18-19?start=4147) (3m 13s)
+7. [Christopher Dick](https://archive.org/details/ctnaa-City_Council_Meeting_11-18-19?start=4345) (2m 54s)
+8. [Sarah Byers](https://archive.org/details/ctnaa-City_Council_Meeting_11-18-19?start=4521) (3m 08s)
+9. [Kurt Sonen](https://archive.org/details/ctnaa-City_Council_Meeting_11-18-19?start=4717) (2m 24s)
+10. [Ed Saunders](https://archive.org/details/ctnaa-City_Council_Meeting_11-18-19?start=4863) (3m 03s)
 
 ### Votes
 
