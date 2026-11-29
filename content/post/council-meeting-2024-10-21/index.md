@@ -35,13 +35,13 @@ The meeting opened with one introduction: an [Ann Arbor Area Transportation Auth
 ### Public Comment
 
 **General Public Comment (Reserved Time)** ([start](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=506s)) — 7 speakers:
-1. [Tom Stulberg](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=521s) (1m 50s)
-2. [Anne Bannister](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=642s) (2m 59s)
-3. [Kathy Griswold](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=833s) (2m 44s)
-4. [Karl Sikkenga](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=1010s) (3m 05s)
-5. [Upasne Kakroo](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=1224s) (2m 10s)
-6. [Kathleen Mozak](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=1363s) (2m 14s)
-7. [Ralph McKee](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=1511s) (3m 09s)
+1. [Tom Stulberg](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=507s) (2m 04s)
+2. [Anne Bannister](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=635s) (3m 06s)
+3. [Kathy Griswold](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=824s) (2m 53s)
+4. [Karl Sikkenga](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=1001s) (3m 14s)
+5. [Upasne Kakroo](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=1221s) (2m 13s)
+6. [Kathleen Mozak](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=1356s) (2m 21s)
+7. [Ralph McKee](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=1505s) (3m 15s)
 
 **Public Hearing (`PH-2`: Brixmor Property Rezoning, 110 Algebe Way)** ([start](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=3532s)) — 3 speakers:
 1. [James D'Amour](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=3554s) (2m 09s)
