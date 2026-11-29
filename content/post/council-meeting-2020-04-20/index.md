@@ -33,10 +33,10 @@ Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=10268&GI
 ### Public Comment
 
 **Public Commentary (Reserved Time)** ([start](https://www.youtube.com/watch?v=uEX-5vZeJYg&t=5120s)):
-1. [Ralph McKee](https://www.youtube.com/watch?v=uEX-5vZeJYg&t=5680s) (2m 27s) (*Resolution Adopting the Living A2Zero Ann Arbor Carbon Neutrality Plan (CA-10)*)
-2. [Jan Wright](https://www.youtube.com/watch?v=uEX-5vZeJYg&t=5146s) (2m 56s) (*Resolution Adopting the Living A2Zero Ann Arbor Carbon Neutrality Plan (CA-10)*)
-3. [Kris Olsson](https://www.youtube.com/watch?v=uEX-5vZeJYg&t=5348s) (2m 14s) (*Resolution Adopting the Living A2Zero Ann Arbor Carbon Neutrality Plan (CA-10)*)
-4. [Evan Redmond](https://www.youtube.com/watch?v=uEX-5vZeJYg&t=5494s) (2m 57s) (*Resolution Adopting the Living A2Zero Ann Arbor Carbon Neutrality Plan (CA-10)*)
+1. [Jan Wright](https://www.youtube.com/watch?v=uEX-5vZeJYg&t=5146s) (2m 56s) (*Resolution Adopting the Living A2Zero Ann Arbor Carbon Neutrality Plan (CA-10)*)
+2. [Kris Olsson](https://www.youtube.com/watch?v=uEX-5vZeJYg&t=5348s) (2m 14s) (*Resolution Adopting the Living A2Zero Ann Arbor Carbon Neutrality Plan (CA-10)*)
+3. [Evan Redmond](https://www.youtube.com/watch?v=uEX-5vZeJYg&t=5494s) (2m 57s) (*Resolution Adopting the Living A2Zero Ann Arbor Carbon Neutrality Plan (CA-10)*)
+4. [Ralph McKee](https://www.youtube.com/watch?v=uEX-5vZeJYg&t=5680s) (2m 27s) (*Resolution Adopting the Living A2Zero Ann Arbor Carbon Neutrality Plan (CA-10)*)
 5. [Ken Garber](https://www.youtube.com/watch?v=uEX-5vZeJYg&t=5838s) (3m 05s) (*Resolution Adopting the Living A2Zero Ann Arbor Carbon Neutrality Plan (CA-10)*)
 6. [Ginny Rogers](https://www.youtube.com/watch?v=uEX-5vZeJYg&t=6042s) (2m 39s) (*Resolution Adopting the Living A2Zero Ann Arbor Carbon Neutrality Plan (CA-10)*)
 7. Jan Vogel (*Carbon Neutrality Budget (CA-10)*) (not present)
