@@ -50,7 +50,7 @@
     <td class="yes">✅️</td>
     {{ else if (findRE "^FALSE$" .) }}
     <td class="no">❌</td>
-    {{ else if (findRE "^absent$" .) }}
+    {{ else if (findRE "(?i)^absent$" .) }}
     <td class="absent">—</td>
     {{ else }}
     <td>{{ . | markdownify | emojify }}</td>

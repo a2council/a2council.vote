@@ -41,8 +41,8 @@ Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=10333&GI
 6. [Heidi Poscher](https://www.youtube.com/watch?v=I41qLaGskBQ&t=1624s) (3m 08s) (*Short Term Rentals Ordinance (C-3)*)
 7. [Lola Adefeso](https://www.youtube.com/watch?v=I41qLaGskBQ&t=1821s) (3m 12s) (*Short Term Rentals Ordinance (C-3)*)
 8. [Ben Ranta](https://www.youtube.com/watch?v=I41qLaGskBQ&t=2021s) (3m 19s) (*Short Term Rentals Ordinance (C-3)*)
-9. [Carol Skala](https://www.youtube.com/watch?v=I41qLaGskBQ&t=2470s) (1m 32s) (*Short Term Rentals Ordinance (C-3)*)
-10. [Dan Ezekiel](https://www.youtube.com/watch?v=I41qLaGskBQ&t=2269s) (3m 14s) (*Resolution to Approve a Services Agreement and Land and Building Lease with Recycle Ann Arbor (RAA) for Materials Recovery Facility (MRF) Transloading, Re-Equipping and Recyclables Processing (10-Year term, with two Potential 3-Year Extensions)*)
+9. [Dan Ezekiel](https://www.youtube.com/watch?v=I41qLaGskBQ&t=2269s) (3m 14s) (*Resolution to Approve a Services Agreement and Land and Building Lease with Recycle Ann Arbor (RAA) for Materials Recovery Facility (MRF) Transloading, Re-Equipping and Recyclables Processing (10-Year term, with two Potential 3-Year Extensions)*)
+10. [Carol Skala](https://www.youtube.com/watch?v=I41qLaGskBQ&t=2470s) (1m 32s) (*Short Term Rentals Ordinance (C-3)*)
 
 ### Public Hearings ([start](https://www.youtube.com/watch?v=I41qLaGskBQ&t=4380s))
 

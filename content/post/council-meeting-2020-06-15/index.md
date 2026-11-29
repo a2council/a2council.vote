@@ -35,10 +35,10 @@ Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=10272&GI
 **Public Commentary (Reserved Time)** ([start](https://www.youtube.com/watch?v=W7MYnU_P1lI&t=4083s)):
 1. [Tom Stulberg](https://www.youtube.com/watch?v=W7MYnU_P1lI&t=4137s) (2m 32s) (*MMG Plymouth Road Mixed Use Rezoning, 3611-3621 Plymouth Road (C-1)*)
 2. [Ralph McKee](https://www.youtube.com/watch?v=W7MYnU_P1lI&t=4305s) (2m 52s) (*MMG Plymouth Road Mixed Use Rezoning, 3611-3621 Plymouth Road (C-1)*)
-3. [Eric Sturgis](https://www.youtube.com/watch?v=W7MYnU_P1lI&t=4670s) (2m 46s) (*Resolution to Request that ICPOC Lead an In-depth, Multi-Stakeholder, and Data-driven Review of Public Safety Services and Provide City Council with Reports and Recommendations (DC-16)*)
-4. [Michelle Hughes](https://www.youtube.com/watch?v=W7MYnU_P1lI&t=4513s) (2m 30s) (*Resolution to Request that ICPOC Lead an In-depth, Multi-Stakeholder, and Data-driven Review of Public Safety Services and Provide City Council with Reports and Recommendations (DC-16)*)
-5. [Glen Nelson](https://www.youtube.com/watch?v=W7MYnU_P1lI&t=5025s) (3m 14s) (*Resolution for Override of Mayor’s Partial Veto of R-20-177*)
-6. [Syaufu Ma](https://www.youtube.com/watch?v=W7MYnU_P1lI&t=4859s) (2m 38s) (*Resolution to Amend the Installments and Amounts of the Special Assessment Roll for Districts 55, 56, 57, and 60 (CA-7)*)
+3. [Michelle Hughes](https://www.youtube.com/watch?v=W7MYnU_P1lI&t=4513s) (2m 30s) (*Resolution to Request that ICPOC Lead an In-depth, Multi-Stakeholder, and Data-driven Review of Public Safety Services and Provide City Council with Reports and Recommendations (DC-16)*)
+4. [Eric Sturgis](https://www.youtube.com/watch?v=W7MYnU_P1lI&t=4670s) (2m 46s) (*Resolution to Request that ICPOC Lead an In-depth, Multi-Stakeholder, and Data-driven Review of Public Safety Services and Provide City Council with Reports and Recommendations (DC-16)*)
+5. [Syaufu Ma](https://www.youtube.com/watch?v=W7MYnU_P1lI&t=4859s) (2m 38s) (*Resolution to Amend the Installments and Amounts of the Special Assessment Roll for Districts 55, 56, 57, and 60 (CA-7)*)
+6. [Glen Nelson](https://www.youtube.com/watch?v=W7MYnU_P1lI&t=5025s) (3m 14s) (*Resolution for Override of Mayor’s Partial Veto of R-20-177*)
 7. [Joe Lin](https://www.youtube.com/watch?v=W7MYnU_P1lI&t=5231s) (2m 03s) (*Motions to Waive Council Rules (2/3 Vote) and Reconsider the May 4, 2020 Approval of Resolution 4 - Special Assessment Roll for Nixon and Traver Special Assessment District No. 56 (DC-7)*)
 8. [Marin Klumpner](https://www.youtube.com/watch?v=W7MYnU_P1lI&t=5449s) (0m 51s) (*Motions to Waive Council Rules (2/3 Vote) and Reconsider the May 4, 2020 Approval of Resolution 4 - Special Assessment Roll for Nixon and Traver Special Assessment District No. 56 (DC-7)*)
 9. [Keith Hampton](https://www.youtube.com/watch?v=W7MYnU_P1lI&t=5515s) (1m 24s) (*Motions to Waive Council Rules (2/3 Vote) and Reconsider the May 4, 2020 Approval of Resolution 4 - Special Assessment Roll for Nixon and Traver Special Assessment District No. 56 (DC-7) & Resolution to Amend the Installments and Amounts of the Special Assessment Roll for Districts 55, 56, 57, and 60 (CA-7)*)
@@ -51,9 +51,9 @@ Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=10272&GI
 2. [Julie Lin](https://www.youtube.com/watch?v=W7MYnU_P1lI&t=8831s) (3m 01s)
 3. [Syaufu Ma](https://www.youtube.com/watch?v=W7MYnU_P1lI&t=9032s) (1m 53s)
 4. [Chingchi Chen](https://www.youtube.com/watch?v=W7MYnU_P1lI&t=9163s) (0m 50s)
-5. [Melanie Cameron](https://www.youtube.com/watch?v=W7MYnU_P1lI&t=9303s) (2m 39s)
-6. [Gary Abdirashid](https://www.youtube.com/watch?v=W7MYnU_P1lI&t=9474s) (3m 08s)
-7. [Anna Foster](https://www.youtube.com/watch?v=W7MYnU_P1lI&t=9236s) (1m 04s)
+5. [Anna Foster](https://www.youtube.com/watch?v=W7MYnU_P1lI&t=9236s) (1m 04s)
+6. [Melanie Cameron](https://www.youtube.com/watch?v=W7MYnU_P1lI&t=9303s) (2m 39s)
+7. [Gary Abdirashid](https://www.youtube.com/watch?v=W7MYnU_P1lI&t=9474s) (3m 08s)
 
 **General Public Comment** ([start](https://www.youtube.com/watch?v=W7MYnU_P1lI&t=25951s)):
 1. Jamie Magiera
