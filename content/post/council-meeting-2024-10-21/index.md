@@ -43,10 +43,14 @@ The meeting opened with one introduction: an [Ann Arbor Area Transportation Auth
 6. [Kathleen Mozak](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=1356s) (2m 21s)
 7. [Ralph McKee](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=1505s) (3m 15s)
 
+**Public Hearing (`PH-1`: Loo Property Rezoning, 444 Huntington Place)** ([start](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=3477s)) — 0 speakers.
+
 **Public Hearing (`PH-2`: Brixmor Property Rezoning, 110 Algebe Way)** ([start](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=3532s)) — 3 speakers:
 1. [James D'Amour](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=3546s) (2m 17s)
 2. [Michelle Hughes](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=3699s) (1m 10s)
 3. [Adam Goodman](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=3789s) (1m 09s)
+
+**Public Hearing (`PH-3`: Chapter 9 City Seal and Flag Ordinance)** ([start](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=3904s)) — 0 speakers.
 
 **Public Hearing (`PH-4`: Chapter 112 Non-Discrimination Ordinance)** ([start](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=3956s)) — 2 speakers:
 1. [Ian Robinson](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=3961s) (2m 04s)
