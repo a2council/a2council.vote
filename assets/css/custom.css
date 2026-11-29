@@ -47,7 +47,13 @@ article > main > .container.prose .max-w-prose {
 
 .voting-chart-wrapper {
   max-width: 100%;
-  overflow-x: auto;
+  max-height: calc(100vh - var(--navbar-height, 4rem) - 2rem);
+  overflow: auto;
+}
+
+.voting-chart-wrapper:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
 }
 
 table.voting-chart {

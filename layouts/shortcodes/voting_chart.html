@@ -13,11 +13,12 @@
 {{ else }}
   {{ $res = $.Page.Resources.GetMatch $src }}
 {{ end }}
-{{ $rows := $res | transform.Unmarshal (dict "delimiter" $delimiter) }}
+{{ with $res }}
+{{ $rows := . | transform.Unmarshal (dict "delimiter" $delimiter) }}
 
 {{ $youtubeID := $.Page.Params.youtube_id }}
 
-<div class="voting-chart-wrapper">
+<div class="voting-chart-wrapper" role="region" aria-label="Voting chart" tabindex="0">
 <table class="table table-bordered voting-chart">
   {{ $rawHeader := index $rows 0 }}
   {{ $hasTimestamp := eq (index $rawHeader 4) "timestamp" }}
@@ -54,7 +55,7 @@
     <td class="yes">✅️</td>
     {{ else if (findRE "^FALSE$" .) }}
     <td class="no">❌</td>
-    {{ else if (findRE "^absent$" .) }}
+    {{ else if (findRE "(?i)^absent$" .) }}
     <td class="absent">—</td>
     {{ else }}
     <td>{{ . | markdownify | emojify }}</td>
@@ -67,3 +68,4 @@
   {{ end }}
 </table>
 </div>
+{{ end }}

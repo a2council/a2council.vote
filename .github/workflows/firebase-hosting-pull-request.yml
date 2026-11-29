@@ -24,6 +24,7 @@ jobs:
           hugo-version: '0.170.1'
           extended: true
       - run: hugo --gc --minify --buildFuture --buildDrafts
+      - run: npx --no-install pagefind --site public
       - uses: FirebaseExtended/action-hosting-deploy@v0
         with:
           repoToken: '${{ secrets.GITHUB_TOKEN }}'
