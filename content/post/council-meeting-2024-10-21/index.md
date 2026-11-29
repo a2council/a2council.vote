@@ -44,16 +44,16 @@ The meeting opened with one introduction: an [Ann Arbor Area Transportation Auth
 7. [Ralph McKee](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=1505s) (3m 15s)
 
 **Public Hearing (`PH-2`: Brixmor Property Rezoning, 110 Algebe Way)** ([start](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=3532s)) — 3 speakers:
-1. [James D'Amour](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=3554s) (2m 09s)
-2. [Michelle Hughes](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=3711s) (0m 54s)
-3. [Adam Goodman](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=3797s) (1m 01s)
+1. [James D'Amour](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=3546s) (2m 17s)
+2. [Michelle Hughes](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=3699s) (1m 10s)
+3. [Adam Goodman](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=3789s) (1m 09s)
 
 **Public Hearing (`PH-4`: Chapter 112 Non-Discrimination Ordinance)** ([start](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=3956s)) — 2 speakers:
-1. [Ian Robinson](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=3963s) (2m 02s)
-2. [Zachary Damon](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=4102s) (1m 14s)
+1. [Ian Robinson](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=3961s) (2m 04s)
+2. [Zachary Damon](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=4093s) (1m 23s)
 
 **Public Hearing (`PH-5`: Code Violation Citations & Energy/Water Benchmarking)** ([start](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=4234s)) — 1 speaker:
-1. [Ken Garber](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=4245s) (2m 38s)
+1. [Ken Garber](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=4243s) (2m 40s)
 
 ### Votes
 
