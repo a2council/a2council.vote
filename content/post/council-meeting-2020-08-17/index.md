@@ -52,7 +52,7 @@ Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=10276&GI
 
 **General Public Comment** ([start](https://www.youtube.com/watch?v=JKKrh0L-qpw&t=12098s)):
 1. [Frances Mills](https://www.youtube.com/watch?v=JKKrh0L-qpw&t=12367s) (1m 59s)
-2. [An Attorney from Dickinson Wright](https://www.youtube.com/watch?v=JKKrh0L-qpw&t=12514s) (3m 34s)
+2. [Mark Heusel](https://www.youtube.com/watch?v=JKKrh0L-qpw&t=12514s) (3m 34s)
 3. [Henry McConnell](https://www.youtube.com/watch?v=JKKrh0L-qpw&t=12790s) (3m 00s)
 
 ### Votes

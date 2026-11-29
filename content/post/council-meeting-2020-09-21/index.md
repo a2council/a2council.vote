@@ -33,16 +33,16 @@ Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=10278&GI
 ### Public Comment
 
 **Public Commentary (Reserved Time)** ([start](https://www.youtube.com/watch?v=IvNEdVWCwrk&t=549s)):
-1. [Charles Ream](https://www.youtube.com/watch?v=IvNEdVWCwrk&t=1959s) (2m 56s) (*Resolution Declaring that the Investigation and Arrest of Individuals Involved with Entheogenic Plants, Including Those Scheduled at State and Federal Levels, be the Lowest Priority for the City of Ann Arbor – DC-2*)
+1. [Charles Ream](https://www.youtube.com/watch?v=IvNEdVWCwrk&t=2163s) (2m 47s) (*Resolution Declaring that the Investigation and Arrest of Individuals Involved with Entheogenic Plants, Including Those Scheduled at State and Federal Levels, be the Lowest Priority for the City of Ann Arbor – DC-2*)
 2. [Jon Dean](https://www.youtube.com/watch?v=IvNEdVWCwrk&t=2352s) (2m 55s) (*Resolution Declaring that the Investigation and Arrest of Individuals Involved with Entheogenic Plants, Including Those Scheduled at State and Federal Levels, be the Lowest Priority for the City of Ann Arbor – DC-2*)
 3. [Nicolas Glynos](https://www.youtube.com/watch?v=IvNEdVWCwrk&t=790s) (2m 14s) (*Resolution Declaring that the Investigation and Arrest of Individuals Involved with Entheogenic Plants, Including Those Scheduled at State and Federal Levels, be the Lowest Priority for the City of Ann Arbor – DC-2*)
 4. [Julia Barron](https://www.youtube.com/watch?v=IvNEdVWCwrk&t=1024s) (2m 14s) (*Resolution Declaring that the Investigation and Arrest of Individuals Involved with Entheogenic Plants, Including Those Scheduled at State and Federal Levels, be the Lowest Priority for the City of Ann Arbor – DC-2*)
 5. [Taryn Schiff](https://www.youtube.com/watch?v=IvNEdVWCwrk&t=1203s) (2m 27s) (*Resolution Declaring that the Investigation and Arrest of Individuals Involved with Entheogenic Plants, Including Those Scheduled at State and Federal Levels, be the Lowest Priority for the City of Ann Arbor – DC-2*)
-6. [Jess Williams](https://www.youtube.com/watch?v=IvNEdVWCwrk&t=2163s) (2m 48s) (*Resolution Declaring that the Investigation and Arrest of Individuals Involved with Entheogenic Plants, Including Those Scheduled at State and Federal Levels, be the Lowest Priority for the City of Ann Arbor – DC-2*)
+6. [Jess Williams](https://www.youtube.com/watch?v=IvNEdVWCwrk&t=2562s) (2m 30s) (*Resolution Declaring that the Investigation and Arrest of Individuals Involved with Entheogenic Plants, Including Those Scheduled at State and Federal Levels, be the Lowest Priority for the City of Ann Arbor – DC-2*)
 7. [Diana Quinn](https://www.youtube.com/watch?v=IvNEdVWCwrk&t=1405s) (2m 54s) (*Resolution Declaring that the Investigation and Arrest of Individuals Involved with Entheogenic Plants, Including Those Scheduled at State and Federal Levels, be the Lowest Priority for the City of Ann Arbor – DC-2*)
 8. [Larry Norris](https://www.youtube.com/watch?v=IvNEdVWCwrk&t=1596s) (2m 59s) (*Resolution Declaring that the Investigation and Arrest of Individuals Involved with Entheogenic Plants, Including Those Scheduled at State and Federal Levels, be the Lowest Priority for the City of Ann Arbor – DC-2*)
 9. [Michelle Hughes](https://www.youtube.com/watch?v=IvNEdVWCwrk&t=1794s) (2m 31s) (*Resolution to End the Healthy Streets Initiative Outside of Downtown – DC-7*)
-10. [Megan Brovan](https://www.youtube.com/watch?v=IvNEdVWCwrk&t=2562s) (2m 30s) (*Resolution to End the Healthy Streets Initiative Outside of Downtown – DC-7*)
+10. [Megan Brovan](https://www.youtube.com/watch?v=IvNEdVWCwrk&t=1959s) (2m 53s) (*Resolution to End the Healthy Streets Initiative Outside of Downtown – DC-7*)
 
 ### Public Hearings ([start](https://www.youtube.com/watch?v=IvNEdVWCwrk&t=4842s))
 
@@ -57,7 +57,7 @@ Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=10278&GI
 1. [Joe Spaulding, a California resident](https://www.youtube.com/watch?v=IvNEdVWCwrk&t=17748s) (3m 26s)
 2. [Zachary Storey](https://www.youtube.com/watch?v=IvNEdVWCwrk&t=17970s) (3m 14s)
 3. [Eric Sturgis](https://www.youtube.com/watch?v=IvNEdVWCwrk&t=18195s) (2m 42s)
-4. [A Ward One resident](https://www.youtube.com/watch?v=IvNEdVWCwrk&t=18385s) (2m 55s)
+4. [Cathy Strachan](https://www.youtube.com/watch?v=IvNEdVWCwrk&t=18385s) (2m 55s)
 5. [Michelle Hughes](https://www.youtube.com/watch?v=IvNEdVWCwrk&t=18574s) (1m 48s)
 6. [Ben Cunningham, a Ward Four resident](https://www.youtube.com/watch?v=IvNEdVWCwrk&t=18707s) (2m 38s)
 
