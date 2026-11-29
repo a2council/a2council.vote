@@ -10,9 +10,6 @@ affiliations:
   - name: Ann Arbor City Council
     url: https://www.a2gov.org/departments/city-council/pages/home.aspx
 links:
-  - icon: at-symbol
-    url: mailto:brandon@dimcheff.com
-    label: Email
   - icon: brands/bluesky
     url: https://bsky.app/profile/a2councilbot.bsky.social
     label: Bluesky
