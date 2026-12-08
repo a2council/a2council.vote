@@ -7,13 +7,18 @@
 {{ $caption := .Get "caption" }}
 
 {{ $is_remote := strings.HasPrefix $src "http" }}
-{{ if not $is_remote }}
-{{ $src = path.Join "content" $.Page.File.Dir $src }}
+{{ $res := "" }}
+{{ if $is_remote }}
+  {{ $res = resources.GetRemote $src }}
+{{ else }}
+  {{ $res = $.Page.Resources.GetMatch $src }}
 {{ end }}
-{{ $rows := getCSV $delimiter $src }}
+{{ with $res }}
+{{ $rows := . | transform.Unmarshal (dict "delimiter" $delimiter) }}
 
 {{ $youtubeID := $.Page.Params.youtube_id }}
 
+<div class="voting-chart-wrapper" role="region" aria-label="Voting chart" tabindex="0">
 <table class="table table-bordered voting-chart">
   {{ $rawHeader := index $rows 0 }}
   {{ $hasTimestamp := eq (index $rawHeader 4) "timestamp" }}
@@ -21,7 +26,7 @@
   {{ $headerRow := slice (index $rawHeader 3) | append (after $colStart $rawHeader) }}
   {{ $rows = after 1 $rows }}
   <thead>
-    <tr> {{ range $headerRow }} <th>{{ . | markdownify | emojify }}</th> {{ end }} </tr>
+    <tr> {{ range $headerRow }} <th>{{ . | replaceRE ` \(Ward ` `<br>(Ward ` | safeHTML }}</th> {{ end }} </tr>
   </thead>
   {{ range $rows }}
   {{ $class := index . 1 }}
@@ -50,7 +55,7 @@
     <td class="yes">✅️</td>
     {{ else if (findRE "^FALSE$" .) }}
     <td class="no">❌</td>
-    {{ else if (findRE "^absent$" .) }}
+    {{ else if (findRE "(?i)^absent$" .) }}
     <td class="absent">—</td>
     {{ else }}
     <td>{{ . | markdownify | emojify }}</td>
@@ -62,3 +67,5 @@
   <caption>{{ $caption | markdownify | emojify }}</caption>
   {{ end }}
 </table>
+</div>
+{{ end }}
