@@ -37,6 +37,13 @@ article > main {
   max-width: none !important;
 }
 
+/* Tailwind typography wraps inline code in literal backticks. HugoBlox's own
+   override loses to it on cascade layer order (HugoBlox/kit#3168). */
+.prose code::before,
+.prose code::after {
+  content: none;
+}
+
 article > main > .container.prose,
 article > main > .container.prose .max-w-prose {
   max-width: none !important;
