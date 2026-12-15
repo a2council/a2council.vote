@@ -58,6 +58,12 @@ taxonomies:
   author: authors
 markup:
   _merge: deep
+  goldmark:
+    extensions:
+      # The theme treats $...$ as inline math, which mangles text and links
+      # between two dollar amounts.
+      passthrough:
+        enable: false
 related:
   threshold: 80
   includeNewer: true
