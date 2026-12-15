@@ -68,4 +68,6 @@
   {{ end }}
 </table>
 </div>
+{{ else }}
+  {{ errorf "voting_chart: could not load %q: %s" $src .Position }}
 {{ end }}
