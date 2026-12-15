@@ -1,5 +1,5 @@
 ---
-title: "Home"
+title: a2council.vote
 type: landing
 
 sections:
