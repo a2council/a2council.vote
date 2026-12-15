@@ -1,5 +1,3 @@
-@import "tailwindcss";
-
 body {
   background-color: rgb(247, 250, 252);
 }
@@ -56,6 +54,11 @@ article > main > .container.prose .max-w-prose {
   max-width: 100%;
   max-height: calc(100vh - var(--navbar-height, 4rem) - 2rem);
   overflow: auto;
+
+  @media print {
+    max-height: none;
+    overflow: visible;
+  }
 }
 
 .voting-chart-wrapper:focus-visible {
@@ -80,6 +83,15 @@ table.voting-chart {
     position: sticky;
     top: 0;
     z-index: 20;
+
+    @media print {
+      position: static;
+    }
+  }
+
+  thead tr,
+  tbody tr {
+    background-color: #fff;
   }
 
   th:not(:first-child) {
@@ -92,14 +104,26 @@ table.voting-chart {
   th:first-child,
   td:first-child {
     min-width: 220px;
+
+    /* Keep the agenda item visible while scrolling sideways through votes. */
+    @media (max-width: 801px) {
+      min-width: 150px;
+      position: sticky;
+      left: 0;
+      z-index: 10;
+      background-color: inherit;
+    }
   }
 
   th:not(:first-child),
   td:not(:first-child) {
-    width: 5.75rem;
-    min-width: 5.75rem;
-    max-width: 5.75rem;
     text-align: center;
+
+    @media (min-width: 802px) {
+      width: 5.75rem;
+      min-width: 5.75rem;
+      max-width: 5.75rem;
+    }
   }
 
   tr.pass {
@@ -134,11 +158,18 @@ table.voting-chart {
   td {
     border-color: #3a4252;
   }
-  thead {
+  thead,
+  thead tr {
     background-color: #292b32;
   }
-  td {
+  tbody tr {
+    background-color: rgb(31, 39, 51);
+  }
+  td:not(:first-child) {
     background-color: transparent !important;
+  }
+  td:first-child {
+    background-color: inherit !important;
   }
   tr.pass {
     background-color: rgb(5, 83, 5);
