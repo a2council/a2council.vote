@@ -55,6 +55,13 @@ article > main > .container.prose .max-w-prose {
   max-height: calc(100vh - var(--navbar-height, 4rem) - 2rem);
   overflow: auto;
 
+  /* Run edge to edge on phones by cancelling the side padding on main. */
+  @media screen and (max-width: 801px) {
+    max-width: none;
+    margin-left: -2rem;
+    margin-right: -2rem;
+  }
+
   @media print {
     max-height: none;
     overflow: visible;
