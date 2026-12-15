@@ -83,6 +83,12 @@ security:
       - '^node$'
       - '^postcss$'
       - '^tailwindcss$'
+  node:
+    permissions:
+      # Only what Tailwind reads (Hugo adds assets/ and node_modules/ itself).
+      # The default, the whole project, fails in the Nix dev shell because
+      # .devenv/ and .direnv/ contain symlinks into /nix/store.
+      allowRead: [assets, content, layouts, hugo_stats.json]
 sitemap:
   _merge: deep
 minify:
