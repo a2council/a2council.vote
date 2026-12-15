@@ -4,7 +4,9 @@ hugoblox:
   identity:
     name: "a2council.vote"
     organization: "a2council.vote contributors"
-    type: organization
+    # "person" makes the theme link the author card to the homepage. Any other
+    # type links it to /authors/admin/, which doesn't exist.
+    type: person
     description: "Ann Arbor City Council Voting Charts Project"
 
   theme:
