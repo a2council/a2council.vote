@@ -7,7 +7,7 @@ Welcome to the a2council voting charts project! To see it in action, go to [a2co
 1. Start a new branch off of `main`.
 1. Copy the most recent meeting folder (it's easier than starting from scratch).
 1. Modify the copy to be appropriate for the meeting: Update dates, look at the agenda and see if there's anything that is likely to be interesting or provoke discussion, clear out the csv. Important: adjust the dates in the yaml front matter to be correct for the meeting.
-1. Push the branch and check the temporary url to make sure it looks good. You can also run it locally with `hugo serve -D -F`.
+1. Push the branch and check the temporary url to make sure it looks good. You can also run it locally: run `npm ci` once to install Tailwind, then `hugo serve -D -F`. This needs Node and extended Hugo 0.158.0 or later; the flake's dev shell provides both.
 
 Advice: merge this to main once the meeting preview is reasonable, so that we have a url we can tweet out with a brief description of the meeting.
 

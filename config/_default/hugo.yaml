@@ -1,0 +1,95 @@
+title: a2council.vote
+baseURL: 'https://a2council.vote/'
+
+cascade:
+  - target:
+      path: /post/**
+      kind: page
+    pager: true
+    editable: true
+    show_date: true
+    reading_time: false
+    commentable: false
+    show_related: true
+    show_breadcrumb: true
+    share: true
+    header:
+      navbar:
+        enable: true
+
+defaultContentLanguage: en
+hasCJKLanguage: false
+defaultContentLanguageInSubdir: false
+removePathAccents: true
+
+build:
+  writeStats: true
+enableGitInfo: true
+summaryLength: 30
+pagination:
+  pagerSize: 10
+enableEmoji: true
+enableRobotsTXT: true
+footnotereturnlinkcontents: <sup>^</sup>
+ignoreFiles: [.ipynb$, .ipynb_checkpoints$, .Rmd$, .Rmarkdown$, _cache$]
+permalinks:
+  authors: '/author/:slug/'
+  tags: '/tag/:slug/'
+  categories: '/category/:slug/'
+disableAliases: true
+outputs:
+  home: [HTML, RSS, JSON, WebAppManifest]
+  section: [HTML, RSS]
+imaging:
+  resampleFilter: lanczos
+  anchor: smart
+  jpeg:
+    quality: 75
+  webp:
+    quality: 75
+    hint: picture
+  avif:
+    quality: 75
+    hint: picture
+timeout: 600000
+taxonomies:
+  tag: tags
+  category: categories
+  author: authors
+markup:
+  _merge: deep
+  goldmark:
+    extensions:
+      # The theme treats $...$ as inline math, which mangles text and links
+      # between two dollar amounts.
+      passthrough:
+        enable: false
+related:
+  threshold: 80
+  includeNewer: true
+  toLower: true
+  indices:
+    - name: tags
+      weight: 100
+    - name: categories
+      weight: 70
+security:
+  _merge: deep
+  exec:
+    allow:
+      - '^(dart-)?sass$'
+      - '^go$'
+      - '^git$'
+      - '^node$'
+      - '^postcss$'
+      - '^tailwindcss$'
+  node:
+    permissions:
+      # Only what Tailwind reads (Hugo adds assets/ and node_modules/ itself).
+      # The default, the whole project, fails in the Nix dev shell because
+      # .devenv/ and .direnv/ contain symlinks into /nix/store.
+      allowRead: [assets, content, layouts, hugo_stats.json]
+sitemap:
+  _merge: deep
+minify:
+  _merge: deep
