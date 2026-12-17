@@ -39,7 +39,7 @@ The meeting opened with 2 introduction(s): [City Administrator’s Presentation 
 **General Public Comment (Reserved Time)** ([start](https://www.youtube.com/watch?v=lopkSrIOyCs&t=5088s)) — 6 speakers:
 1. [Alan Haber](https://www.youtube.com/watch?v=lopkSrIOyCs&t=5127s) (3m 12s)
 2. [Barry Lonik](https://www.youtube.com/watch?v=lopkSrIOyCs&t=5323s) (1m 14s)
-3. [Glen Nelson](https://www.youtube.com/watch?v=lopkSrIOyCs&t=5401s) (3m 10s)
+3. [Glenn Nelson](https://www.youtube.com/watch?v=lopkSrIOyCs&t=5401s) (3m 10s)
 4. [Elizabeth Brooks](https://www.youtube.com/watch?v=lopkSrIOyCs&t=5592s) (2m 39s)
 5. [Fadwa Ashur](https://www.youtube.com/watch?v=lopkSrIOyCs&t=5754s) (3m 35s)
 6. [Frank Speek](https://www.youtube.com/watch?v=lopkSrIOyCs&t=6003s) (1m 47s)

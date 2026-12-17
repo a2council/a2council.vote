@@ -37,7 +37,7 @@ The meeting opened with 2 introduction(s): [Student Advisory Council (SAC) Repor
 ### Public Comment
 
 **General Public Comment (Reserved Time)** ([start](https://www.youtube.com/watch?v=wf3XzUiiwKo&t=968s)) — 10 speakers:
-1. [Devin O'Tool](https://www.youtube.com/watch?v=wf3XzUiiwKo&t=968s) (1m 39s)
+1. [Devon O'Toole](https://www.youtube.com/watch?v=wf3XzUiiwKo&t=968s) (1m 39s)
 2. [Ruby Schneider](https://www.youtube.com/watch?v=wf3XzUiiwKo&t=1072s) (2m 17s)
 3. [Lena Swirzek](https://www.youtube.com/watch?v=wf3XzUiiwKo&t=1215s) (2m 27s)
 4. [Tim Hull](https://www.youtube.com/watch?v=wf3XzUiiwKo&t=1380s) (1m 51s)

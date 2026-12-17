@@ -37,16 +37,16 @@ The meeting opened with 2 introduction(s): [Annual Historic District Commission 
 ### Public Comment
 
 **General Public Comment (Reserved Time)** ([start](https://www.youtube.com/watch?v=GvJr7Yt-qS0&t=2538s)) — 10 speakers:
-1. [Gil-Ad Schwartz](https://www.youtube.com/watch?v=GvJr7Yt-qS0&t=2570s) (1m 18s)
-2. [Haim Schwartz](https://www.youtube.com/watch?v=GvJr7Yt-qS0&t=2652s) (3m 35s)
+1. [Gil-Ad Schwartz](https://www.youtube.com/watch?v=GvJr7Yt-qS0&t=2570s) (4m 28s)
+2. [Haim Schwartz](https://www.youtube.com/watch?v=GvJr7Yt-qS0&t=2838s) (3m 14s)
 3. [Brian Smith](https://www.youtube.com/watch?v=GvJr7Yt-qS0&t=3031s) (2m 37s)
 4. [Gloria Jones](https://www.youtube.com/watch?v=GvJr7Yt-qS0&t=3190s) (2m 45s)
 5. [Peter Avram](https://www.youtube.com/watch?v=GvJr7Yt-qS0&t=3357s) (3m 12s)
 6. [Tom Covert](https://www.youtube.com/watch?v=GvJr7Yt-qS0&t=3550s) (3m 13s)
 7. [Rosemary Bogdan](https://www.youtube.com/watch?v=GvJr7Yt-qS0&t=3744s) (2m 57s)
 8. [Rob Vanrenterghem](https://www.youtube.com/watch?v=GvJr7Yt-qS0&t=3924s) (2m 51s)
-9. [Laura Strowe](https://www.youtube.com/watch?v=GvJr7Yt-qS0&t=4099s) (2m 51s)
-10. [Mozhgan Savabieasfahani](https://www.youtube.com/watch?v=GvJr7Yt-qS0&t=4274s) (0m 20s)
+9. [Laura Strowe](https://www.youtube.com/watch?v=GvJr7Yt-qS0&t=4066s) (2m 45s)
+10. [Mozhgan Savabieasfahani](https://www.youtube.com/watch?v=GvJr7Yt-qS0&t=4240s) (3m 09s)
 
 ### Votes
 

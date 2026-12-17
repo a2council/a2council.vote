@@ -57,11 +57,11 @@ The meeting opened with 2 introduction(s): [Welcome and Introduction of City Ass
 10. [Bradley Moore](https://www.youtube.com/watch?v=gs_sVqUOocw&t=4354s) (2m 45s)
 11. [Jeff Maheny](https://www.youtube.com/watch?v=gs_sVqUOocw&t=4530s) (2m 58s)
 12. [Kathy Keinath](https://www.youtube.com/watch?v=gs_sVqUOocw&t=4718s) (1m 05s)
-13. [Tom Stuhlberg](https://www.youtube.com/watch?v=gs_sVqUOocw&t=4786s) (2m 59s)
+13. [Tom Stulberg](https://www.youtube.com/watch?v=gs_sVqUOocw&t=4786s) (2m 59s)
 
-**Public Hearing (`PH-3`: Held and Closed)** ([start](https://www.youtube.com/watch?v=gs_sVqUOocw&t=4985s)) — 2 speakers:
-1. [Bradley Moore](https://www.youtube.com/watch?v=gs_sVqUOocw&t=5127s) (0m 23s)
-2. [Ethel Potts](https://www.youtube.com/watch?v=gs_sVqUOocw&t=5172s) (0m 20s)
+**Public Hearing (`PH-3`: Resolution to Approve The Garnet Site Plan and Development Agreement, 325 East Summit Street)** ([start](https://www.youtube.com/watch?v=gs_sVqUOocw&t=4985s)) — 2 speakers:
+1. [Bradley Moore](https://www.youtube.com/watch?v=gs_sVqUOocw&t=4990s) (2m 18s)
+2. [Ethel Potts](https://www.youtube.com/watch?v=gs_sVqUOocw&t=5135s) (0m 14s)
 
 ### Votes
 

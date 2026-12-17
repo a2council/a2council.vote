@@ -43,7 +43,7 @@ The meeting opened with 1 introduction(s): [Communication from City Administrato
 4. [Joan Lowenstein](https://www.youtube.com/watch?v=M4vI6VQqIWw&t=1245s) (2m 33s)
 5. [Kathleen Hiraga](https://www.youtube.com/watch?v=M4vI6VQqIWw&t=1398s) (2m 16s)
 
-**Public Hearing (`PH-4`: Held and Closed)** ([start](https://www.youtube.com/watch?v=M4vI6VQqIWw&t=4660s)) — 1 speaker:
+**Public Hearing (`PH-4`: Held and Closed)** ([start](https://www.youtube.com/watch?v=M4vI6VQqIWw&t=4660s)) — 1 speakers:
 1. [Mehmet Uras](https://www.youtube.com/watch?v=M4vI6VQqIWw&t=4828s) (0m 52s)
 
 ### Votes

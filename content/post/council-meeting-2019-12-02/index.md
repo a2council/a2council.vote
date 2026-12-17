@@ -53,7 +53,7 @@ The meeting opened with 1 introduction(s): [HUD Awards 90 New Vouchers for Non-E
 
 **Public Hearing (`PH-3`: 616 E. Washington Planned Project)** ([start](https://archive.org/details/ctnaa-City_Council_Meeting_12-2-19?start=6334)) — 9 speakers:
 1. [Ethel Potts](https://archive.org/details/ctnaa-City_Council_Meeting_12-2-19?start=6352) (2m 01s)
-2. [Vince Caruson](https://archive.org/details/ctnaa-City_Council_Meeting_12-2-19?start=6481) (3m 00s)
+2. [Vince Caruso](https://archive.org/details/ctnaa-City_Council_Meeting_12-2-19?start=6481) (3m 00s)
 3. [Kai Petainen](https://archive.org/details/ctnaa-City_Council_Meeting_12-2-19?start=6663) (2m 23s)
 4. [Joan Lowenstein](https://archive.org/details/ctnaa-City_Council_Meeting_12-2-19?start=6806) (1m 59s)
 5. [Russ Collins](https://archive.org/details/ctnaa-City_Council_Meeting_12-2-19?start=6925) (2m 17s)

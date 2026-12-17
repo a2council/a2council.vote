@@ -45,10 +45,10 @@ The agenda includes 16 consent agenda item(s), 1 public hearing(s), 1 ordinance 
 
 **Public Hearing (`PH-1`: An Ordinance to Amend Sections 5.13.9, 5.17.4, 5.18.6, 5.28.1, 5.28.6,)** ([start](https://www.youtube.com/watch?v=VtgTVjVfMVQ&t=3636s)) — 6 speakers:
 1. [Jim Mogensen](https://www.youtube.com/watch?v=VtgTVjVfMVQ&t=3835s) (3m 33s)
-2. [Tom Stuhlberg](https://www.youtube.com/watch?v=VtgTVjVfMVQ&t=4052s) (3m 35s)
+2. [Tom Stulberg](https://www.youtube.com/watch?v=VtgTVjVfMVQ&t=4052s) (3m 35s)
 3. [David Silkworth](https://www.youtube.com/watch?v=VtgTVjVfMVQ&t=4307s) (1m 51s)
 4. [Doug Kelbaugh](https://www.youtube.com/watch?v=VtgTVjVfMVQ&t=4422s) (0m 26s)
-5. [Ed Vielmetti](https://www.youtube.com/watch?v=VtgTVjVfMVQ&t=4452s) (0m 20s)
+5. [Edward Vielmetti](https://www.youtube.com/watch?v=VtgTVjVfMVQ&t=4452s) (0m 20s)
 6. [Devon O'Toole](https://www.youtube.com/watch?v=VtgTVjVfMVQ&t=4472s) (3m 35s)
 
 ### Votes
