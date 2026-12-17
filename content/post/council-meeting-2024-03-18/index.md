@@ -25,6 +25,7 @@ image:
 #   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
 #   Otherwise, set `projects = []`.
 projects: []
+youtube_id: "g6PJwgHD7jc"
 ---
 
 Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?ID=1141234&GUID=C2088826-7FE4-4736-A98B-17F0A870AF85&Options=info|&Search=). 
@@ -36,5 +37,23 @@ The evening kicks off with an 8-item consent agenda. Of note, [CA-5](https://a2
 There is one public hearing on the agenda tonight. [PH-1/B-1](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6551472&GUID=4D77DEE9-94F7-42DA-B405-3018DC6F9078&Options=&Search=) is the second reading of changes to the greenbelt rules.
 
 On to the resolutions. [DC-1](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6572576&GUID=3D17F674-0F3E-4589-B8F6-EC7E7178E620&Options=&Search=) is a resolution to support TheRide's proposal to explore alternatives options on the US-23 Corridor Project. [DC-2](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6575132&GUID=75518D9E-7B11-49D2-AED4-CC80AE328214&Options=&Search=) is a resolution to implement anonymous hiring. [DS-1](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6566282&GUID=2CDCBC96-F17F-44A4-B2B2-36EA6A8BA2DF&Options=&Search=) is a resolution authorizing publication of notice of intent to issue capital improvement bonds (not exceeding $9 million) to fund the improvement bonds to fund the development of 121 Catherine as Affordable Housing.
+
+### Public Comment
+
+**General Public Comment (Reserved Time)** ([start](https://www.youtube.com/watch?v=g6PJwgHD7jc&t=1138s)) — 10 speakers:
+1. [Alex Lowe](https://www.youtube.com/watch?v=g6PJwgHD7jc&t=1159s) (3m 15s)
+2. [Les Crots](https://www.youtube.com/watch?v=g6PJwgHD7jc&t=1358s) (3m 19s)
+3. [Ellen Johnson](https://www.youtube.com/watch?v=g6PJwgHD7jc&t=1560s) (0m 33s)
+4. [Simone Taylor](https://www.youtube.com/watch?v=g6PJwgHD7jc&t=1763s) (2m 51s)
+5. [John Godfrey](https://www.youtube.com/watch?v=g6PJwgHD7jc&t=1938s) (2m 55s)
+6. [Aaron Cooper](https://www.youtube.com/watch?v=g6PJwgHD7jc&t=2117s) (0m 41s)
+7. [Susan Hansen](https://www.youtube.com/watch?v=g6PJwgHD7jc&t=2181s) (2m 57s)
+8. [Mozhgan Savabieasfahani](https://www.youtube.com/watch?v=g6PJwgHD7jc&t=2367s) (3m 23s)
+9. [Alan Haber](https://www.youtube.com/watch?v=g6PJwgHD7jc&t=2572s) (3m 26s)
+10. [Blaine Coleman](https://www.youtube.com/watch?v=g6PJwgHD7jc&t=2781s) (3m 18s)
+
+**Public Hearing (`PH-1`: Chapter 42 Open Space and Parkland Preservation Ordinance)** ([start](https://www.youtube.com/watch?v=g6PJwgHD7jc&t=4000s)) — 0 speakers.
+
+### Votes
 
 {{< voting_chart path="chart.csv" header="true" caption="Voting Chart" >}}
