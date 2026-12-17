@@ -25,6 +25,7 @@ image:
 #   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
 #   Otherwise, set `projects = []`.
 projects: []
+youtube_id: "cm6rIRxigSE"
 ---
 
 Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?ID=1062186&GUID=E4F826E3-059E-4EBB-B09E-BBF7D4E4FBA8&Options=&Search=).
@@ -44,5 +45,74 @@ There are 5 public hearings on the docket this evening. [PH-1/B-1](https://a2go
 There is one ordinance first reading tonight. [C-1](https://a2gov.legistar.com/MeetingDetail.aspx?ID=1062186&GUID=E4F826E3-059E-4EBB-B09E-BBF7D4E4FBA8&Options=&Search=) is the first reading of the ordinance to ban most gas leaf blowers for environmental and noise reasons.
 
 On to the resolutions. [DC-1](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6434097&GUID=16D195F1-0E42-4016-975D-A1F002EE45DA&Options=&Search=) is to approve the 2024 Council Committee Appointments. [DC-2](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6440495&GUID=851E1827-40D7-44D1-98F9-8A22FF7F32C4&Options=&Search=) is a resolution to launch engagement initiatives to support all electric leaf maintenance. [DS-1](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6430456&GUID=1F119E6D-DE31-41EA-90FB-8ADD4845C20C&Options=&Search=)and [DS-2](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6430457&GUID=BEF36A2E-5E19-439C-8421-FB46004814BE&Options=&Search=) are resolutions to publish the changes to the downtown and transit corridor zones.
+
+### Public Comment
+
+**General Public Comment (Reserved Time)** ([start](https://www.youtube.com/watch?v=cm6rIRxigSE&t=706s)) — 15 speakers (3 no-shows):
+1. [Elizabeth Hunter](https://www.youtube.com/watch?v=cm6rIRxigSE&t=788s) (3m 04s)
+2. [Jeff Hayner](https://www.youtube.com/watch?v=cm6rIRxigSE&t=976s) (3m 04s)
+3. [Naznin Mahmood](https://www.youtube.com/watch?v=cm6rIRxigSE&t=1164s) (6m 24s)
+4. [Rima Hassouneh](https://www.youtube.com/watch?v=cm6rIRxigSE&t=1553s) (no-show)
+5. [Caroline Hsu](https://www.youtube.com/watch?v=cm6rIRxigSE&t=1555s) (1m 06s)
+6. [Alyssa Boes](https://www.youtube.com/watch?v=cm6rIRxigSE&t=1625s) (3m 09s)
+7. [Ayesha Hussanini](https://www.youtube.com/watch?v=cm6rIRxigSE&t=1818s) (no-show)
+8. [Rachel Lipson](https://www.youtube.com/watch?v=cm6rIRxigSE&t=1886s) (3m 11s)
+9. [Deniz Gunduz](https://www.youtube.com/watch?v=cm6rIRxigSE&t=2082s) (3m 17s)
+10. [Maddy Go](https://www.youtube.com/watch?v=cm6rIRxigSE&t=2283s) (1m 55s)
+11. [Josh Whinston](https://www.youtube.com/watch?v=cm6rIRxigSE&t=2402s) (3m 01s)
+12. [Sophie Alzaim](https://www.youtube.com/watch?v=cm6rIRxigSE&t=2588s) (3m 37s)
+13. [Sierra Lambert](https://www.youtube.com/watch?v=cm6rIRxigSE&t=2811s) (no-show)
+14. [Raven Marin](https://www.youtube.com/watch?v=cm6rIRxigSE&t=2844s) (2m 54s)
+15. [Anam Shah](https://www.youtube.com/watch?v=cm6rIRxigSE&t=3026s) (2m 44s)
+16. [Samira Cherri](https://www.youtube.com/watch?v=cm6rIRxigSE&t=3204s) (3m 30s)
+17. [Mariam Negaran](https://www.youtube.com/watch?v=cm6rIRxigSE&t=3434s) (1m 38s)
+18. [Ahmed (Ann Arbor resident)](https://www.youtube.com/watch?v=cm6rIRxigSE&t=3536s) (1m 59s)
+
+**Public Hearing (`PH-1`: Chapter 55 Zoning Ordinance)** ([start](https://www.youtube.com/watch?v=cm6rIRxigSE&t=4439s)) — 0 speakers.
+
+**Public Hearing (`PH-2`: Chapter 55 Unified Development Code Ordinance)** ([start](https://www.youtube.com/watch?v=cm6rIRxigSE&t=4638s)) — 1 speakers:
+1. [Brandon Dimcheff](https://www.youtube.com/watch?v=cm6rIRxigSE&t=5105s) (1m 03s)
+
+**Public Hearing (`PH-3`: Chapter 55 Unified Development Code Ordinance)** ([start](https://www.youtube.com/watch?v=cm6rIRxigSE&t=5190s)) — 1 speakers:
+1. [Adam Goodman](https://www.youtube.com/watch?v=cm6rIRxigSE&t=5415s) (2m 25s)
+
+**Public Hearing (`PH-4`: Parking District & Business Service District Ordinance)** ([start](https://www.youtube.com/watch?v=cm6rIRxigSE&t=5566s)) — 0 speakers.
+
+**Public Hearing (`PH-5`: 900 Briarwood Circle Site Plan and Development Agreement (R-23-438))** ([start](https://www.youtube.com/watch?v=cm6rIRxigSE&t=5785s)) — 1 speakers:
+1. [Adam Goodman](https://www.youtube.com/watch?v=cm6rIRxigSE&t=5890s) (1m 22s)
+
+**General Public Comment (Continued)** ([start](https://www.youtube.com/watch?v=cm6rIRxigSE&t=8507s)) — 19 speakers (11 no-shows):
+1. [Rania Masri](https://www.youtube.com/watch?v=cm6rIRxigSE&t=8541s) (no-show)
+2. [Faiz Syed](https://www.youtube.com/watch?v=cm6rIRxigSE&t=8599s) (2m 11s)
+3. [Greg McClure](https://www.youtube.com/watch?v=cm6rIRxigSE&t=8740s) (1m 25s)
+4. [Basit Zafar](https://www.youtube.com/watch?v=cm6rIRxigSE&t=8889s) (2m 50s)
+5. [Saleema Nawab](https://www.youtube.com/watch?v=cm6rIRxigSE&t=9078s) (3m 32s)
+6. [Kimlan Tham](https://www.youtube.com/watch?v=cm6rIRxigSE&t=9303s) (1m 40s)
+7. [Donald Levitt](https://www.youtube.com/watch?v=cm6rIRxigSE&t=9403s) (no-show)
+8. [Brynne Curtis](https://www.youtube.com/watch?v=cm6rIRxigSE&t=9407s) (no-show)
+9. [Justin Yuan](https://www.youtube.com/watch?v=cm6rIRxigSE&t=9459s) (1m 49s)
+10. [Loree Chung](https://www.youtube.com/watch?v=cm6rIRxigSE&t=9572s) (no-show)
+11. [Rabbi Nadiav Caine](https://www.youtube.com/watch?v=cm6rIRxigSE&t=9603s) (2m 42s)
+12. [Kristen Hayden](https://www.youtube.com/watch?v=cm6rIRxigSE&t=9767s) (1m 53s)
+13. [Nada Shuttari](https://www.youtube.com/watch?v=cm6rIRxigSE&t=9883s) (no-show)
+14. [Lissa Spitz](https://www.youtube.com/watch?v=cm6rIRxigSE&t=9916s) (no-show)
+15. [Larry Junck](https://www.youtube.com/watch?v=cm6rIRxigSE&t=9940s) (3m 26s)
+16. [Muhamed Halilovic](https://www.youtube.com/watch?v=cm6rIRxigSE&t=10165s) (no-show)
+17. [Decky Alexander](https://www.youtube.com/watch?v=cm6rIRxigSE&t=10186s) (2m 54s)
+18. [Gisel Arriaga Barrion](https://www.youtube.com/watch?v=cm6rIRxigSE&t=10380s) (3m 00s)
+19. [Dr. Omer Abid](https://www.youtube.com/watch?v=cm6rIRxigSE&t=10587s) (3m 25s)
+20. [Mozhgan Savabieasfahani](https://www.youtube.com/watch?v=cm6rIRxigSE&t=10804s) (3m 06s)
+21. [Blaine Coleman](https://www.youtube.com/watch?v=cm6rIRxigSE&t=11015s) (2m 55s)
+22. [Bashar Hallak](https://www.youtube.com/watch?v=cm6rIRxigSE&t=11197s) (no-show)
+23. [Shima Sadaghiyani](https://www.youtube.com/watch?v=cm6rIRxigSE&t=11212s) (3m 25s)
+24. [Ataia Templeton](https://www.youtube.com/watch?v=cm6rIRxigSE&t=11425s) (2m 20s)
+25. [Ahmed Ghanim](https://www.youtube.com/watch?v=cm6rIRxigSE&t=11571s) (4m 50s)
+26. [Rabecca Kamaluddin](https://www.youtube.com/watch?v=cm6rIRxigSE&t=11869s) (no-show)
+27. [Rabaab Khattab](https://www.youtube.com/watch?v=cm6rIRxigSE&t=11899s) (2m 34s)
+28. [Tom Stulberg](https://www.youtube.com/watch?v=cm6rIRxigSE&t=12053s) (no-show)
+29. [Uriel Zeitz](https://www.youtube.com/watch?v=cm6rIRxigSE&t=12087s) (2m 52s)
+30. [Jabeen Siddiqui](https://www.youtube.com/watch?v=cm6rIRxigSE&t=12269s) (no-show)
+
+### Votes
 
 {{< voting_chart path="chart.csv" header="true" caption="Voting Chart" >}}

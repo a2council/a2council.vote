@@ -25,6 +25,7 @@ image:
 #   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
 #   Otherwise, set `projects = []`.
 projects: []
+youtube_id: "JGkqSY1xbTs"
 ---
 
 The evening kicks off with a 6-item consent agenda. Items 1, 2, and 3 are all street closures. [CA-5](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6004567&GUID=BC0AB3BD-A239-40BD-A53C-6CD69A3094B1&Options=&Search=) is to accept $3 million HUD grant.
@@ -38,5 +39,32 @@ There are 4 public hearings on the docket tonight. [PH-1/B-1](https://a2gov.leg
 [DC-2](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6004046&GUID=5EC2DDF3-6A0E-4BC4-8B85-E13511D284ED&Options=&Search=) is a resolution to recommend approval of issuance of a downtown development district liquor license to Liberty Drinks, LLC. [DC-3](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6007953&GUID=E229BF0C-1415-47E8-B265-80E12F2EA5B1&Options=&Search=) is a resolution to update the list of participating businesses in the downtown social district. [DC-4](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6010705&GUID=26C701BA-A6E0-49C4-99A4-5266B0FBE63E&Options=&Search=) is a resolution to recognize Temple Beth Emeth as a civic non-profit for the purpose of obtaining a charitable gaming license.
 
 Full [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?ID=1062165&GUID=37711FD1-A081-47E0-BECC-6DA7C8CFF5D8&Options=info|&Search=) below:
+
+### Public Comment
+
+**General Public Comment (Reserved Time)** ([start](https://www.youtube.com/watch?v=JGkqSY1xbTs&t=251s)) — 6 speakers:
+1. [Ken Garber](https://www.youtube.com/watch?v=JGkqSY1xbTs&t=279s) (2m 57s)
+2. [Kathy Griswold](https://www.youtube.com/watch?v=JGkqSY1xbTs&t=460s) (3m 10s)
+3. [Petals Sandcastle](https://www.youtube.com/watch?v=JGkqSY1xbTs&t=654s) (3m 14s)
+4. [Henry Herskovitz](https://www.youtube.com/watch?v=JGkqSY1xbTs&t=848s) (3m 02s)
+5. [Blaine Coleman](https://www.youtube.com/watch?v=JGkqSY1xbTs&t=1044s) (3m 04s)
+6. [Mozhgan Savabieasfahani](https://www.youtube.com/watch?v=JGkqSY1xbTs&t=1229s) (3m 10s)
+
+**Public Hearing (`PH-1`: Chapter 55 Unified Development Code (Storm Water Management Systems) Ordinance)** ([start](https://www.youtube.com/watch?v=JGkqSY1xbTs&t=2358s)) — 0 speakers.
+
+**Public Hearing (`PH-2`: Chapter 103 Historic Preservation Ordinance (Robert and Erma Hayden House Historic District))** ([start](https://www.youtube.com/watch?v=JGkqSY1xbTs&t=2394s)) — 1 speakers:
+1. [Unknown resident (Hayden family member)](https://www.youtube.com/watch?v=JGkqSY1xbTs&t=2413s) (2m 12s)
+
+**Public Hearing (`PH-3`: Chapter 55 Zoning Ordinance (530 N. Division St. Rezoning))** ([start](https://www.youtube.com/watch?v=JGkqSY1xbTs&t=2589s)) — 4 speakers:
+1. [Unknown resident (Division St. property owner)](https://www.youtube.com/watch?v=JGkqSY1xbTs&t=2624s) (2m 30s)
+2. [Chris Crockett](https://www.youtube.com/watch?v=JGkqSY1xbTs&t=2786s) (2m 37s)
+3. [Jeff Crockett](https://www.youtube.com/watch?v=JGkqSY1xbTs&t=2947s) (1m 14s)
+4. [Doug Selby](https://www.youtube.com/watch?v=JGkqSY1xbTs&t=3030s) (2m 46s)
+
+**Public Hearing (`PH-4`: 530 N. Division St. PUD Site Plan)** ([start](https://www.youtube.com/watch?v=JGkqSY1xbTs&t=3223s)) — 2 speakers:
+1. [Ken Garber](https://www.youtube.com/watch?v=JGkqSY1xbTs&t=3243s) (1m 54s)
+2. [Doug Selby](https://www.youtube.com/watch?v=JGkqSY1xbTs&t=3368s) (2m 39s)
+
+### Votes
 
 {{< voting_chart path="chart.csv" header="true" caption="Voting Chart" >}}

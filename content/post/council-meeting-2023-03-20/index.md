@@ -25,6 +25,7 @@ image:
 #   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
 #   Otherwise, set `projects = []`.
 projects: []
+youtube_id: "CKxypuPGQf4"
 ---
 Here's the [agenda](http://a2gov.legistar.com/MeetingDetail.aspx?ID=1062168&GUID=0FC65A83-D886-430A-BB56-96513D85DA08&Options=info|&Search=) for tonight's meeting.
 
@@ -39,5 +40,28 @@ There are two ordinance first readings on the agenda tonight. [C-1](https://a2g
 On to the resolutions. [DC-1](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6032412&GUID=5E5F9AEF-8A10-41CC-83F3-1BD325A244C7&Options=&Search=) is to appoint Kate Laramie to the Greenbelt Advisory Board. [DC-2](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6064335&GUID=D2CDB7B1-C23A-49AC-AED6-8F5F13BA09AA&Options=&Search=) is to request the public art commission put together a plan to redesign the city flag for the bicentennial next year.
 
 [DC-3](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6064699&GUID=B6ADF92E-F786-4C30-8774-5702AB349715&Options=&Search=) is to approve a general services agreement between Waste Management and Ann Arbor for solid waste franchise collection. [DC-4](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6066866&GUID=BEDBE279-4E1C-470B-BA96-26B53FDC0D8F&Options=&Search=) is a resolution asking the Administrator to provide council with a monthly risk fund claims review, since council members will no longer be directly part of the process to distribute settlement funds. [DB-1](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6032412&GUID=5E5F9AEF-8A10-41CC-83F3-1BD325A244C7&Options=&Search=) is a resolution asking the Administrator to engage with the state legislature and Public Services Commission to advance energy equity and resilience.
+
+### Public Comment
+
+**General Public Comment (Reserved Time)** ([start](https://www.youtube.com/watch?v=CKxypuPGQf4&t=932s)) — 11 speakers (1 no-show):
+1. [Larry Junck](https://www.youtube.com/watch?v=CKxypuPGQf4&t=955s) (3m 19s)
+2. [Vincent Caruso](https://www.youtube.com/watch?v=CKxypuPGQf4&t=1157s) (3m 40s)
+3. [Kitty Kahn](https://www.youtube.com/watch?v=CKxypuPGQf4&t=1393s) (1m 28s)
+4. [Adam Goodman](https://www.youtube.com/watch?v=CKxypuPGQf4&t=1485s) (2m 36s)
+5. [Larry Deck](https://www.youtube.com/watch?v=CKxypuPGQf4&t=1645s) (2m 07s)
+6. [Blaine Coleman](https://www.youtube.com/watch?v=CKxypuPGQf4&t=1781s) (3m 01s)
+7. [Mozhgan Savabieasfahani](https://www.youtube.com/watch?v=CKxypuPGQf4&t=1966s) (3m 07s)
+8. [Tom Stulberg](https://www.youtube.com/watch?v=CKxypuPGQf4&t=2155s) (3m 20s)
+9. [Rita Ross](https://www.youtube.com/watch?v=CKxypuPGQf4&t=2360s) (2m 55s)
+10. [Kathy Boris](https://www.youtube.com/watch?v=CKxypuPGQf4&t=2538s) (2m 56s)
+11. [Patricia Jackson](https://www.youtube.com/watch?v=CKxypuPGQf4&t=2719s) (no-show)
+12. [Muffie MacKenzie](https://www.youtube.com/watch?v=CKxypuPGQf4&t=2797s) (2m 23s)
+
+**Public Hearing (`PH-1`: Chapter 26 Solid Waste Ordinance)** ([start](https://www.youtube.com/watch?v=CKxypuPGQf4&t=5153s)) — 0 speakers.
+
+**Public Hearing (`PH-2`: Chapter 11 Risk Fund & Chapter 8 Organization of Boards and Commissions Ordinance)** ([start](https://www.youtube.com/watch?v=CKxypuPGQf4&t=5353s)) — 1 speakers:
+1. [Ralph McKee](https://www.youtube.com/watch?v=CKxypuPGQf4&t=5399s) (3m 33s)
+
+### Votes
 
 {{< voting_chart path="chart.csv" header="true" caption="Voting Chart" >}}
