@@ -37,7 +37,7 @@ Tonight marked the organization of the newly elected City Council, with Mayor Yo
 **General Public Comment (Reserved Time)** ([start](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=1766s)) — 12 speakers:
 1. [David Kastner](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=1814s) (2m 26s)
 2. [Ian Robinson](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=1974s) (3m 06s)
-3. [David Zeglen](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=2183s) (2m 15s)
+3. [David Zeglen](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=2181s) (2m 17s)
 4. [Tom Stulberg](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=2324s) (3m 03s)
 5. [Luis Vazquez](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=2542s) (2m 30s)
 6. [Ken Garber](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=2697s) (3m 22s)
