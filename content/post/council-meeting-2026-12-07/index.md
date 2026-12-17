@@ -32,4 +32,27 @@ Here's the [agenda](https://media-001-us.cdn.govstack.com/a2gov-002-us/media/1th
 
 Tonight marked the organization of the newly elected City Council, with Mayor Yousef Rabhi and Councilmembers Sandy Aldrich (Ward 2), Ryan Bartholomew (Ward 3), and Aidan Sova (Ward 4) taking the [oath of office](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=455s) (Councilmember Jenn Cornell was absent due to illness). Council then [elected Travis Radina as 2026–2028 Mayor Pro Tem](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=804s) (`26-1977`, 9–1) after an amendment to nominate Cynthia Harrison failed (3–7). Other highlights included an [Independent Community Police Oversight Commission update](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=1395s) (`INT-1`), separate roll-call votes on the [AFSCME collective bargaining agreement](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=5552s) (`CA-12`, 10–0) and [Water Resource Recovery Facility engineering agreements](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=5906s) (`CA-6`, 8–2 with Rabhi and Bartholomew voting no), unanimous passage of second-reading ordinances on construction vehicle markings (`B-1`), sweatfree procurement (`B-2`), and public works prequalification (`B-3`), first-reading rezonings at [3695 South State Street](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=8569s) (`C-1`) and [530 South Division Street](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=8808s) (`C-2`, after an amendment to remove the voluntary 65-foot height condition failed 3–7), and approval of the [Springhill Suites development agreement](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=9343s) (`DC-1`).
 
+### Public Comment
+
+**General Public Comment (Reserved Time)** ([start](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=1766s)) — 11 speakers:
+1. [Ian Robinson](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=1974s) (3m 06s)
+2. [David Zeglen](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=2183s) (2m 15s)
+3. [Tom Stulberg](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=2324s) (3m 03s)
+4. [Luis Vazquez](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=2542s) (2m 30s)
+5. [Ken Garber](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=2697s) (3m 22s)
+6. [Jessica Kelly](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=2905s) (2m 05s)
+7. [Praveena Ramaswami](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=3036s) (2m 54s)
+8. [Robert Packard (Replacing Larry Keeler)](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=3281s) (1m 26s)
+9. [Beverley Strassmann](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=3383s) (3m 21s)
+10. [Claudius Vincenz](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=3590s) (3m 06s)
+11. [Blaine Coleman](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=3791s) (3m 46s)
+
+**Public Hearing (`PH-1`: Chapter 99 Construction Vehicle Markings Ordinance)** ([start](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=7267s)) — 0 speakers.
+
+**Public Hearing (`PH-2`: Sweatfree Procurement Ordinance)** ([start](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=7365s)) — 0 speakers.
+
+**Public Hearing (`PH-3`: Public Works Qualifications Required Ordinance)** ([start](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=7612s)) — 0 speakers.
+
+### Votes
+
 {{< voting_chart path="chart.csv" header="true" caption="Voting Chart" >}}
