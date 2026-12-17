@@ -55,8 +55,7 @@ Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=10272&GI
 6. [Melanie Cameron](https://www.youtube.com/watch?v=W7MYnU_P1lI&t=9303s) (2m 39s)
 7. [Gary Abdirashid](https://www.youtube.com/watch?v=W7MYnU_P1lI&t=9474s) (3m 08s)
 
-**General Public Comment** ([start](https://www.youtube.com/watch?v=W7MYnU_P1lI&t=25951s)):
-1. Jamie Magiera
+**General Public Comment** ([start](https://www.youtube.com/watch?v=W7MYnU_P1lI&t=25951s)) — No speakers.
 
 ### Votes
 
