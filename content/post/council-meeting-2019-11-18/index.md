@@ -29,7 +29,7 @@ projects: []
 
 Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=9404&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1) and the [Internet Archive CTN video](https://archive.org/details/ctnaa-City_Council_Meeting_11-18-19) of the meeting (the original YouTube stream is unavailable).
 
-The agenda includes 1 mayoral appointment(s), 25 consent agenda item(s), 3 public hearing(s), 3 ordinance second reading(s), 1 ordinance first reading(s), and 5 resolution(s).
+The agenda includes 1 mayoral appointment(s), 22 consent agenda item(s), 4 public hearing(s), 3 ordinance second reading(s), 1 ordinance first reading(s), and 5 resolution(s).
 
 The meeting opened with 1 introduction(s): [Analysis of the Financial Feasibility of Developing Under-Utilized](https://archive.org/details/ctnaa-City_Council_Meeting_11-18-19?start=525) (`INT-1`).
 

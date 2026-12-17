@@ -44,7 +44,7 @@ The meeting opened with 1 introduction(s): [University of Michigan - Presentatio
 5. [Erica Briggs](https://www.youtube.com/watch?v=HbzSv0s-S68&t=3205s) (3m 13s)
 6. [Mary Garton](https://www.youtube.com/watch?v=HbzSv0s-S68&t=3398s) (3m 19s)
 7. [Blaine Coleman](https://www.youtube.com/watch?v=HbzSv0s-S68&t=3597s) (3m 12s)
-8. [Mozhgan Savabiesfahni- We are against Military Aid to Israel](https://www.youtube.com/watch?v=HbzSv0s-S68&t=3791s) (3m 15s)
+8. [Mozhgan Savabiesfahni](https://www.youtube.com/watch?v=HbzSv0s-S68&t=3791s) (3m 15s)
 9. [Alan Haber](https://www.youtube.com/watch?v=HbzSv0s-S68&t=3990s) (3m 14s)
 10. [Kathleen Hiraga](https://www.youtube.com/watch?v=HbzSv0s-S68&t=4187s) (3m 19s)
 

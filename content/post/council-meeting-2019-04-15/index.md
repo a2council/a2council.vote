@@ -36,7 +36,7 @@ The meeting opened with 2 introduction(s): [City Administrator’s Presentation 
 
 ### Public Comment
 
-**General Public Comment (Reserved Time)** ([start](https://www.youtube.com/watch?v=lopkSrIOyCs&t=317s)) — 6 speakers:
+**General Public Comment (Reserved Time)** ([start](https://www.youtube.com/watch?v=lopkSrIOyCs&t=5088s)) — 6 speakers:
 1. [Alan Haber](https://www.youtube.com/watch?v=lopkSrIOyCs&t=5127s) (3m 12s)
 2. [Barry Lonik](https://www.youtube.com/watch?v=lopkSrIOyCs&t=5323s) (1m 14s)
 3. [Glen Nelson](https://www.youtube.com/watch?v=lopkSrIOyCs&t=5401s) (3m 10s)

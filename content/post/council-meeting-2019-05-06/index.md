@@ -34,7 +34,7 @@ The agenda includes 21 consent agenda item(s), 10 public hearing(s), 3 ordinance
 
 ### Public Comment
 
-**General Public Comment (Reserved Time)** ([start](https://www.youtube.com/watch?v=N-lKpmymAq0&t=399s)) — 5 speakers (1 no-show):
+**General Public Comment (Reserved Time)** ([start](https://www.youtube.com/watch?v=N-lKpmymAq0&t=4380s)) — 5 speakers (1 no-show):
 1. [Tom Stulberg](https://www.youtube.com/watch?v=N-lKpmymAq0&t=4413s) (2m 54s)
 2. [Mark Koroi](https://www.youtube.com/watch?v=N-lKpmymAq0&t=4593s) (2m 54s)
 3. [David Silkworth](https://www.youtube.com/watch?v=N-lKpmymAq0&t=4772s) (3m 19s)
