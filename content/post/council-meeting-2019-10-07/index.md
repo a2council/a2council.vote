@@ -38,8 +38,8 @@ The meeting opened with 2 introduction(s): [Proclamation for Fire Prevention Wee
 
 **General Public Comment (Reserved Time)** ([start](https://www.youtube.com/watch?v=0hv34g288J4&t=1537s)) — 4 speakers:
 1. [Adam Oxmer](https://www.youtube.com/watch?v=0hv34g288J4&t=1566s) (1m 46s)
-2. [Blaine Coleman](https://www.youtube.com/watch?v=0hv34g288J4&t=1683s) (3m 35s)
-3. [Mozhgan Savabiesfahni](https://www.youtube.com/watch?v=0hv34g288J4&t=1873s) (3m 07s)
+2. [Blaine Coleman](https://www.youtube.com/watch?v=0hv34g288J4&t=1683s) (3m 09s)
+3. [Mozhgan Savabieasfahani](https://www.youtube.com/watch?v=0hv34g288J4&t=1873s) (3m 07s)
 4. [Jeff Crockett](https://www.youtube.com/watch?v=0hv34g288J4&t=2845s) (3m 35s)
 
 **Public Hearing (`PH-3`: An Ordinance to Amend Chapter 55 (Zoning), Rezoning of 7.7 Acres from)** ([start](https://www.youtube.com/watch?v=0hv34g288J4&t=3710s)) — 20 speakers:

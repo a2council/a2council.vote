@@ -60,7 +60,7 @@ The agenda includes 1 mayoral appointment(s), 16 consent agenda item(s), 4 publi
 11. [Marty Bombyk](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=10321s) (3m 00s)
 12. [Rob Reynolds](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=10505s) (3m 03s)
 13. [Aubrey Patino](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=10692s) (3m 35s)
-14. [Chris Brown](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=11086s) (0m 20s)
+14. [Chris Brown](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=11086s) (1m 40s)
 15. [Kai Petainen](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=11106s) (3m 35s)
 16. [Roger Rayle](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=11327s) (3m 35s)
 17. [Susan Wyman](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=11827s) (2m 34s)
@@ -77,10 +77,10 @@ The agenda includes 1 mayoral appointment(s), 16 consent agenda item(s), 4 publi
 28. [Rita Mitchell](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=13749s) (3m 31s)
 29. [Elizabeth Vallens](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=13964s) (2m 14s)
 30. [Leslie Beemer](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=14102s) (3m 00s)
-31. [David Silkworth](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=14286s) (0m 20s)
-32. [Priscilla Cheever](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=14306s) (2m 59s)
-33. [James D'Amour](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=14489s) (0m 20s)
-34. [Mark Lockwood](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=14511s) (3m 35s)
+31. [David Silkworth](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=14286s) (2m 46s)
+32. [Priscilla Cheever](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=14464s) (0m 10s)
+33. [James D'Amour](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=14475s) (3m 07s)
+34. [Mark Lockwood](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=14672s) (3m 04s)
 
 ### Votes
 

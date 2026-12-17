@@ -43,7 +43,7 @@ The meeting opened with 1 introduction(s): [Proclamation Recognizing Roger Moon 
 4. [Deborah Katz](https://www.youtube.com/watch?v=Ex9cMzANo-Q&t=1466s) (3m 13s)
 5. [Kate Pepin](https://www.youtube.com/watch?v=Ex9cMzANo-Q&t=1662s) (2m 46s)
 6. [Blaine Coleman](https://www.youtube.com/watch?v=Ex9cMzANo-Q&t=1829s) (3m 03s)
-7. [Mozghan Savabieasfahni](https://www.youtube.com/watch?v=Ex9cMzANo-Q&t=2016s) (3m 18s)
+7. [Mozhgan Savabieasfahani](https://www.youtube.com/watch?v=Ex9cMzANo-Q&t=2016s) (3m 18s)
 8. [Dirk Bouma](https://www.youtube.com/watch?v=Ex9cMzANo-Q&t=2216s) (3m 13s)
 9. [Dennis Gala](https://www.youtube.com/watch?v=Ex9cMzANo-Q&t=2411s) (3m 35s)
 

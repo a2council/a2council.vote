@@ -37,7 +37,7 @@ The meeting opened with 1 introduction(s): [Communication from City Administrato
 ### Public Comment
 
 **General Public Comment (Reserved Time)** ([start](https://www.youtube.com/watch?v=M4vI6VQqIWw&t=658s)) — 5 speakers:
-1. [Mozhgan Savabiesfahni](https://www.youtube.com/watch?v=M4vI6VQqIWw&t=689s) (3m 09s)
+1. [Mozhgan Savabieasfahani](https://www.youtube.com/watch?v=M4vI6VQqIWw&t=689s) (3m 09s)
 2. [Blaine Coleman](https://www.youtube.com/watch?v=M4vI6VQqIWw&t=880s) (3m 05s)
 3. [Decky Alexander](https://www.youtube.com/watch?v=M4vI6VQqIWw&t=1065s) (3m 00s)
 4. [Joan Lowenstein](https://www.youtube.com/watch?v=M4vI6VQqIWw&t=1245s) (2m 33s)

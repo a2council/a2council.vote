@@ -41,7 +41,7 @@ The agenda includes 1 mayoral appointment(s), 36 consent agenda item(s), 2 publi
 4. [Daric Thorne](https://www.youtube.com/watch?v=w860MrptyXI&t=886s) (2m 16s)
 5. [Curtis Morris](https://www.youtube.com/watch?v=w860MrptyXI&t=1028s) (2m 43s)
 6. [Blaine Coleman](https://www.youtube.com/watch?v=w860MrptyXI&t=1194s) (3m 04s)
-7. [Mozhgan Savabieasfahni](https://www.youtube.com/watch?v=w860MrptyXI&t=1382s) (3m 35s)
+7. [Mozhgan Savabieasfahani](https://www.youtube.com/watch?v=w860MrptyXI&t=1382s) (3m 35s)
 
 ### Votes
 

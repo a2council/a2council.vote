@@ -30,7 +30,7 @@ youtube_id: "lopkSrIOyCs"
 
 Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=9390&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1) and the [YouTube video](https://www.youtube.com/watch?v=lopkSrIOyCs) of the meeting.
 
-The agenda includes 42 consent agenda item(s), 4 public hearing(s), 2 ordinance second reading(s), 5 ordinance first reading(s), and 8 resolution(s).
+The agenda includes 41 consent agenda item(s), 4 public hearing(s), 2 ordinance second reading(s), 5 ordinance first reading(s), and 8 resolution(s).
 
 The meeting opened with 2 introduction(s): [City Administrator’s Presentation to Council of the Proposed FY 2020 City Budget](https://www.youtube.com/watch?v=lopkSrIOyCs&t=241s) (`INT-1`), [Proclamation recognizing Earth Day 2019 & Encouraging Ann Arborite’s Participation](https://www.youtube.com/watch?v=lopkSrIOyCs&t=331s) (`INT-2`).
 

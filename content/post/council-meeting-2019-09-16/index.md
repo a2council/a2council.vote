@@ -40,7 +40,7 @@ The meeting opened with 3 introduction(s): [Proclamation Recognizing September 1
 1. [Alan Jackson](https://www.youtube.com/watch?v=MUEAVIU4opg&t=2545s) (3m 15s)
 2. [Alan Haber](https://www.youtube.com/watch?v=MUEAVIU4opg&t=2740s) (3m 14s)
 3. [Blaine Coleman](https://www.youtube.com/watch?v=MUEAVIU4opg&t=2941s) (3m 13s)
-4. [Mozhgan Savabieasfahni](https://www.youtube.com/watch?v=MUEAVIU4opg&t=3135s) (3m 11s)
+4. [Mozhgan Savabieasfahani](https://www.youtube.com/watch?v=MUEAVIU4opg&t=3135s) (3m 11s)
 5. [Henry Herskovitz](https://www.youtube.com/watch?v=MUEAVIU4opg&t=3333s) (3m 01s)
 
 **Public Hearing (`PH-1`: An Ordinance to Amend the Zoning Map, Being a Part of Section 5:10.2 of)** ([start](https://www.youtube.com/watch?v=MUEAVIU4opg&t=4915s)) — 2 speakers:

@@ -30,7 +30,7 @@ youtube_id: "HXCOvFMEnt8"
 
 Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=9402&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1) and the [YouTube video](https://www.youtube.com/watch?v=HXCOvFMEnt8) of the meeting.
 
-The agenda includes 1 mayoral appointment(s), 8 consent agenda item(s), 5 public hearing(s), 2 ordinance second reading(s), 3 ordinance first reading(s), and 8 resolution(s).
+The agenda includes 1 mayoral appointment(s), 7 consent agenda item(s), 5 public hearing(s), 2 ordinance second reading(s), 3 ordinance first reading(s), and 8 resolution(s).
 
 The meeting opened with 1 introduction(s): [Proclamation Recognizing October as Co-op Month in Ann Arbor](https://www.youtube.com/watch?v=HXCOvFMEnt8&t=396s) (`INT-1`).
 
@@ -39,7 +39,7 @@ The meeting opened with 1 introduction(s): [Proclamation Recognizing October as 
 **General Public Comment (Reserved Time)** ([start](https://www.youtube.com/watch?v=HXCOvFMEnt8&t=809s)) — 4 speakers:
 1. [Ethel Potts](https://www.youtube.com/watch?v=HXCOvFMEnt8&t=838s) (2m 46s)
 2. [Blaine Coleman](https://www.youtube.com/watch?v=HXCOvFMEnt8&t=1007s) (3m 10s)
-3. [Mozhgan Savabiesfahni](https://www.youtube.com/watch?v=HXCOvFMEnt8&t=1201s) (3m 11s)
+3. [Mozhgan Savabieasfahani](https://www.youtube.com/watch?v=HXCOvFMEnt8&t=1201s) (3m 11s)
 4. [Lisa Abrams](https://www.youtube.com/watch?v=HXCOvFMEnt8&t=1399s) (3m 35s)
 
 ### Votes

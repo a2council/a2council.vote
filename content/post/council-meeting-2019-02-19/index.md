@@ -40,7 +40,7 @@ The agenda includes 1 mayoral appointment(s), 14 consent agenda item(s), 1 publi
 3. [Philip McMillion](https://www.youtube.com/watch?v=0cU0Ab8u36Q&t=963s) (3m 16s)
 4. [Elizabeth Collins](https://www.youtube.com/watch?v=0cU0Ab8u36Q&t=1160s) (3m 12s)
 5. [Amanda Carlisle](https://www.youtube.com/watch?v=0cU0Ab8u36Q&t=1354s) (2m 36s)
-6. [Vince Caruso](https://www.youtube.com/watch?v=0cU0Ab8u36Q&t=1514s) (3m 30s)
+6. [Vince Caruso](https://www.youtube.com/watch?v=0cU0Ab8u36Q&t=1514s) (3m 00s)
 7. [Ariel Ryan](https://www.youtube.com/watch?v=0cU0Ab8u36Q&t=1700s) (1m 55s)
 8. [Amber Hughson](https://www.youtube.com/watch?v=0cU0Ab8u36Q&t=1819s) (2m 54s)
 9. [Jennifer Fike](https://www.youtube.com/watch?v=0cU0Ab8u36Q&t=1993s) (2m 08s)
