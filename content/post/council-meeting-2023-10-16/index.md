@@ -25,6 +25,7 @@ image:
 #   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
 #   Otherwise, set `projects = []`.
 projects: []
+youtube_id: "TKbLDWzYM3w"
 ---
 
 Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?ID=1062183&GUID=58835868-1CF4-436A-8905-749C31219C93&Options=&Search=). 
@@ -44,5 +45,27 @@ On to the resolutions. DB-2 is a resolution to approve early voting sites for 20
 [DC-7](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6383698&GUID=97F0C9E4-5D59-424B-831C-56F1FC686507&Options=&Search=) is a resolution to ask MDOT not to block off access to the western portion of Barton Nature Area with a fence. And finally [DC-8](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6384683&GUID=1CA26DF6-F8E2-4582-9F8E-F47D40B54306&Options=&Search=) is a resolution to have the City Administrator inform next steps for selling the Kline Lot, the parking lot on Ashley and William. 
 
 What items are you most looking forward to seeing? Hopefully we will see you there. The CTN stream starts at 7 pm. Make sure you follow the action on the #a2Council hashtag or on a2mi.social.
+
+### Public Comment
+
+**General Public Comment (Reserved Time)** ([start](https://www.youtube.com/watch?v=TKbLDWzYM3w&t=671s)) — 12 speakers:
+1. [Shihab Jackson](https://www.youtube.com/watch?v=TKbLDWzYM3w&t=690s) (3m 04s)
+2. [Tom Stulberg](https://www.youtube.com/watch?v=TKbLDWzYM3w&t=874s) (3m 34s)
+3. [Michael Gatien](https://www.youtube.com/watch?v=TKbLDWzYM3w&t=1092s) (1m 13s)
+4. [Will Epps (McKinley Apartments)](https://www.youtube.com/watch?v=TKbLDWzYM3w&t=1169s) (3m 07s)
+5. [Kamal Aggour](https://www.youtube.com/watch?v=TKbLDWzYM3w&t=1361s) (3m 12s)
+6. [Ahmad Zalt](https://www.youtube.com/watch?v=TKbLDWzYM3w&t=1557s) (2m 29s)
+7. [Joan Lowenstein](https://www.youtube.com/watch?v=TKbLDWzYM3w&t=1711s) (3m 06s)
+8. [Kathy Griswold](https://www.youtube.com/watch?v=TKbLDWzYM3w&t=1905s) (3m 09s)
+9. [Blaine Coleman](https://www.youtube.com/watch?v=TKbLDWzYM3w&t=2098s) (3m 03s)
+10. [Mozhgan Savabieasfahani](https://www.youtube.com/watch?v=TKbLDWzYM3w&t=2285s) (3m 08s)
+11. [Adam Goodman](https://www.youtube.com/watch?v=TKbLDWzYM3w&t=2477s) (2m 36s)
+12. [Brandon Dimcheff](https://www.youtube.com/watch?v=TKbLDWzYM3w&t=2639s) (1m 37s)
+
+**Public Hearing (`PH-1`: 0.74 acres Ordinance)** ([start](https://www.youtube.com/watch?v=TKbLDWzYM3w&t=3344s)) — 0 speakers.
+
+**Public Hearing (`PH-2`: JAG & 8 Votes Required Ordinance)** ([start](https://www.youtube.com/watch?v=TKbLDWzYM3w&t=3379s)) — 0 speakers.
+
+### Votes
 
 {{< voting_chart path="chart.csv" header="true" caption="Voting Chart" >}}

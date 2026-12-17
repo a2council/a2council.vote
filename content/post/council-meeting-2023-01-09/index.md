@@ -25,6 +25,7 @@ image:
 #   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
 #   Otherwise, set `projects = []`.
 projects: []
+youtube_id: "NP_9gISmkyM"
 ---
 
 Today's [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?ID=1062163&GUID=AA124C23-D091-485F-8CB8-8FFE002E373E&Options=info%7c&Search=) is longer than more recent meetings. There are four public hearings at this meeting. PH-2 and PH-3 are simple annexations, but there are two more meaty hearings:
@@ -37,5 +38,26 @@ Here's the [YouTube video](https://www.youtube.com/watch?v=NP_9gISmkyM) of the m
 * [C-2](https://a2gov.legistar.com/LegislationDetail.aspx?ID=5968447&GUID=008274CF-4EAE-4030-A5F4-4511821B8716&Options=&Search=) is the first reading of an ordinance amending storm water management rules.
 
 Full agenda below:
+
+### Public Comment
+
+**General Public Comment (Reserved Time)** ([start](https://www.youtube.com/watch?v=NP_9gISmkyM&t=558s)) — 7 speakers:
+1. [Kasey Cline](https://www.youtube.com/watch?v=NP_9gISmkyM&t=570s) (0m 24s)
+2. [Ed Mahony](https://www.youtube.com/watch?v=NP_9gISmkyM&t=781s) (2m 35s)
+3. [Daniel Adams](https://www.youtube.com/watch?v=NP_9gISmkyM&t=941s) (3m 15s)
+4. [Adam Goodman](https://www.youtube.com/watch?v=NP_9gISmkyM&t=1165s) (2m 59s)
+5. [Blaine Coleman](https://www.youtube.com/watch?v=NP_9gISmkyM&t=1348s) (3m 17s)
+6. [Mozhgan Savabieasfahani](https://www.youtube.com/watch?v=NP_9gISmkyM&t=1549s) (3m 11s)
+7. [Peter Allen](https://www.youtube.com/watch?v=NP_9gISmkyM&t=1742s) (3m 13s)
+
+**Public Hearing (`PH-1`: Chapter 14 Purchasing, Selling and Contracting Procedure Ordinance)** ([start](https://www.youtube.com/watch?v=NP_9gISmkyM&t=2700s)) — 0 speakers.
+
+**Public Hearing (`PH-2`: 2118 Victoria Circle Annexation (0.394 acres))** ([start](https://www.youtube.com/watch?v=NP_9gISmkyM&t=2784s)) — 0 speakers.
+
+**Public Hearing (`PH-3`: 2520 & 2540 Pontiac Trail Annexation (1.836 & 4.061 acres))** ([start](https://www.youtube.com/watch?v=NP_9gISmkyM&t=2983s)) — 0 speakers.
+
+**Public Hearing (`PH-4`: 2023-2027 Parks and Recreation Open Space Plan)** ([start](https://www.youtube.com/watch?v=NP_9gISmkyM&t=4075s)) — 0 speakers.
+
+### Votes
 
 {{< voting_chart path="chart.csv" header="true" caption="Voting Chart" >}}
