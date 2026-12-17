@@ -73,13 +73,13 @@ The meeting opened with 2 introduction(s): [Proclamation for Fire Prevention Wee
 1. [Ron Lev](https://www.youtube.com/watch?v=0hv34g288J4&t=7288s) (2m 08s)
 2. [Unknown resident](https://www.youtube.com/watch?v=0hv34g288J4&t=7425s) (2m 05s)
 3. [Karen White](https://www.youtube.com/watch?v=0hv34g288J4&t=7560s) (1m 55s)
-4. [Unknown resident](https://www.youtube.com/watch?v=0hv34g288J4&t=7684s) (2m 49s)
+4. [James D'Amour](https://www.youtube.com/watch?v=0hv34g288J4&t=7684s) (2m 51s)
 5. [Jan Taylor](https://www.youtube.com/watch?v=0hv34g288J4&t=7860s) (0m 36s)
 6. [Marc Bradshaw](https://www.youtube.com/watch?v=0hv34g288J4&t=7903s) (0m 50s)
 7. [Auro Blach](https://www.youtube.com/watch?v=0hv34g288J4&t=7967s) (2m 19s)
 8. [Michelle Barkoot](https://www.youtube.com/watch?v=0hv34g288J4&t=8117s) (0m 55s)
 9. [Unknown resident](https://www.youtube.com/watch?v=0hv34g288J4&t=8175s) (2m 35s)
-10. [James D'Amour](https://www.youtube.com/watch?v=0hv34g288J4&t=8330s) (0m 32s)
+10. [Unknown resident](https://www.youtube.com/watch?v=0hv34g288J4&t=8330s) (0m 32s)
 11. [Pete Vincent](https://www.youtube.com/watch?v=0hv34g288J4&t=8379s) (0m 38s)
 
 **Public Hearing (`PH-5`: An Ordinance to Amend Sections 5.15, 5.16.3, 5.19.2, and 5.37.2 of)** ([start](https://www.youtube.com/watch?v=0hv34g288J4&t=8429s)) — 11 speakers:

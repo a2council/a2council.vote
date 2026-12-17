@@ -47,7 +47,7 @@ The meeting opened with 3 introduction(s): [Proclamation Recognizing September 1
 1. [Edward Vielmetti](https://www.youtube.com/watch?v=MUEAVIU4opg&t=4920s) (1m 34s)
 2. [Bradley Moore](https://www.youtube.com/watch?v=MUEAVIU4opg&t=5018s) (0m 34s)
 
-**Public Hearing (`PH-2`: Held and Closed)** ([start](https://www.youtube.com/watch?v=MUEAVIU4opg&t=5056s)) — 1 speakers:
+**Public Hearing (`PH-2`: The Garnet Site Plan, 325 E Summit)** ([start](https://www.youtube.com/watch?v=MUEAVIU4opg&t=5056s)) — 1 speakers:
 1. [Alan Haber](https://www.youtube.com/watch?v=MUEAVIU4opg&t=5061s) (1m 38s)
 
 **Public Hearing (`PH-3`: An Ordinance to Amend Chapter 55 (Zoning), Rezoning of 0.54 Acre from)** ([start](https://www.youtube.com/watch?v=MUEAVIU4opg&t=5163s)) — 2 speakers:

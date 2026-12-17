@@ -46,7 +46,7 @@ The agenda includes 1 mayoral appointment(s), 14 consent agenda item(s), 1 publi
 9. [Jennifer Fike](https://www.youtube.com/watch?v=0cU0Ab8u36Q&t=1993s) (2m 08s)
 10. [Tom Stulberg](https://www.youtube.com/watch?v=0cU0Ab8u36Q&t=2122s) (3m 07s)
 
-**Public Hearing (`PH-1`: Held and Closed)** ([start](https://www.youtube.com/watch?v=0cU0Ab8u36Q&t=4316s)) — 4 speakers:
+**Public Hearing (`PH-1`: 830 Henry Street)** ([start](https://www.youtube.com/watch?v=0cU0Ab8u36Q&t=4316s)) — 4 speakers:
 1. [Rob Burrows](https://www.youtube.com/watch?v=0cU0Ab8u36Q&t=4334s) (3m 35s)
 2. [David Silkworth](https://www.youtube.com/watch?v=0cU0Ab8u36Q&t=4569s) (3m 12s)
 3. [James D'Amour](https://www.youtube.com/watch?v=0cU0Ab8u36Q&t=4765s) (1m 14s)
