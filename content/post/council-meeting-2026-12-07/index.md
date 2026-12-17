@@ -43,7 +43,7 @@ Tonight marked the organization of the newly elected City Council, with Mayor Yo
 6. [Ken Garber](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=2697s) (3m 22s)
 7. [Jessica Kelly](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=2905s) (2m 05s)
 8. [Praveena Ramaswami](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=3036s) (2m 54s)
-9. [Robert Packard (Replacing Larry Keeler)](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=3281s) (1m 26s)
+9. [Robert Packard (Replacing Larry Keeler)](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=3280s) (1m 27s)
 10. [Beverley Strassmann](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=3383s) (3m 21s)
 11. [Claudius Vincenz](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=3590s) (3m 06s)
 12. [Blaine Coleman](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=3791s) (3m 46s)
