@@ -50,9 +50,11 @@ Tonight marked the organization of the newly elected City Council, with Mayor Yo
 
 **Public Hearing (`PH-1`: Chapter 99 Construction Vehicle Markings Ordinance)** ([start](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=7267s)) — 0 speakers.
 
-**Public Hearing (`PH-2`: Sweatfree Procurement Ordinance)** ([start](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=7365s)) — 0 speakers.
+**Public Hearing (`PH-2`: Sweatfree Procurement Ordinance)** ([start](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=7365s)) — 1 speaker:
+1. [Ian Robinson](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=7394s) (3m 07s)
 
-**Public Hearing (`PH-3`: Public Works Qualifications Required Ordinance)** ([start](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=7612s)) — 0 speakers.
+**Public Hearing (`PH-3`: Public Works Qualifications Required Ordinance)** ([start](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=7612s)) — 1 speaker:
+1. [Luis Vazquez](https://www.youtube.com/watch?v=ZTVU1zG1DHw&t=7653s) (2m 20s)
 
 ### Votes
 
