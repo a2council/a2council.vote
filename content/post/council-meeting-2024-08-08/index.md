@@ -36,8 +36,8 @@ Here's the [YouTube video](https://www.youtube.com/watch?v=a0zF4ZovUSE) of the m
 
 **General Public Comment (Reserved Time)** ([start](https://www.youtube.com/watch?v=a0zF4ZovUSE&t=394s)) — 10 speakers:
 1. [Rita Turner-Sheerin](https://www.youtube.com/watch?v=a0zF4ZovUSE&t=410s) (2m 44s)
-2. [Eric Ivancich](https://www.youtube.com/watch?v=a0zF4ZovUSE&t=578s) (0m 20s)
-3. [Adam Goodman](https://www.youtube.com/watch?v=a0zF4ZovUSE&t=602s) (2m 08s)
+2. [Eric Ivancich](https://www.youtube.com/watch?v=a0zF4ZovUSE&t=602s) (2m 08s)
+3. [Adam Goodman](https://www.youtube.com/watch?v=a0zF4ZovUSE&t=745s) (3m 03s)
 4. [James Sheerin](https://www.youtube.com/watch?v=a0zF4ZovUSE&t=932s) (1m 46s)
 5. [Rita Mitchell](https://www.youtube.com/watch?v=a0zF4ZovUSE&t=1042s) (3m 01s)
 6. [Robert Stencel](https://www.youtube.com/watch?v=a0zF4ZovUSE&t=1228s) (1m 51s)

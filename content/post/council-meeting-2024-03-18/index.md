@@ -43,7 +43,7 @@ On to the resolutions. [DC-1](https://a2gov.legistar.com/LegislationDetail.aspx
 **General Public Comment (Reserved Time)** ([start](https://www.youtube.com/watch?v=g6PJwgHD7jc&t=1138s)) — 10 speakers:
 1. [Alex Lowe](https://www.youtube.com/watch?v=g6PJwgHD7jc&t=1159s) (3m 15s)
 2. [Les Crots](https://www.youtube.com/watch?v=g6PJwgHD7jc&t=1358s) (3m 19s)
-3. [Ellen Johnson](https://www.youtube.com/watch?v=g6PJwgHD7jc&t=1560s) (0m 33s)
+3. [Ellen Johnson](https://www.youtube.com/watch?v=g6PJwgHD7jc&t=1573s) (3m 09s)
 4. [Simone Taylor](https://www.youtube.com/watch?v=g6PJwgHD7jc&t=1763s) (2m 51s)
 5. [John Godfrey](https://www.youtube.com/watch?v=g6PJwgHD7jc&t=1938s) (2m 55s)
 6. [Aaron Cooper](https://www.youtube.com/watch?v=g6PJwgHD7jc&t=2117s) (0m 41s)

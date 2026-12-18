@@ -40,7 +40,11 @@ Here's the [YouTube video](https://www.youtube.com/watch?v=EPNrNkZARmA) of the m
 
 **Public Hearing (`PH-1`: Planning Commission Modifications Ordinance)** ([start](https://www.youtube.com/watch?v=EPNrNkZARmA&t=2631s)) — 0 speakers.
 
-**Public Hearing (`PH-2`: Chapter 55 Unified Development Code Ordinance)** ([start](https://www.youtube.com/watch?v=EPNrNkZARmA&t=2679s)) — 0 speakers.
+**Public Hearing (`PH-2`: Chapter 55 Unified Development Code Ordinance)** ([start](https://www.youtube.com/watch?v=EPNrNkZARmA&t=2679s)) — 4 speakers:
+1. [A resident of the Woodcreek neighborhood](https://www.youtube.com/watch?v=EPNrNkZARmA&t=2709s) (1m 22s)
+2. [Luis Vasquez](https://www.youtube.com/watch?v=EPNrNkZARmA&t=2826s) (1m 27s)
+3. [Brandon Dimcheff](https://www.youtube.com/watch?v=EPNrNkZARmA&t=2927s) (0m 38s)
+4. [Adam Jaskiewicz](https://www.youtube.com/watch?v=EPNrNkZARmA&t=2974s) (0m 49s)
 
 ### Votes
 

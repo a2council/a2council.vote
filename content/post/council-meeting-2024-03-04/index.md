@@ -51,11 +51,16 @@ On to the resolutions! DC-1 is a resolution to appoint Sean Duval to the Econom
 6. [Kathy Griswold](https://www.youtube.com/watch?v=-HUnjluKjgQ&t=1739s) (2m 51s)
 7. [Blaine Coleman](https://www.youtube.com/watch?v=-HUnjluKjgQ&t=1914s) (3m 11s)
 
-**Public Hearing (`PH-1`: Chapter 105 Housing Code Ordinance)** ([start](https://www.youtube.com/watch?v=-HUnjluKjgQ&t=2634s)) — 0 speakers.
+**Public Hearing (`PH-1`: Chapter 105 Housing Code Ordinance)** ([start](https://www.youtube.com/watch?v=-HUnjluKjgQ&t=2634s)) — 5 speakers:
+1. [Zachariah Farah](https://www.youtube.com/watch?v=-HUnjluKjgQ&t=2659s) (3m 03s)
+2. [State Rep. Carrie Rheingans](https://www.youtube.com/watch?v=-HUnjluKjgQ&t=2851s) (2m 57s)
+3. [A Ward 5 resident](https://www.youtube.com/watch?v=-HUnjluKjgQ&t=3032s) (1m 12s)
+4. [Aiden Ross (Washtenaw Community College)](https://www.youtube.com/watch?v=-HUnjluKjgQ&t=3115s) (1m 42s)
+5. [A member of the Ann Arbor Tenants Union](https://www.youtube.com/watch?v=-HUnjluKjgQ&t=3243s) (1m 58s)
 
-**Public Hearing (`PH-2`: 8 Votes Required Ordinance)** ([start](https://www.youtube.com/watch?v=-HUnjluKjgQ&t=3390s)) — 0 speakers.
+**Public Hearing (`PH-2`: Fire Department Ambulance Transport and Lift Assists and Appropriate Funding Fees (8 Votes Required))** ([start](https://www.youtube.com/watch?v=-HUnjluKjgQ&t=3390s)) — 0 speakers.
 
-**Public Hearing (`PH-3`: 8 Votes Required Ordinance)** ([start](https://www.youtube.com/watch?v=-HUnjluKjgQ&t=3431s)) — 0 speakers.
+**Public Hearing (`PH-3`: Fire Department Ambulance Transport and Appropriate Funding Fees (8 Votes Required))** ([start](https://www.youtube.com/watch?v=-HUnjluKjgQ&t=3431s)) — 0 speakers.
 
 ### Votes
 

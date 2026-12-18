@@ -49,8 +49,9 @@ Here's the [YouTube video](https://www.youtube.com/watch?v=1_DH-IaTK2M) of the m
 
 **Public Hearing (`PH-1`: Chapter 55 Unified Development Code Ordinance)** ([start](https://www.youtube.com/watch?v=1_DH-IaTK2M&t=3587s)) — 0 speakers.
 
-**Public Hearing (`PH-2`: Chapter 75 Leaf Blowers Ordinance)** ([start](https://www.youtube.com/watch?v=1_DH-IaTK2M&t=3834s)) — 1 speakers:
-1. [Alex Lowe](https://www.youtube.com/watch?v=1_DH-IaTK2M&t=3849s) (0m 53s)
+**Public Hearing (`PH-2`: Chapter 75 Leaf Blowers Ordinance)** ([start](https://www.youtube.com/watch?v=1_DH-IaTK2M&t=3657s)) — 2 speakers:
+1. [Ken Garber](https://www.youtube.com/watch?v=1_DH-IaTK2M&t=3679s) (2m 33s)
+2. [Alex Lowe](https://www.youtube.com/watch?v=1_DH-IaTK2M&t=3849s) (0m 53s)
 
 ### Votes
 

@@ -53,13 +53,22 @@ Here's the [YouTube video](https://www.youtube.com/watch?v=JdpE0o47D3k) of the m
 16. [Blaine Coleman](https://www.youtube.com/watch?v=JdpE0o47D3k&t=4237s) (3m 08s)
 17. [Dylan Shefman](https://www.youtube.com/watch?v=JdpE0o47D3k&t=4431s) (2m 20s)
 
-**Public Hearing (`PH-1`: Southtown Rezoning (C1A/R Campus Business Residential))** ([start](https://www.youtube.com/watch?v=JdpE0o47D3k&t=7193s)) — 0 speakers.
+**Public Hearing (`PH-1`: Southtown Rezoning (C1A/R Campus Business Residential))** ([start](https://www.youtube.com/watch?v=JdpE0o47D3k&t=7193s)) — 5 speakers:
+1. [Ken Garber](https://www.youtube.com/watch?v=JdpE0o47D3k&t=7239s) (3m 08s)
+2. [Brandon Kell](https://www.youtube.com/watch?v=JdpE0o47D3k&t=7437s) (0m 58s)
+3. [Adam Goodman](https://www.youtube.com/watch?v=JdpE0o47D3k&t=7527s) (2m 43s)
+4. [An unidentified online caller](https://www.youtube.com/watch?v=JdpE0o47D3k&t=7712s) (2m 58s)
+5. [Alex (online caller from 334 F Avenue)](https://www.youtube.com/watch?v=JdpE0o47D3k&t=7905s) (2m 15s)
 
 **Public Hearing (`PH-2`: 2862 Stone School Road Annexation)** ([start](https://www.youtube.com/watch?v=JdpE0o47D3k&t=8076s)) — 0 speakers.
 
 **Public Hearing (`PH-3`: 3801 Stone School Road Annexation)** ([start](https://www.youtube.com/watch?v=JdpE0o47D3k&t=8120s)) — 0 speakers.
 
-**Public Hearing (`PH-4`: State Street Business Improvement Zone)** ([start](https://www.youtube.com/watch?v=JdpE0o47D3k&t=8158s)) — 0 speakers.
+**Public Hearing (`PH-4`: State Street Business Improvement Zone)** ([start](https://www.youtube.com/watch?v=JdpE0o47D3k&t=8158s)) — 4 speakers:
+1. [Phil Santer (Ann Arbor SPARK)](https://www.youtube.com/watch?v=JdpE0o47D3k&t=8169s) (1m 39s)
+2. [Jeff Hoffman (Oxford Companies)](https://www.youtube.com/watch?v=JdpE0o47D3k&t=8282s) (1m 28s)
+3. [Kevin Norris](https://www.youtube.com/watch?v=JdpE0o47D3k&t=8378s) (2m 17s)
+4. [An unidentified online caller](https://www.youtube.com/watch?v=JdpE0o47D3k&t=8550s) (1m 01s)
 
 ### Votes
 

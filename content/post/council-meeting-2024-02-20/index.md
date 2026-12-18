@@ -45,11 +45,11 @@ For resolutions, [DC-1](https://a2gov.legistar.com/LegislationDetail.aspx?ID=65
 **General Public Comment (Reserved Time)** ([start](https://www.youtube.com/watch?v=7Y00CIIktIU&t=639s)) — 12 speakers:
 1. [Brian Donovan](https://www.youtube.com/watch?v=7Y00CIIktIU&t=659s) (3m 05s)
 2. [Adam Goodman](https://www.youtube.com/watch?v=7Y00CIIktIU&t=866s) (3m 13s)
-3. [James Nichols](https://www.youtube.com/watch?v=7Y00CIIktIU&t=1063s) (1m 11s)
+3. [James Nichols](https://www.youtube.com/watch?v=7Y00CIIktIU&t=1069s) (2m 54s)
 4. [Alvin Poon](https://www.youtube.com/watch?v=7Y00CIIktIU&t=1245s) (3m 08s)
 5. [Adam Grant](https://www.youtube.com/watch?v=7Y00CIIktIU&t=1437s) (2m 51s)
 6. [Arthur Thomas](https://www.youtube.com/watch?v=7Y00CIIktIU&t=1610s) (3m 15s)
-7. [Tom Stulberg](https://www.youtube.com/watch?v=7Y00CIIktIU&t=1811s) (1m 11s)
+7. [Tom Stulberg](https://www.youtube.com/watch?v=7Y00CIIktIU&t=1835s) (3m 50s)
 8. [Henry Herskovitz](https://www.youtube.com/watch?v=7Y00CIIktIU&t=2067s) (3m 06s)
 9. [Alex Zittleman](https://www.youtube.com/watch?v=7Y00CIIktIU&t=2257s) (3m 19s)
 10. [Ralph McKee](https://www.youtube.com/watch?v=7Y00CIIktIU&t=2461s) (3m 13s)

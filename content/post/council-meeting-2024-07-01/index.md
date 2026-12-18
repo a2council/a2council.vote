@@ -59,9 +59,9 @@ There were no public hearings on the docket. 
 1. [Greg Pratt](https://www.youtube.com/watch?v=IP4uaH2Vtsk&t=225s) (2m 39s)
 2. [Kathy Griswold](https://www.youtube.com/watch?v=IP4uaH2Vtsk&t=388s) (2m 58s)
 3. [Ralph Mckee](https://www.youtube.com/watch?v=IP4uaH2Vtsk&t=571s) (4m 25s)
-4. [Alan Haber](https://www.youtube.com/watch?v=IP4uaH2Vtsk&t=840s) (0m 39s)
-5. [Eleanore Ablan-Owen](https://www.youtube.com/watch?v=IP4uaH2Vtsk&t=883s) (3m 36s)
-6. [Ann Hanson](https://www.youtube.com/watch?v=IP4uaH2Vtsk&t=1103s) (2m 33s)
+4. [Alan Haber](https://www.youtube.com/watch?v=IP4uaH2Vtsk&t=904s) (3m 16s)
+5. [Eleanore Ablan-Owen](https://www.youtube.com/watch?v=IP4uaH2Vtsk&t=1121s) (2m 29s)
+6. [Ann Hanson](https://www.youtube.com/watch?v=IP4uaH2Vtsk&t=1280s) (2m 58s)
 
 ### Votes
 

@@ -54,11 +54,12 @@ There were three public hearings on small township annexations. DB-1, 2, and 3 w
 5. [Jennifer Heimberg](https://www.youtube.com/watch?v=MWj5B5ZKGxY&t=1366s) (no-show)
 6. [Henry Herskovitz](https://www.youtube.com/watch?v=MWj5B5ZKGxY&t=1395s) (3m 03s)
 
-**Public Hearing (`PH-1`: Brixmor Annexation, 0.05 Acres, 110 Algebe Way (R-24-253))** ([start](https://www.youtube.com/watch?v=MWj5B5ZKGxY&t=4614s)) — 0 speakers.
+**Public Hearing (`PH-1`: 24-0803   Enactment No:       R-24-253                                    Held and Closed Held and Closed Resolution to Approve the Brixmor Annexation, 0.05 Acres, 110 Algebe Way)** ([start](https://www.youtube.com/watch?v=MWj5B5ZKGxY&t=4614s)) — 0 speakers.
 
-**Public Hearing (`PH-2`: 3474 East Huron River Drive Annexation, 1.66 Acres (R-24-254))** ([start](https://www.youtube.com/watch?v=MWj5B5ZKGxY&t=4654s)) — 0 speakers.
+**Public Hearing (`PH-2`: 24-0838   Enactment No:       R-24-254                                    Held and Closed Held and Closed Resolution to Approve the 3474 East Huron River Drive Annexation, 1.66 Acres)** ([start](https://www.youtube.com/watch?v=MWj5B5ZKGxY&t=4654s)) — 0 speakers.
 
-**Public Hearing (`PH-3`: Loo Annexation, 0.51 Acres, 444 Huntington Place (R-24-255))** ([start](https://www.youtube.com/watch?v=MWj5B5ZKGxY&t=4694s)) — 0 speakers.
+**Public Hearing (`PH-3`: 24-0848   Enactment No:       R-24-255                                     Held and Closed Held and Closed Resolution to Approve the Loo Annexation , 0.51 Acres, 444 Huntington Place)** ([start](https://www.youtube.com/watch?v=MWj5B5ZKGxY&t=4694s)) — 1 speakers:
+1. [An unknown speaker](https://www.youtube.com/watch?v=MWj5B5ZKGxY&t=4712s) (0m 37s)
 
 ### Votes
 

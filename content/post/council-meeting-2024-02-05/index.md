@@ -57,16 +57,19 @@ On to the Resolutions. [DC-1](https://a2gov.legistar.com/LegislationDetail.aspx
 14. [Tom Stulberg](https://www.youtube.com/watch?v=Dt3TsAPXKk0&t=3056s) (0m 48s)
 15. [Steven Beattie](https://www.youtube.com/watch?v=Dt3TsAPXKk0&t=3108s) (2m 30s)
 
-**General Public Comment (Continued)** ([start](https://www.youtube.com/watch?v=Dt3TsAPXKk0&t=3261s)) — 1 speaker:
+**Public Hearing (`PH-1`: Fire Department Ambulance Transport and Lift Assists Fees (8 Votes Required))** ([start](https://www.youtube.com/watch?v=Dt3TsAPXKk0&t=4747s)) — 2 speakers:
+1. [Zach Damon](https://www.youtube.com/watch?v=Dt3TsAPXKk0&t=4778s) (3m 14s)
+2. [Michelle Hughes](https://www.youtube.com/watch?v=Dt3TsAPXKk0&t=4979s) (1m 37s)
+
+**Public Hearing (`PH-2`: 24-0129   Public Hearing for the Stone School Road Sidewalk Special Assessment (District No. 64 - Eisenhower to Packard))** ([start](https://www.youtube.com/watch?v=Dt3TsAPXKk0&t=5111s)) — 5 speakers:
+1. [Scott Munzel](https://www.youtube.com/watch?v=Dt3TsAPXKk0&t=5130s) (2m 52s)
+2. [Brandon Dimcheff](https://www.youtube.com/watch?v=Dt3TsAPXKk0&t=5343s) (0m 27s)
+3. [Luiz Vazquez](https://www.youtube.com/watch?v=Dt3TsAPXKk0&t=5384s) (1m 03s)
+4. [Adam Jaskiewicz](https://www.youtube.com/watch?v=Dt3TsAPXKk0&t=5451s) (0m 27s)
+5. [Michelle Hughes](https://www.youtube.com/watch?v=Dt3TsAPXKk0&t=5492s) (0m 56s)
+
+**General Public Comment (Continued)** — 1 speakers:
 1. [Matthew Bossart](https://www.youtube.com/watch?v=Dt3TsAPXKk0&t=3264s) (3m 56s)
-
-**Public Hearing (`PH-1`: 8 Votes Required Ordinance)** ([start](https://www.youtube.com/watch?v=Dt3TsAPXKk0&t=4747s)) — 1 speakers:
-1. [Michelle Hughes](https://www.youtube.com/watch?v=Dt3TsAPXKk0&t=4979s) (1m 37s)
-
-**Public Hearing (`PH-2`: Stone School Road Sidewalk Special Assessment, District No. 64 (24-0129)** ([start](https://www.youtube.com/watch?v=Dt3TsAPXKk0&t=5111s)) — 2 speakers:
-1. [Luiz Vazquez](https://www.youtube.com/watch?v=Dt3TsAPXKk0&t=5384s) (1m 03s)
-2. [Adam Jaskiewicz](https://www.youtube.com/watch?v=Dt3TsAPXKk0&t=5451s) (0m 27s)
-
 
 ### Votes
 

@@ -43,9 +43,12 @@ Here's the [YouTube video](https://www.youtube.com/watch?v=_sL7lxIcz-c) of the m
 6. [Evan Souliotis](https://www.youtube.com/watch?v=_sL7lxIcz-c&t=1396s) (3m 10s)
 7. [Adam Goodman](https://www.youtube.com/watch?v=_sL7lxIcz-c&t=1588s) (3m 26s)
 
-**Public Hearing (`PH-1`: Chapter 55 Zoning Ordinance)** ([start](https://www.youtube.com/watch?v=_sL7lxIcz-c&t=2689s)) — 0 speakers.
+**Public Hearing (`PH-1`: Chapter 55 Zoning Ordinance)** ([start](https://www.youtube.com/watch?v=_sL7lxIcz-c&t=2689s)) — 2 speakers:
+1. [A resident (Hartman)](https://www.youtube.com/watch?v=_sL7lxIcz-c&t=2723s) (0m 30s)
+2. [Ken Garber](https://www.youtube.com/watch?v=_sL7lxIcz-c&t=2779s) (1m 50s)
 
-**Public Hearing (`PH-2`: 3380 Nixon Road - Owl Creek Phase 2 Site Plan and Development Agreement (R-24-343))** ([start](https://www.youtube.com/watch?v=_sL7lxIcz-c&t=2878s)) — 0 speakers.
+**Public Hearing (`PH-2`: 24-1009   Enactment No:       R-24-343                                      Held and Closed Held and Closed Resolution to Approve the 3380 Nixon Road - Owl Creek Phase 2 Site Plan and Development Agreement)** ([start](https://www.youtube.com/watch?v=_sL7lxIcz-c&t=2926s)) — 1 speakers:
+1. [Ken Garber](https://www.youtube.com/watch?v=_sL7lxIcz-c&t=2945s) (2m 28s)
 
 ### Votes
 

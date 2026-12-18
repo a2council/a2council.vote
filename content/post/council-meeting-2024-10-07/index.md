@@ -56,9 +56,11 @@ Here's the [YouTube video](https://www.youtube.com/watch?v=h4zH_Qm16SM) of the m
 
 **Public Hearing (`PH-2`: Chapter 55 Unified Development Code Ordinance)** ([start](https://www.youtube.com/watch?v=h4zH_Qm16SM&t=4749s)) — 0 speakers.
 
-**Public Hearing (`PH-3`: Chapter 102 Home Energy Rating Disclosure Ordinance)** ([start](https://www.youtube.com/watch?v=h4zH_Qm16SM&t=4797s)) — 0 speakers.
+**Public Hearing (`PH-3`: Chapter 102 Home Energy Rating Disclosure Ordinance)** ([start](https://www.youtube.com/watch?v=h4zH_Qm16SM&t=4797s)) — 2 speakers:
+1. [Todd Waller](https://www.youtube.com/watch?v=h4zH_Qm16SM&t=4814s) (3m 06s)
+2. [Kristen Mills](https://www.youtube.com/watch?v=h4zH_Qm16SM&t=5008s) (2m 20s)
 
-**Public Hearing (`PH-4`: 300-312 E. Huron Redevelopment Brownfield Plan (R-24-393))** ([start](https://www.youtube.com/watch?v=h4zH_Qm16SM&t=5183s)) — 1 speakers:
+**Public Hearing (`PH-4`: 24-1734   Enactment No:      R-24-393                                    Held and Closed Held and Closed Resolution to Approve the 300-312 E. Huron Redevelopment Brownfield Plan)** ([start](https://www.youtube.com/watch?v=h4zH_Qm16SM&t=5183s)) — 1 speakers:
 1. [Ken Garber](https://www.youtube.com/watch?v=h4zH_Qm16SM&t=5200s) (2m 53s)
 
 ### Votes
