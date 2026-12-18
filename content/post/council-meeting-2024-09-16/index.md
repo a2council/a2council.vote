@@ -25,10 +25,34 @@ image:
 #   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
 #   Otherwise, set `projects = []`.
 projects: []
+youtube_id: "1_DH-IaTK2M"
 ---
 
 Here's the [agenda](http://a2gov.legistar.com/MeetingDetail.aspx?ID=1141282&GUID=23A3240C-85FC-4BBE-B6C0-8F8876E632FC). 
 
 Here's the [YouTube video](https://www.youtube.com/watch?v=1_DH-IaTK2M) of the meeting.
+
+### Public Comment
+
+**General Public Comment (Reserved Time)** ([start](https://www.youtube.com/watch?v=1_DH-IaTK2M&t=1115s)) — 11 speakers:
+1. [Jennifer Hall](https://www.youtube.com/watch?v=1_DH-IaTK2M&t=1133s) (3m 17s)
+2. [Matthew Weber](https://www.youtube.com/watch?v=1_DH-IaTK2M&t=1332s) (2m 24s)
+3. [Kendra Markle](https://www.youtube.com/watch?v=1_DH-IaTK2M&t=1480s) (2m 12s)
+4. [Jessica Riley](https://www.youtube.com/watch?v=1_DH-IaTK2M&t=1616s) (3m 23s)
+5. [Cydney Heed](https://www.youtube.com/watch?v=1_DH-IaTK2M&t=1829s) (2m 49s)
+6. [Ian Robinson](https://www.youtube.com/watch?v=1_DH-IaTK2M&t=2002s) (3m 16s)
+7. [Beth Ping](https://www.youtube.com/watch?v=1_DH-IaTK2M&t=2202s) (3m 04s)
+8. [Zach Damon](https://www.youtube.com/watch?v=1_DH-IaTK2M&t=2389s) (3m 10s)
+9. [Alex Lowe](https://www.youtube.com/watch?v=1_DH-IaTK2M&t=2583s) (2m 37s)
+10. [Leticia Horry](https://www.youtube.com/watch?v=1_DH-IaTK2M&t=2744s) (3m 13s)
+11. [Kathy Griswold](https://www.youtube.com/watch?v=1_DH-IaTK2M&t=2941s) (3m 09s)
+
+**Public Hearing (`PH-1`: Chapter 55 Unified Development Code Ordinance)** ([start](https://www.youtube.com/watch?v=1_DH-IaTK2M&t=3587s)) — 0 speakers.
+
+**Public Hearing (`PH-2`: Chapter 75 Leaf Blowers Ordinance)** ([start](https://www.youtube.com/watch?v=1_DH-IaTK2M&t=3657s)) — 2 speakers:
+1. [Ken Garber](https://www.youtube.com/watch?v=1_DH-IaTK2M&t=3679s) (2m 33s)
+2. [Alex Lowe](https://www.youtube.com/watch?v=1_DH-IaTK2M&t=3849s) (0m 53s)
+
+### Votes
 
 {{< voting_chart path="chart.csv" header="true" caption="Voting Chart" >}}
