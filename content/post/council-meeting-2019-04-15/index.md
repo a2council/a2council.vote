@@ -44,7 +44,7 @@ The meeting opened with 2 introduction(s): [City Administrator’s Presentation 
 5. [Fadwa Ashur](https://www.youtube.com/watch?v=lopkSrIOyCs&t=5754s) (3m 35s)
 6. [Frank Speek](https://www.youtube.com/watch?v=lopkSrIOyCs&t=6003s) (1m 47s)
 
-**Public Hearing (`PH-1`: An Ordinance to Amend Chapter 55 (Zoning), Zoning of 0.6 Acre from C2B)** ([start](https://www.youtube.com/watch?v=lopkSrIOyCs&t=8934s)) — 4 speakers:
+**Public Hearing (`PH-1`: An Ordinance to Amend Chapter 55 (Zoning), Zoning of 0.6 Acre from C2B (Business Service District) to R2A (Two-Family Dwelling District), including 606, 610, 614, 616, 618, 622, and 628 South Ashley Street)** ([start](https://www.youtube.com/watch?v=lopkSrIOyCs&t=8934s)) — 4 speakers:
 1. [Terry Drent](https://www.youtube.com/watch?v=lopkSrIOyCs&t=8967s) (2m 48s)
 2. [Mary Jean Raab](https://www.youtube.com/watch?v=lopkSrIOyCs&t=9135s) (2m 29s)
 3. [A resident of the neighborhood](https://www.youtube.com/watch?v=lopkSrIOyCs&t=9284s) (0m 47s)

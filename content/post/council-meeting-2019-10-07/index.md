@@ -30,7 +30,7 @@ youtube_id: "0hv34g288J4"
 
 Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=9401&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1) and the [YouTube video](https://www.youtube.com/watch?v=0hv34g288J4) of the meeting.
 
-The agenda includes 22 consent agenda item(s), 6 public hearing(s), 4 ordinance second reading(s), 4 ordinance first reading(s), and 8.
+The agenda includes 22 consent agenda item(s), 6 public hearing(s), 4 ordinance second reading(s), 4 ordinance first reading(s), and 8 resolution(s).
 
 The meeting opened with 2 introduction(s): [Proclamation for Fire Prevention Week 2019](https://www.youtube.com/watch?v=0hv34g288J4&t=773s) (`INT-1`), [Independent Community Police Oversight Commission (ICPOC) Update](https://www.youtube.com/watch?v=0hv34g288J4&t=870s) (`INT-2`).
 
@@ -95,7 +95,7 @@ The meeting opened with 2 introduction(s): [Proclamation for Fire Prevention Wee
 10. [Nick Satiel](https://www.youtube.com/watch?v=0hv34g288J4&t=9854s) (3m 05s)
 11. [Tisha Montague](https://www.youtube.com/watch?v=0hv34g288J4&t=10056s) (1m 00s)
 
-**Public Hearing (`PH-6`: An Ordinance to Amend the Title of all Sections of and to Add a New)** ([start](https://www.youtube.com/watch?v=0hv34g288J4&t=10121s)) — 2 speakers:
+**Public Hearing (`PH-6`: An Ordinance to Amend the Title of all Sections of and to Add a New Section 7:613 to Chapter 96 (Medical Marijuana Facilities))** ([start](https://www.youtube.com/watch?v=0hv34g288J4&t=10121s)) — 2 speakers:
 1. [Diane Giannola](https://www.youtube.com/watch?v=0hv34g288J4&t=10142s) (0m 47s)
 2. [Brian Fenech](https://www.youtube.com/watch?v=0hv34g288J4&t=10193s) (1m 32s)
 

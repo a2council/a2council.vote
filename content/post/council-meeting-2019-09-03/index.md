@@ -30,7 +30,7 @@ youtube_id: "HbzSv0s-S68"
 
 Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=9399&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1) and the [YouTube video](https://www.youtube.com/watch?v=HbzSv0s-S68) of the meeting.
 
-The agenda includes 1 mayoral appointment(s), 21 consent agenda item(s), 2 public hearing(s), 2 ordinance second reading(s), 1 ordinance first reading(s), and 11.
+The agenda includes 1 mayoral appointment(s), 21 consent agenda item(s), 2 public hearing(s), 2 ordinance second reading(s), 1 ordinance first reading(s), and 11 resolution(s).
 
 The meeting opened with 1 introduction(s): [University of Michigan - Presentation of Infrastructure Improvement Plans](https://www.youtube.com/watch?v=HbzSv0s-S68&t=453s) (`INT-1`).
 

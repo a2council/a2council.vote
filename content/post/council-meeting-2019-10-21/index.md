@@ -30,7 +30,7 @@ youtube_id: "HXCOvFMEnt8"
 
 Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=9402&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1) and the [YouTube video](https://www.youtube.com/watch?v=HXCOvFMEnt8) of the meeting.
 
-The agenda includes 1 mayoral appointment(s), 7 consent agenda item(s), 5 public hearing(s), 2 ordinance second reading(s), 3 ordinance first reading(s), and 9.
+The agenda includes 1 mayoral appointment(s), 7 consent agenda item(s), 5 public hearing(s), 2 ordinance second reading(s), 3 ordinance first reading(s), and 9 resolution(s).
 
 The meeting opened with 1 introduction(s): [Proclamation Recognizing October as Co-op Month in Ann Arbor](https://www.youtube.com/watch?v=HXCOvFMEnt8&t=396s) (`INT-1`).
 
