@@ -32,7 +32,7 @@ Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=9393&GID
 
 The agenda includes 24 consent agenda item(s), 4 public hearing(s), 3 ordinance second reading(s), 5 ordinance first reading(s), and 6 resolution(s).
 
-The meeting opened with 2 introduction(s): [Annual Historic District Commission Awards](https://www.youtube.com/watch?v=GvJr7Yt-qS0&t=665s) (`INT-1`), [Ray Detter Local History Award to Ann Arbor High School Students Sponsors:](https://www.youtube.com/watch?v=GvJr7Yt-qS0&t=797s) (`INT-2`).
+The meeting opened with 2 introduction(s): [Annual Historic District Commission Awards](https://www.youtube.com/watch?v=GvJr7Yt-qS0&t=665s) (`INT-1`), [Ray Detter Local History Award to Ann Arbor High School Students ](https://www.youtube.com/watch?v=GvJr7Yt-qS0&t=797s) (`INT-2`).
 
 ### Public Comment
 

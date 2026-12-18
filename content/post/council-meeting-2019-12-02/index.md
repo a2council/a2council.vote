@@ -29,9 +29,9 @@ projects: []
 
 Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=9405&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1) and the [Internet Archive CTN video](https://archive.org/details/ctnaa-City_Council_Meeting_12-2-19) of the meeting (the original YouTube stream is unavailable).
 
-The agenda includes 1 mayoral appointment(s), 11 consent agenda item(s), 3 public hearing(s), 1 ordinance second reading(s), 1 ordinance first reading(s), and 7 resolution(s).
+The agenda includes 1 mayoral appointment(s), 11 consent agenda item(s), 3 public hearing(s), 1 ordinance second reading(s), 1 ordinance first reading(s), and 9 resolution(s).
 
-The meeting opened with 1 introduction(s): [HUD Awards 90 New Vouchers for Non-Elderly Households with a Disability (NED) to the Ann Arbor Housing Commission Sponsors:](https://archive.org/details/ctnaa-City_Council_Meeting_12-2-19?start=448) (`INT-1`).
+The meeting opened with 1 introduction(s): [HUD Awards 90 New Vouchers for Non-Elderly Households with a Disability (NED) to the Ann Arbor Housing Commission ](https://archive.org/details/ctnaa-City_Council_Meeting_12-2-19?start=448) (`INT-1`).
 
 ### Public Comment
 

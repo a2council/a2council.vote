@@ -44,20 +44,21 @@ The meeting opened with 2 introduction(s): [Welcome and Introduction of City Ass
 5. [Jessica Chen](https://www.youtube.com/watch?v=gs_sVqUOocw&t=1635s) (2m 53s)
 6. [Mark Koroi](https://www.youtube.com/watch?v=gs_sVqUOocw&t=1821s) (3m 21s)
 
-**Public Hearing (`PH-2`: An Ordinance to Amend the Zoning Map, Being a Part of Section 5:10.2 of)** ([start](https://www.youtube.com/watch?v=gs_sVqUOocw&t=2985s)) — 13 speakers:
+**Public Hearing (`PH-2`: An Ordinance to Amend the Zoning Map, Being a Part of Section 5:10.2 of)** ([start](https://www.youtube.com/watch?v=gs_sVqUOocw&t=2985s)) — 14 speakers:
 1. [Ethel Potts](https://www.youtube.com/watch?v=gs_sVqUOocw&t=3025s) (2m 06s)
 2. [John Rasmussen](https://www.youtube.com/watch?v=gs_sVqUOocw&t=3151s) (1m 23s)
 3. [Jeff Crockett](https://www.youtube.com/watch?v=gs_sVqUOocw&t=3236s) (3m 03s)
 4. [Chris Crockett](https://www.youtube.com/watch?v=gs_sVqUOocw&t=3431s) (2m 53s)
 5. [David Silkworth](https://www.youtube.com/watch?v=gs_sVqUOocw&t=3620s) (2m 48s)
-6. [Edward Vielmetti](https://www.youtube.com/watch?v=gs_sVqUOocw&t=3793s) (3m 35s)
-7. [Karen White](https://www.youtube.com/watch?v=gs_sVqUOocw&t=4059s) (0m 57s)
-8. [Mark Koroi](https://www.youtube.com/watch?v=gs_sVqUOocw&t=4121s) (0m 50s)
-9. [Victoria Pebbles](https://www.youtube.com/watch?v=gs_sVqUOocw&t=4183s) (2m 43s)
-10. [Bradley Moore](https://www.youtube.com/watch?v=gs_sVqUOocw&t=4354s) (2m 45s)
-11. [Jeff Maheny](https://www.youtube.com/watch?v=gs_sVqUOocw&t=4530s) (2m 58s)
-12. [Kathy Keinath](https://www.youtube.com/watch?v=gs_sVqUOocw&t=4718s) (1m 05s)
-13. [Tom Stulberg](https://www.youtube.com/watch?v=gs_sVqUOocw&t=4786s) (2m 59s)
+6. [Edward Vielmetti](https://www.youtube.com/watch?v=gs_sVqUOocw&t=3793s) (3m 04s)
+7. [Unknown resident (920 Catherine)](https://www.youtube.com/watch?v=gs_sVqUOocw&t=3977s) (1m 22s)
+8. [Karen White](https://www.youtube.com/watch?v=gs_sVqUOocw&t=4059s) (0m 57s)
+9. [Mark Koroi](https://www.youtube.com/watch?v=gs_sVqUOocw&t=4121s) (0m 50s)
+10. [Victoria Pebbles](https://www.youtube.com/watch?v=gs_sVqUOocw&t=4183s) (2m 43s)
+11. [Bradley Moore](https://www.youtube.com/watch?v=gs_sVqUOocw&t=4354s) (2m 45s)
+12. [Jeff Maheny](https://www.youtube.com/watch?v=gs_sVqUOocw&t=4530s) (2m 58s)
+13. [Kathy Keinath](https://www.youtube.com/watch?v=gs_sVqUOocw&t=4718s) (1m 05s)
+14. [Tom Stulberg](https://www.youtube.com/watch?v=gs_sVqUOocw&t=4786s) (2m 59s)
 
 **Public Hearing (`PH-3`: Resolution to Approve The Garnet Site Plan and Development Agreement, 325 East Summit Street)** ([start](https://www.youtube.com/watch?v=gs_sVqUOocw&t=4985s)) — 2 speakers:
 1. [Bradley Moore](https://www.youtube.com/watch?v=gs_sVqUOocw&t=4990s) (2m 18s)

@@ -32,7 +32,7 @@ Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=9400&GID
 
 The agenda includes 1 mayoral appointment(s), 13 consent agenda item(s), 4 public hearing(s), 2 ordinance second reading(s), 2 ordinance first reading(s), and 12 resolution(s).
 
-The meeting opened with 3 introduction(s): [Proclamation Recognizing September 17-23, 2019 as Constitution Week](https://www.youtube.com/watch?v=MUEAVIU4opg&t=577s) (`INT-1`), [Celebrating Recovery Month 2019](https://www.youtube.com/watch?v=MUEAVIU4opg&t=652s) (`INT-2`), [Report Regarding 50th Anniversary Hikone-Ann Arbor Sister City Relationship Sponsors:](https://www.youtube.com/watch?v=MUEAVIU4opg&t=749s) (`INT-3`).
+The meeting opened with 3 introduction(s): [Proclamation Recognizing September 17-23, 2019 as Constitution Week](https://www.youtube.com/watch?v=MUEAVIU4opg&t=577s) (`INT-1`), [Celebrating Recovery Month 2019](https://www.youtube.com/watch?v=MUEAVIU4opg&t=652s) (`INT-2`), [Report Regarding 50th Anniversary Hikone-Ann Arbor Sister City Relationship ](https://www.youtube.com/watch?v=MUEAVIU4opg&t=749s) (`INT-3`).
 
 ### Public Comment
 

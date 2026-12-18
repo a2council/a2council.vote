@@ -30,7 +30,7 @@ youtube_id: "wf3XzUiiwKo"
 
 Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=9389&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1) and the [YouTube video](https://www.youtube.com/watch?v=wf3XzUiiwKo) of the meeting.
 
-The agenda includes 14 consent agenda item(s), 1 public hearing(s), 2 ordinance second reading(s), and 6 resolution(s).
+The agenda includes 14 consent agenda item(s), 1 public hearing(s), 1 ordinance second reading(s), and 6 resolution(s).
 
 The meeting opened with 2 introduction(s): [Student Advisory Council (SAC) Report Presentation](https://www.youtube.com/watch?v=wf3XzUiiwKo&t=468s) (`INT-1`), [Recognition of Ann Arbor Staff for Assistance to Grand Rapids](https://www.youtube.com/watch?v=wf3XzUiiwKo&t=499s) (`INT-2`).
 

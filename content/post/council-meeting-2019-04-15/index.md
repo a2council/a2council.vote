@@ -44,15 +44,19 @@ The meeting opened with 2 introduction(s): [City Administrator’s Presentation 
 5. [Fadwa Ashur](https://www.youtube.com/watch?v=lopkSrIOyCs&t=5754s) (3m 35s)
 6. [Frank Speek](https://www.youtube.com/watch?v=lopkSrIOyCs&t=6003s) (1m 47s)
 
-**Public Hearing (`PH-1`: An Ordinance to Amend Chapter 55 (Zoning), Zoning of 0.6 Acre from C2B)** ([start](https://www.youtube.com/watch?v=lopkSrIOyCs&t=8934s)) — 2 speakers:
-1. [Terry Drent](https://www.youtube.com/watch?v=lopkSrIOyCs&t=8967s) (2m 44s)
-2. [Mary Jean Raab](https://www.youtube.com/watch?v=lopkSrIOyCs&t=9135s) (3m 35s)
+**Public Hearing (`PH-1`: An Ordinance to Amend Chapter 55 (Zoning), Zoning of 0.6 Acre from C2B)** ([start](https://www.youtube.com/watch?v=lopkSrIOyCs&t=8934s)) — 4 speakers:
+1. [Terry Drent](https://www.youtube.com/watch?v=lopkSrIOyCs&t=8967s) (2m 48s)
+2. [Mary Jean Raab](https://www.youtube.com/watch?v=lopkSrIOyCs&t=9135s) (2m 29s)
+3. [A resident of the neighborhood](https://www.youtube.com/watch?v=lopkSrIOyCs&t=9284s) (0m 47s)
+4. [Stephon Bagne](https://www.youtube.com/watch?v=lopkSrIOyCs&t=9340s) (2m 20s)
 
-**Public Hearing (`PH-2`: An Ordinance to Amend Chapter 55 (Unified Development Code),)** ([start](https://www.youtube.com/watch?v=lopkSrIOyCs&t=9482s)) — 4 speakers:
-1. [Joseph Huber](https://www.youtube.com/watch?v=lopkSrIOyCs&t=9653s) (3m 05s)
-2. [Lesli Hoey](https://www.youtube.com/watch?v=lopkSrIOyCs&t=9842s) (1m 06s)
-3. [Jeffrey Starman](https://www.youtube.com/watch?v=lopkSrIOyCs&t=9912s) (1m 37s)
-4. [Jennifer Langenburg](https://www.youtube.com/watch?v=lopkSrIOyCs&t=10013s) (1m 29s)
+**Public Hearing (`PH-2`: An Ordinance to Amend Chapter 55 (Unified Development Code),)** ([start](https://www.youtube.com/watch?v=lopkSrIOyCs&t=9482s)) — 6 speakers:
+1. [Owner of 506 and 512 W. Hoover (GHP Madison, LLC)](https://www.youtube.com/watch?v=lopkSrIOyCs&t=9514s) (1m 21s)
+2. [Owner of 1002 Byron Court](https://www.youtube.com/watch?v=lopkSrIOyCs&t=9604s) (0m 37s)
+3. [Joseph Huber](https://www.youtube.com/watch?v=lopkSrIOyCs&t=9653s) (3m 05s)
+4. [Lesli Hoey](https://www.youtube.com/watch?v=lopkSrIOyCs&t=9842s) (1m 06s)
+5. [Jeffrey Starman](https://www.youtube.com/watch?v=lopkSrIOyCs&t=9912s) (1m 37s)
+6. [Jennifer Langenburg](https://www.youtube.com/watch?v=lopkSrIOyCs&t=10013s) (1m 29s)
 
 ### Votes
 

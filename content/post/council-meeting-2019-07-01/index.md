@@ -57,13 +57,16 @@ The meeting opened with 1 introduction(s): [Proclamation Recognizing Roger Moon 
 7. [Doug Kelbaugh](https://www.youtube.com/watch?v=Ex9cMzANo-Q&t=6142s) (1m 27s)
 8. [David Derita](https://www.youtube.com/watch?v=Ex9cMzANo-Q&t=6233s) (2m 59s)
 
-**Public Hearing (`PH-3`: 841 Broadway Brownfield Plan)** ([start](https://www.youtube.com/watch?v=Ex9cMzANo-Q&t=6416s)) — 2 speakers:
+**Public Hearing (`PH-3`: 841 Broadway Brownfield Plan)** ([start](https://www.youtube.com/watch?v=Ex9cMzANo-Q&t=6416s)) — 4 speakers:
 1. [Vince Caruso](https://www.youtube.com/watch?v=Ex9cMzANo-Q&t=6421s) (3m 00s)
-2. [David Silkworth](https://www.youtube.com/watch?v=Ex9cMzANo-Q&t=6605s) (3m 35s)
+2. [David Silkworth](https://www.youtube.com/watch?v=Ex9cMzANo-Q&t=6605s) (2m 50s)
+3. [Owner of 603 Swift](https://www.youtube.com/watch?v=Ex9cMzANo-Q&t=6775s) (1m 58s)
+4. [Representative of the Roxbury Group](https://www.youtube.com/watch?v=Ex9cMzANo-Q&t=6910s) (2m 30s)
 
-**Public Hearing (`PH-4`: 841 Broadway PUD Area Plan)** ([start](https://www.youtube.com/watch?v=Ex9cMzANo-Q&t=7076s)) — 2 speakers:
-1. [Andy Walker](https://www.youtube.com/watch?v=Ex9cMzANo-Q&t=7093s) (3m 35s)
-2. [Doug Kelbaugh](https://www.youtube.com/watch?v=Ex9cMzANo-Q&t=7354s) (1m 04s)
+**Public Hearing (`PH-4`: 841 Broadway PUD Area Plan)** ([start](https://www.youtube.com/watch?v=Ex9cMzANo-Q&t=7076s)) — 3 speakers:
+1. [Andy Walker](https://www.youtube.com/watch?v=Ex9cMzANo-Q&t=7093s) (1m 14s)
+2. [Representative of the development team](https://www.youtube.com/watch?v=Ex9cMzANo-Q&t=7167s) (2m 58s)
+3. [Doug Kelbaugh](https://www.youtube.com/watch?v=Ex9cMzANo-Q&t=7355s) (1m 04s)
 
 ### Votes
 

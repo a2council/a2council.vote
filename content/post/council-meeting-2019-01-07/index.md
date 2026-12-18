@@ -46,6 +46,11 @@ The agenda includes 4 consent agenda item(s), 2 public hearing(s), 2 ordinance f
 9. [Lorraine Shapiro](https://www.youtube.com/watch?v=pnvoOvgbUbU&t=2027s) (3m 12s)
 10. [Lefiest Galimore](https://www.youtube.com/watch?v=pnvoOvgbUbU&t=2222s) (2m 10s)
 
+**Public Hearing (`PH-1`: An Ordinance to Amend Sections 2:63 and 2:64 of Chapter 29 (Change Water, Sewer, and Stormwater Rates) of Title II of the Code of the City of Ann Arbor)** ([start](https://www.youtube.com/watch?v=pnvoOvgbUbU&t=3090s)) — 1 speaker:
+1. [Paul Berry](https://www.youtube.com/watch?v=pnvoOvgbUbU&t=3115s) (1m 35s)
+
+**Public Hearing (`PH-2`: Resolution to Approve the 715 Heather Way Annexation, 0.52 Acre)** ([start](https://www.youtube.com/watch?v=pnvoOvgbUbU&t=3223s)) — 0 speakers.
+
 ### Votes
 
 {{< voting_chart path="chart.csv" header="true" caption="Voting Chart" >}}

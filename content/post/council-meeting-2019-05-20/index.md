@@ -45,6 +45,20 @@ The agenda includes 1 mayoral appointment(s), 4 consent agenda item(s), 2 ordina
 8. [Kristine Olsson](https://www.youtube.com/watch?v=yhln5GIpfOY&t=1137s) (2m 47s)
 9. [Wayne Appleyard](https://www.youtube.com/watch?v=yhln5GIpfOY&t=1308s) (3m 17s)
 10. [Jan Davies-McDermot](https://www.youtube.com/watch?v=yhln5GIpfOY&t=1507s) (2m 25s)
+**Public Hearing (`PH-1`: Resolution No. 4 - Confirming the Northside STEAM Safe Routes to School Sidewalk Gap Special Assessment Roll (8 Votes Required))** ([start](https://www.youtube.com/watch?v=yhln5GIpfOY&t=5042s)) — 9 speakers:
+1. [Charles Marshall](https://www.youtube.com/watch?v=yhln5GIpfOY&t=5312s) (1m 35s)
+2. [Amy Chavasse](https://www.youtube.com/watch?v=yhln5GIpfOY&t=5481s) (3m 08s)
+3. [Scott Newell](https://www.youtube.com/watch?v=yhln5GIpfOY&t=5675s) (3m 10s)
+4. [Lester Wyborny](https://www.youtube.com/watch?v=yhln5GIpfOY&t=5866s) (3m 09s)
+5. [B. John Williamson](https://www.youtube.com/watch?v=yhln5GIpfOY&t=6068s) (2m 06s)
+6. [Janet Holloway](https://www.youtube.com/watch?v=yhln5GIpfOY&t=6220s) (2m 31s)
+7. [Libby Brooks](https://www.youtube.com/watch?v=yhln5GIpfOY&t=6404s) (2m 56s)
+8. [Tom Stulberg](https://www.youtube.com/watch?v=yhln5GIpfOY&t=6602s) (2m 58s)
+9. [Carlene Colvin-Garcia](https://www.youtube.com/watch?v=yhln5GIpfOY&t=6806s) (3m 06s)
+
+**Public Hearing (`PH-2`: An Ordinance to Amend Chapter 55 (Unified Development Code), Rezoning of 0.96 Acre from TWP (Township District) to R1C (Single-Family District), Dantzler Property, 2861 Stone School)** ([start](https://www.youtube.com/watch?v=yhln5GIpfOY&t=7001s)) — 0 speakers.
+
+**Public Hearing (`PH-3`: An Ordinance to Amend Chapter 55 (Unified Development Code), Rezoning of 0.52 Acre from TWP (Township District) to R1B (Single-Family District), Ganger Property, 2660 Apple Way)** ([start](https://www.youtube.com/watch?v=yhln5GIpfOY&t=7025s)) — 0 speakers.
 
 ### Votes
 
