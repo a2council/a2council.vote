@@ -30,7 +30,7 @@ youtube_id: "0cU0Ab8u36Q"
 
 Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=9386&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1) and the [YouTube video](https://www.youtube.com/watch?v=0cU0Ab8u36Q) of the meeting.
 
-The agenda includes 1 mayoral appointment(s), 14 consent agenda item(s), 1 public hearing(s), 2 ordinance first reading(s), and 6 resolution(s).
+The agenda includes 1 mayoral appointment(s), 14 consent agenda item(s), 1 public hearing(s), 2 ordinance first reading(s), and 10.
 
 ### Public Comment
 

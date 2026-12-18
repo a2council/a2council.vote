@@ -30,7 +30,7 @@ youtube_id: "RwJtTL_UM3E"
 
 Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=9808&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1) and the [YouTube video](https://www.youtube.com/watch?v=RwJtTL_UM3E) of the meeting.
 
-The agenda includes 1 mayoral appointment(s), 16 consent agenda item(s), 4 public hearing(s), 1 ordinance second reading(s), 4 ordinance first reading(s), and 16 resolution(s).
+The agenda includes 1 mayoral appointment(s), 16 consent agenda item(s), 4 public hearing(s), 1 ordinance second reading(s), 4 ordinance first reading(s), and 15.
 
 ### Public Comment
 
@@ -46,7 +46,7 @@ The agenda includes 1 mayoral appointment(s), 16 consent agenda item(s), 4 publi
 9. [Tom Wieder](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=6373s) (3m 21s)
 10. [Tom Stulberg](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=6576s) (2m 58s)
 
-**Public Hearing (`PH-4`: An Ordinance to Amend Chapter 55 (Unified Development Code),)** ([start](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=8450s)) — 47 speakers:
+**Public Hearing (`PH-4`: Lockwood of Ann Arbor PUD)** ([start](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=8450s)) — 47 speakers:
 1. [Ethel Potts](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=8493s) (3m 08s)
 2. [Larry Works](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=8685s) (2m 06s)
 3. [Linda Rayma](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=8811s) (1m 22s)

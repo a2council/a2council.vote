@@ -30,7 +30,7 @@ youtube_id: "0hv34g288J4"
 
 Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=9401&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1) and the [YouTube video](https://www.youtube.com/watch?v=0hv34g288J4) of the meeting.
 
-The agenda includes 22 consent agenda item(s), 6 public hearing(s), 4 ordinance second reading(s), 4 ordinance first reading(s), and 7 resolution(s).
+The agenda includes 22 consent agenda item(s), 6 public hearing(s), 4 ordinance second reading(s), 4 ordinance first reading(s), and 8.
 
 The meeting opened with 2 introduction(s): [Proclamation for Fire Prevention Week 2019](https://www.youtube.com/watch?v=0hv34g288J4&t=773s) (`INT-1`), [Independent Community Police Oversight Commission (ICPOC) Update](https://www.youtube.com/watch?v=0hv34g288J4&t=870s) (`INT-2`).
 
@@ -42,10 +42,10 @@ The meeting opened with 2 introduction(s): [Proclamation for Fire Prevention Wee
 3. [Mozhgan Savabieasfahani](https://www.youtube.com/watch?v=0hv34g288J4&t=1873s) (3m 07s)
 4. [Jeff Crockett](https://www.youtube.com/watch?v=0hv34g288J4&t=2060s) (3m 13s)
 
-**Public Hearing (`PH-1`: An Ordinance to Amend Chapter 55 (Zoning), Rezoning of 0.54 Acre from)** ([start](https://www.youtube.com/watch?v=0hv34g288J4&t=3557s)) — 1 speakers:
+**Public Hearing (`PH-1`: The Glen PUD Zoning)** ([start](https://www.youtube.com/watch?v=0hv34g288J4&t=3557s)) — 1 speakers:
 1. [Jeff Crockett](https://www.youtube.com/watch?v=0hv34g288J4&t=3590s) (1m 23s)
 
-**Public Hearing (`PH-3`: An Ordinance to Amend Chapter 55 (Zoning), Rezoning of 7.7 Acres from)** ([start](https://www.youtube.com/watch?v=0hv34g288J4&t=3779s)) — 22 speakers:
+**Public Hearing (`PH-3`: 2857 Packard PUD Zoning)** ([start](https://www.youtube.com/watch?v=0hv34g288J4&t=3779s)) — 22 speakers:
 1. [Ron Lev](https://www.youtube.com/watch?v=0hv34g288J4&t=3803s) (3m 08s)
 2. [Richard Taylor](https://www.youtube.com/watch?v=0hv34g288J4&t=3991s) (1m 11s)
 3. [Emily Miller Epstein](https://www.youtube.com/watch?v=0hv34g288J4&t=4102s) (3m 08s)
@@ -82,7 +82,7 @@ The meeting opened with 2 introduction(s): [Proclamation for Fire Prevention Wee
 10. [Unknown resident](https://www.youtube.com/watch?v=0hv34g288J4&t=8330s) (0m 32s)
 11. [Pete Vincent](https://www.youtube.com/watch?v=0hv34g288J4&t=8379s) (0m 38s)
 
-**Public Hearing (`PH-5`: An Ordinance to Amend Sections 5.15, 5.16.3, 5.19.2, and 5.37.2 of)** ([start](https://www.youtube.com/watch?v=0hv34g288J4&t=8429s)) — 11 speakers:
+**Public Hearing (`PH-5`: Marijuana Retailers, Microbusinesses, and Consumption Facilities Ordinance (UDC))** ([start](https://www.youtube.com/watch?v=0hv34g288J4&t=8429s)) — 11 speakers:
 1. [Chuck Ream](https://www.youtube.com/watch?v=0hv34g288J4&t=8462s) (2m 35s)
 2. [Auro Blach](https://www.youtube.com/watch?v=0hv34g288J4&t=8637s) (2m 27s)
 3. [Diane Giannola](https://www.youtube.com/watch?v=0hv34g288J4&t=8784s) (3m 06s)

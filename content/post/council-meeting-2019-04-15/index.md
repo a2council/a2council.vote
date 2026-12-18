@@ -50,7 +50,7 @@ The meeting opened with 2 introduction(s): [City Administrator’s Presentation 
 3. [A resident of the neighborhood](https://www.youtube.com/watch?v=lopkSrIOyCs&t=9284s) (0m 47s)
 4. [Stephon Bagne](https://www.youtube.com/watch?v=lopkSrIOyCs&t=9340s) (2m 20s)
 
-**Public Hearing (`PH-2`: An Ordinance to Amend Chapter 55 (Unified Development Code),)** ([start](https://www.youtube.com/watch?v=lopkSrIOyCs&t=9482s)) — 6 speakers:
+**Public Hearing (`PH-2`: West Hoover West Davis Area Rezoning (62 Lots))** ([start](https://www.youtube.com/watch?v=lopkSrIOyCs&t=9482s)) — 6 speakers:
 1. [Owner of 506 and 512 W. Hoover (GHP Madison, LLC)](https://www.youtube.com/watch?v=lopkSrIOyCs&t=9514s) (1m 21s)
 2. [Owner of 1002 Byron Court](https://www.youtube.com/watch?v=lopkSrIOyCs&t=9604s) (0m 37s)
 3. [Joseph Huber](https://www.youtube.com/watch?v=lopkSrIOyCs&t=9653s) (3m 05s)

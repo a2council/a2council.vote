@@ -47,7 +47,7 @@ The meeting opened with 1 introduction(s): [Proclamation Recognizing Roger Moon 
 8. [Dirk Bouma](https://www.youtube.com/watch?v=Ex9cMzANo-Q&t=2216s) (3m 13s)
 9. [Dennis Gala](https://www.youtube.com/watch?v=Ex9cMzANo-Q&t=2411s) (3m 35s)
 
-**Public Hearing (`PH-2`: An Ordinance to Amend the Zoning Map Being a Part of Section 5:10.2 of)** ([start](https://www.youtube.com/watch?v=Ex9cMzANo-Q&t=4931s)) — 8 speakers:
+**Public Hearing (`PH-2`: 841 Broadway PUD Zoning)** ([start](https://www.youtube.com/watch?v=Ex9cMzANo-Q&t=4931s)) — 8 speakers:
 1. [Vince Caruso](https://www.youtube.com/watch?v=Ex9cMzANo-Q&t=4953s) (3m 06s)
 2. [Laura Strowe](https://www.youtube.com/watch?v=Ex9cMzANo-Q&t=5143s) (3m 35s)
 3. [Phil Stoll](https://www.youtube.com/watch?v=Ex9cMzANo-Q&t=5512s) (3m 01s)

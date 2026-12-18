@@ -44,7 +44,7 @@ The meeting opened with 2 introduction(s): [Welcome and Introduction of City Ass
 5. [Jessica Chen](https://www.youtube.com/watch?v=gs_sVqUOocw&t=1635s) (2m 53s)
 6. [Mark Koroi](https://www.youtube.com/watch?v=gs_sVqUOocw&t=1821s) (3m 21s)
 
-**Public Hearing (`PH-2`: An Ordinance to Amend the Zoning Map, Being a Part of Section 5:10.2 of)** ([start](https://www.youtube.com/watch?v=gs_sVqUOocw&t=2985s)) — 14 speakers:
+**Public Hearing (`PH-2`: The Garnet Conditional Rezoning, 325 E Summit)** ([start](https://www.youtube.com/watch?v=gs_sVqUOocw&t=2985s)) — 14 speakers:
 1. [Ethel Potts](https://www.youtube.com/watch?v=gs_sVqUOocw&t=3025s) (2m 06s)
 2. [John Rasmussen](https://www.youtube.com/watch?v=gs_sVqUOocw&t=3151s) (1m 23s)
 3. [Jeff Crockett](https://www.youtube.com/watch?v=gs_sVqUOocw&t=3236s) (3m 03s)

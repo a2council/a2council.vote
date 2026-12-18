@@ -30,7 +30,7 @@ youtube_id: "fk2sKsMiD2Q"
 
 Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=9384&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1) and the [YouTube video](https://www.youtube.com/watch?v=fk2sKsMiD2Q) of the meeting.
 
-The agenda includes 23 consent agenda item(s), 8 public hearing(s), 5 ordinance second reading(s), 1 ordinance first reading(s), and 5 resolution(s).
+The agenda includes 23 consent agenda item(s), 8 public hearing(s), 5 ordinance second reading(s), 1 ordinance first reading(s), and 7.
 
 ### Public Comment
 
@@ -46,7 +46,7 @@ The agenda includes 23 consent agenda item(s), 8 public hearing(s), 5 ordinance 
 9. [Michelle Woolford](https://www.youtube.com/watch?v=fk2sKsMiD2Q&t=1898s) (1m 17s)
 10. [Blaine Coleman](https://www.youtube.com/watch?v=fk2sKsMiD2Q&t=1983s) (3m 35s)
 
-**Public Hearing (`PH-1`: An Ordinance to Amend Section 2:64 of Chapter 29 (Change Sewer Rates) of Title II of the Code of the City of Ann Arbor)** ([start](https://www.youtube.com/watch?v=fk2sKsMiD2Q&t=3214s)) — 1 speaker:
+**Public Hearing (`PH-1`: An Ordinance to Amend Section 2:64 of Chapter 29 (Change Sewer Rates) of Title II of the Code of the City of Ann Arbor)** ([start](https://www.youtube.com/watch?v=fk2sKsMiD2Q&t=3214s)) — 1 speakers:
 1. [Diane Giannola](https://www.youtube.com/watch?v=fk2sKsMiD2Q&t=3235s) (2m 55s)
 
 **Public Hearing (`PH-2`: An Ordinance to Amend Chapter 55 (Unified Development Code), Rezoning of two adjacent lots totaling 1.6 Acres from R1C (Single-Family Dwelling District) to R2A (Two-Family District), 3786 & 3802 Platt Road Rezoning)** ([start](https://www.youtube.com/watch?v=fk2sKsMiD2Q&t=3421s)) — 0 speakers.
@@ -57,12 +57,12 @@ The agenda includes 23 consent agenda item(s), 8 public hearing(s), 5 ordinance 
 
 **Public Hearing (`PH-5`: An Ordinance to Amend Sections 7:605 and 7:607 of Chapter 96 (Medical Marijuana Facilities) of Title VII of the Code of the City of Ann Arbor)** ([start](https://www.youtube.com/watch?v=fk2sKsMiD2Q&t=3485s)) — 0 speakers.
 
-**Public Hearing (`PH-6`: An Ordinance to Amend Sections 1:240D, 1:240E and 1:240F of Chapter 9 (City Seal and Flag) of Title I of the Code of the City of Ann Arbor)** ([start](https://www.youtube.com/watch?v=fk2sKsMiD2Q&t=3505s)) — 1 speaker:
+**Public Hearing (`PH-6`: An Ordinance to Amend Sections 1:240D, 1:240E and 1:240F of Chapter 9 (City Seal and Flag) of Title I of the Code of the City of Ann Arbor)** ([start](https://www.youtube.com/watch?v=fk2sKsMiD2Q&t=3505s)) — 1 speakers:
 1. [Edward Vielmetti](https://www.youtube.com/watch?v=fk2sKsMiD2Q&t=3525s) (2m 49s)
 
 **Public Hearing (`PH-7`: Resolution to Approve the Ganger Annexation, 0.52 Acre, 2660 Apple Way)** ([start](https://www.youtube.com/watch?v=fk2sKsMiD2Q&t=3707s)) — 0 speakers.
 
-**Public Hearing (`PH-8`: Resolution to Approve ITC Phoenix Utility Substation Planned Project Site Plan, at 2001 Dhu Varren Road)** ([start](https://www.youtube.com/watch?v=fk2sKsMiD2Q&t=3721s)) — 1 speaker:
+**Public Hearing (`PH-8`: Resolution to Approve ITC Phoenix Utility Substation Planned Project Site Plan, at 2001 Dhu Varren Road)** ([start](https://www.youtube.com/watch?v=fk2sKsMiD2Q&t=3721s)) — 1 speakers:
 1. [Adelaide Pascaris](https://www.youtube.com/watch?v=fk2sKsMiD2Q&t=3730s) (1m 58s)
 
 ### Votes

@@ -30,7 +30,7 @@ youtube_id: "yhln5GIpfOY"
 
 Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=9392&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1) and the [YouTube video](https://www.youtube.com/watch?v=yhln5GIpfOY) of the meeting.
 
-The agenda includes 1 mayoral appointment(s), 4 consent agenda item(s), 2 ordinance second reading(s), and 17 resolution(s).
+The agenda includes 1 mayoral appointment(s), 4 consent agenda item(s), 2 ordinance second reading(s), and 18.
 
 ### Public Comment
 
@@ -45,6 +45,7 @@ The agenda includes 1 mayoral appointment(s), 4 consent agenda item(s), 2 ordina
 8. [Kristine Olsson](https://www.youtube.com/watch?v=yhln5GIpfOY&t=1137s) (2m 47s)
 9. [Wayne Appleyard](https://www.youtube.com/watch?v=yhln5GIpfOY&t=1308s) (3m 17s)
 10. [Jan Davies-McDermot](https://www.youtube.com/watch?v=yhln5GIpfOY&t=1507s) (2m 25s)
+
 **Public Hearing (`PH-1`: Resolution No. 4 - Confirming the Northside STEAM Safe Routes to School Sidewalk Gap Special Assessment Roll (8 Votes Required))** ([start](https://www.youtube.com/watch?v=yhln5GIpfOY&t=5042s)) — 9 speakers:
 1. [Charles Marshall](https://www.youtube.com/watch?v=yhln5GIpfOY&t=5312s) (1m 35s)
 2. [Amy Chavasse](https://www.youtube.com/watch?v=yhln5GIpfOY&t=5481s) (3m 08s)
