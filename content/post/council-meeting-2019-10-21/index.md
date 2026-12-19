@@ -42,6 +42,11 @@ The meeting opened with 1 introduction(s): [Proclamation Recognizing October as 
 3. [Mozhgan Savabieasfahani](https://www.youtube.com/watch?v=HXCOvFMEnt8&t=1201s) (3m 11s)
 4. [Lisa Abrams](https://www.youtube.com/watch?v=HXCOvFMEnt8&t=1399s) (3m 35s)
 
+**General Public Comment (Continued)** ([start](https://www.youtube.com/watch?v=HXCOvFMEnt8&t=10093s)) — 3 speakers:
+1. [Edward Vielmetti](https://www.youtube.com/watch?v=HXCOvFMEnt8&t=10121s) (2m 28s)
+2. [Adam Oxner](https://www.youtube.com/watch?v=HXCOvFMEnt8&t=10279s) (1m 12s)
+3. [Kenneth Bryan](https://www.youtube.com/watch?v=HXCOvFMEnt8&t=10353s) (2m 14s)
+
 ### Votes
 
 {{< voting_chart path="chart.csv" header="true" caption="Voting Chart" >}}

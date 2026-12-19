@@ -30,7 +30,7 @@ youtube_id: "gs_sVqUOocw"
 
 Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=9398&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1) and the [YouTube video](https://www.youtube.com/watch?v=gs_sVqUOocw) of the meeting.
 
-The agenda includes 15 consent agenda item(s), 4 public hearing(s), 2 ordinance second reading(s), and 1 ordinance first reading(s).
+The agenda includes 15 consent agenda item(s), 4 public hearing(s), 3 ordinance second reading(s), 1 ordinance first reading(s), and 2 resolution(s).
 
 The meeting opened with 2 introduction(s): [Welcome and Introduction of City Assessor, Gerard Markey](https://www.youtube.com/watch?v=gs_sVqUOocw&t=602s) (`INT-1`), [Welcome and Introduction of City Treasurer, Michael Pettigrew](https://www.youtube.com/watch?v=gs_sVqUOocw&t=670s) (`INT-2`).
 
@@ -63,6 +63,10 @@ The meeting opened with 2 introduction(s): [Welcome and Introduction of City Ass
 **Public Hearing (`PH-3`: Resolution to Approve The Garnet Site Plan and Development Agreement, 325 East Summit Street)** ([start](https://www.youtube.com/watch?v=gs_sVqUOocw&t=4985s)) — 2 speakers:
 1. [Bradley Moore](https://www.youtube.com/watch?v=gs_sVqUOocw&t=4990s) (2m 18s)
 2. [Ethel Potts](https://www.youtube.com/watch?v=gs_sVqUOocw&t=5135s) (0m 14s)
+
+**General Public Comment (Continued)** ([start](https://www.youtube.com/watch?v=gs_sVqUOocw&t=12601s)) — 2 speakers:
+1. [Kai Petainen](https://www.youtube.com/watch?v=gs_sVqUOocw&t=12631s) (0m 41s)
+2. [Edward Vielmetti](https://www.youtube.com/watch?v=gs_sVqUOocw&t=12694s) (2m 50s)
 
 ### Votes
 

@@ -62,6 +62,10 @@ The meeting opened with 1 introduction(s): [HUD Awards 90 New Vouchers for Non-E
 8. [Chris Johnson](https://archive.org/details/ctnaa-City_Council_Meeting_12-2-19?start=7406) (3m 06s)
 9. [John Floyd](https://archive.org/details/ctnaa-City_Council_Meeting_12-2-19?start=7592) (3m 00s)
 
+**General Public Comment (Continued)** ([start](https://archive.org/details/ctnaa-City_Council_Meeting_12-2-19?start=12212)) — 2 speakers:
+1. [Kai Petainen](https://archive.org/details/ctnaa-City_Council_Meeting_12-2-19?start=12240) (0m 30s)
+2. [Zachary Storrey](https://archive.org/details/ctnaa-City_Council_Meeting_12-2-19?start=12274) (3m 08s)
+
 ### Votes
 
 {{< voting_chart path="chart.csv" header="true" caption="Voting Chart" >}}

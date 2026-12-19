@@ -51,6 +51,13 @@ The agenda includes 4 consent agenda item(s), 2 public hearing(s), 2 ordinance f
 
 **Public Hearing (`PH-2`: Resolution to Approve the 715 Heather Way Annexation, 0.52 Acre)** ([start](https://www.youtube.com/watch?v=pnvoOvgbUbU&t=3223s)) — 0 speakers.
 
+**General Public Comment (Continued)** ([start](https://www.youtube.com/watch?v=pnvoOvgbUbU&t=14153s)) — 5 speakers:
+1. [Lisa Abrams](https://www.youtube.com/watch?v=pnvoOvgbUbU&t=14180s) (3m 07s)
+2. [Dough Kelbaugh](https://www.youtube.com/watch?v=pnvoOvgbUbU&t=14371s) (2m 11s)
+3. [Brian Chambers](https://www.youtube.com/watch?v=pnvoOvgbUbU&t=14508s) (3m 22s)
+4. [Edward Vielmetti](https://www.youtube.com/watch?v=pnvoOvgbUbU&t=14718s) (1m 40s)
+5. [Kai Petainen](https://www.youtube.com/watch?v=pnvoOvgbUbU&t=14826s) (1m 24s)
+
 ### Votes
 
 {{< voting_chart path="chart.csv" header="true" caption="Voting Chart" >}}

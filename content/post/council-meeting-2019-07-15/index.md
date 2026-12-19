@@ -46,6 +46,11 @@ The meeting opened with 1 introduction(s): [Communication from City Administrato
 **Public Hearing (`PH-4`: Dhu Varren Sidewalk Improvement Project, Special Assessment Dist. No. 53)** ([start](https://www.youtube.com/watch?v=M4vI6VQqIWw&t=4660s)) — 1 speakers:
 1. [Mehmet Uras](https://www.youtube.com/watch?v=M4vI6VQqIWw&t=4828s) (0m 52s)
 
+**General Public Comment (Continued)** ([start](https://www.youtube.com/watch?v=M4vI6VQqIWw&t=15129s)) — 3 speakers:
+1. [Kai Petainen](https://www.youtube.com/watch?v=M4vI6VQqIWw&t=15159s) (2m 15s)
+2. [Andrew Pieknik](https://www.youtube.com/watch?v=M4vI6VQqIWw&t=15302s) (1m 48s)
+3. [Edward Vielmetti](https://www.youtube.com/watch?v=M4vI6VQqIWw&t=15424s) (2m 48s)
+
 ### Votes
 
 {{< voting_chart path="chart.csv" header="true" caption="Voting Chart" >}}

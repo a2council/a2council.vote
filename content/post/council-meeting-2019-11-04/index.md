@@ -51,6 +51,14 @@ The agenda includes 16 consent agenda item(s), 1 public hearing(s), 1 ordinance 
 5. [Edward Vielmetti](https://www.youtube.com/watch?v=VtgTVjVfMVQ&t=4452s) (0m 20s)
 6. [Devon O'Toole](https://www.youtube.com/watch?v=VtgTVjVfMVQ&t=4472s) (3m 35s)
 
+**General Public Comment (Continued)** ([start](https://www.youtube.com/watch?v=VtgTVjVfMVQ&t=11184s)) — 6 speakers:
+1. [Doug Kelbaugh](https://www.youtube.com/watch?v=VtgTVjVfMVQ&t=11215s) (2m 41s)
+2. [Brian Chambers](https://www.youtube.com/watch?v=VtgTVjVfMVQ&t=11378s) (2m 09s)
+3. [Adam Oxner](https://www.youtube.com/watch?v=VtgTVjVfMVQ&t=11515s) (1m 52s)
+4. [Skyline High School student](https://www.youtube.com/watch?v=VtgTVjVfMVQ&t=11636s) (1m 08s)
+5. [Nathan Shevick](https://www.youtube.com/watch?v=VtgTVjVfMVQ&t=11707s) (2m 56s)
+6. [Karen White](https://www.youtube.com/watch?v=VtgTVjVfMVQ&t=11900s) (3m 51s)
+
 ### Votes
 
 {{< voting_chart path="chart.csv" header="true" caption="Voting Chart" >}}

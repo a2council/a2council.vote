@@ -46,6 +46,12 @@ The agenda includes 15 consent agenda item(s), 1 public hearing(s), 2 ordinance 
 9. [Alexandra Lindstrom](https://www.youtube.com/watch?v=HI3beRF7-VA&t=1925s) (3m 03s)
 10. [Robin Tuck](https://www.youtube.com/watch?v=HI3beRF7-VA&t=2108s) (3m 35s)
 
+**General Public Comment (Continued)** ([start](https://www.youtube.com/watch?v=HI3beRF7-VA&t=15116s)) — 4 speakers:
+1. [Kai Petainen](https://www.youtube.com/watch?v=HI3beRF7-VA&t=15144s) (2m 19s)
+2. [Jaime Magiera](https://www.youtube.com/watch?v=HI3beRF7-VA&t=15287s) (2m 01s)
+3. [Adam (Ward 4 resident)](https://www.youtube.com/watch?v=HI3beRF7-VA&t=15416s) (2m 19s)
+4. [Edward Vielmetti](https://www.youtube.com/watch?v=HI3beRF7-VA&t=15556s) (2m 59s)
+
 ### Votes
 
 {{< voting_chart path="chart.csv" header="true" caption="Voting Chart" >}}

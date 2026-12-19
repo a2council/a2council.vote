@@ -48,6 +48,12 @@ The meeting opened with 2 introduction(s): [Annual Historic District Commission 
 9. [Laura Strowe](https://www.youtube.com/watch?v=GvJr7Yt-qS0&t=4066s) (2m 45s)
 10. [Mozhgan Savabieasfahani](https://www.youtube.com/watch?v=GvJr7Yt-qS0&t=4240s) (3m 09s)
 
+**General Public Comment (Continued)** ([start](https://www.youtube.com/watch?v=GvJr7Yt-qS0&t=18694s)) — 4 speakers:
+1. [Kai Petainen](https://www.youtube.com/watch?v=GvJr7Yt-qS0&t=18726s) (0m 58s)
+2. [Unknown resident (Lockwood master plan)](https://www.youtube.com/watch?v=GvJr7Yt-qS0&t=18784s) (1m 23s)
+3. [Unidentified resident (decisions out of fear)](https://www.youtube.com/watch?v=GvJr7Yt-qS0&t=18869s) (1m 44s)
+4. [Unidentified resident (petroleum-contaminated limestone)](https://www.youtube.com/watch?v=GvJr7Yt-qS0&t=18983s) (5m 05s)
+
 ### Votes
 
 {{< voting_chart path="chart.csv" header="true" caption="Voting Chart" >}}

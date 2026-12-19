@@ -30,7 +30,7 @@ youtube_id: "w860MrptyXI"
 
 Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=9394&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1) and the [YouTube video](https://www.youtube.com/watch?v=w860MrptyXI) of the meeting.
 
-The agenda includes 1 mayoral appointment(s), 36 consent agenda item(s), 2 public hearing(s), 3 ordinance first reading(s), and 4 resolution(s).
+The agenda includes 1 mayoral appointment(s), 36 consent agenda item(s), 2 public hearing(s), 2 ordinance second reading(s), 3 ordinance first reading(s), and 4 resolution(s).
 
 ### Public Comment
 
@@ -42,6 +42,9 @@ The agenda includes 1 mayoral appointment(s), 36 consent agenda item(s), 2 publi
 5. [Curtis Morris](https://www.youtube.com/watch?v=w860MrptyXI&t=1028s) (2m 43s)
 6. [Blaine Coleman](https://www.youtube.com/watch?v=w860MrptyXI&t=1194s) (3m 04s)
 7. [Mozhgan Savabieasfahani](https://www.youtube.com/watch?v=w860MrptyXI&t=1382s) (3m 35s)
+
+**General Public Comment (Continued)** ([start](https://www.youtube.com/watch?v=w860MrptyXI&t=9220s)) — 1 speaker:
+1. [Edward Vielmetti](https://www.youtube.com/watch?v=w860MrptyXI&t=9262s) (1m 45s)
 
 ### Votes
 

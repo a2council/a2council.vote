@@ -99,6 +99,10 @@ The meeting opened with 2 introduction(s): [Proclamation for Fire Prevention Wee
 1. [Diane Giannola](https://www.youtube.com/watch?v=0hv34g288J4&t=10142s) (0m 47s)
 2. [Brian Fenech](https://www.youtube.com/watch?v=0hv34g288J4&t=10193s) (1m 32s)
 
+**General Public Comment (Continued)** ([start](https://www.youtube.com/watch?v=0hv34g288J4&t=20556s)) — 2 speakers:
+1. [Kai Petainen](https://www.youtube.com/watch?v=0hv34g288J4&t=20584s) (1m 36s)
+2. [Adam Oxmer](https://www.youtube.com/watch?v=0hv34g288J4&t=20684s) (0m 38s)
+
 ### Votes
 
 {{< voting_chart path="chart.csv" header="true" caption="Voting Chart" >}}

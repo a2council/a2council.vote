@@ -68,6 +68,10 @@ The meeting opened with 1 introduction(s): [Proclamation Recognizing Roger Moon 
 2. [Representative of the development team](https://www.youtube.com/watch?v=Ex9cMzANo-Q&t=7167s) (2m 58s)
 3. [Doug Kelbaugh](https://www.youtube.com/watch?v=Ex9cMzANo-Q&t=7355s) (1m 04s)
 
+**General Public Comment (Continued)** ([start](https://www.youtube.com/watch?v=Ex9cMzANo-Q&t=20867s)) — 2 speakers:
+1. [Ken Garber](https://www.youtube.com/watch?v=Ex9cMzANo-Q&t=20897s) (2m 32s)
+2. [Debra Katz](https://www.youtube.com/watch?v=Ex9cMzANo-Q&t=21050s) (1m 40s)
+
 ### Votes
 
 {{< voting_chart path="chart.csv" header="true" caption="Voting Chart" >}}

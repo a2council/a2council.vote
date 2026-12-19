@@ -45,6 +45,12 @@ The agenda includes 23 consent agenda item(s), 3 public hearing(s), 1 ordinance 
 8. [Mozhgan Savabieasfahani](https://www.youtube.com/watch?v=uTRAZqzMot0&t=1982s) (2m 51s)
 9. [Blaine Coleman](https://www.youtube.com/watch?v=uTRAZqzMot0&t=2157s) (0m 20s)
 
+**General Public Comment (Continued)** ([start](https://www.youtube.com/watch?v=uTRAZqzMot0&t=12066s)) — 4 speakers:
+1. [Kai Petainen](https://www.youtube.com/watch?v=uTRAZqzMot0&t=12093s) (0m 36s)
+2. [Unknown resident (616 E. Washington site plan)](https://www.youtube.com/watch?v=uTRAZqzMot0&t=12140s) (1m 31s)
+3. [Resident of 213 W. Madison](https://www.youtube.com/watch?v=uTRAZqzMot0&t=12244s) (1m 56s)
+4. [Unknown resident (affordable housing)](https://www.youtube.com/watch?v=uTRAZqzMot0&t=12372s) (3m 03s)
+
 ### Votes
 
 {{< voting_chart path="chart.csv" header="true" caption="Voting Chart" >}}

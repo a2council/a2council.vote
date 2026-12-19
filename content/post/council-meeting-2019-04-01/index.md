@@ -48,6 +48,10 @@ The meeting opened with 2 introduction(s): [Student Advisory Council (SAC) Repor
 9. [Doug Selby](https://www.youtube.com/watch?v=wf3XzUiiwKo&t=2203s) (3m 05s)
 10. [Judy Bonnell-Wenzel](https://www.youtube.com/watch?v=wf3XzUiiwKo&t=2390s) (2m 45s)
 
+**General Public Comment (Continued)** ([start](https://www.youtube.com/watch?v=wf3XzUiiwKo&t=17843s)) — 2 speakers:
+1. [Robert Gordon](https://www.youtube.com/watch?v=wf3XzUiiwKo&t=17871s) (0m 47s)
+2. [Kai Petainen](https://www.youtube.com/watch?v=wf3XzUiiwKo&t=17923s) (2m 22s)
+
 ### Votes
 
 {{< voting_chart path="chart.csv" header="true" caption="Voting Chart" >}}

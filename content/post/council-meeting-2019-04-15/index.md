@@ -58,6 +58,11 @@ The meeting opened with 2 introduction(s): [City Administrator’s Presentation 
 5. [Jeffrey Starman](https://www.youtube.com/watch?v=lopkSrIOyCs&t=9912s) (1m 37s)
 6. [Jennifer Langenburg](https://www.youtube.com/watch?v=lopkSrIOyCs&t=10013s) (1m 29s)
 
+**General Public Comment (Continued)** ([start](https://www.youtube.com/watch?v=lopkSrIOyCs&t=21346s)) — 3 speakers:
+1. [Unknown resident (Northside STEAM sidewalk assessment)](https://www.youtube.com/watch?v=lopkSrIOyCs&t=21373s) (3m 02s)
+2. [Kai Petainen](https://www.youtube.com/watch?v=lopkSrIOyCs&t=21565s) (1m 48s)
+3. [Mike Clarren](https://www.youtube.com/watch?v=lopkSrIOyCs&t=21681s) (3m 22s)
+
 ### Votes
 
 {{< voting_chart path="chart.csv" header="true" caption="Voting Chart" >}}

@@ -30,7 +30,7 @@ youtube_id: "HbzSv0s-S68"
 
 Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=9399&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1) and the [YouTube video](https://www.youtube.com/watch?v=HbzSv0s-S68) of the meeting.
 
-The agenda includes 1 mayoral appointment(s), 21 consent agenda item(s), 2 public hearing(s), 2 ordinance second reading(s), 1 ordinance first reading(s), and 11 resolution(s).
+The agenda includes 2 mayoral appointment(s), 21 consent agenda item(s), 2 public hearing(s), 2 ordinance second reading(s), 1 ordinance first reading(s), and 11 resolution(s).
 
 The meeting opened with 1 introduction(s): [University of Michigan - Presentation of Infrastructure Improvement Plans](https://www.youtube.com/watch?v=HbzSv0s-S68&t=453s) (`INT-1`).
 
@@ -47,6 +47,11 @@ The meeting opened with 1 introduction(s): [University of Michigan - Presentatio
 8. [Mozhgan Savabieasfahani](https://www.youtube.com/watch?v=HbzSv0s-S68&t=3791s) (3m 15s)
 9. [Alan Haber](https://www.youtube.com/watch?v=HbzSv0s-S68&t=3990s) (3m 14s)
 10. [Kathleen Hiraga](https://www.youtube.com/watch?v=HbzSv0s-S68&t=4187s) (3m 19s)
+
+**General Public Comment (Continued)** ([start](https://www.youtube.com/watch?v=HbzSv0s-S68&t=18365s)) — 3 speakers:
+1. [Eric Lipson](https://www.youtube.com/watch?v=HbzSv0s-S68&t=18395s) (3m 02s)
+2. [Edward Vielmetti](https://www.youtube.com/watch?v=HbzSv0s-S68&t=18578s) (2m 59s)
+3. [Ward 4 resident (driver rage against cyclists)](https://www.youtube.com/watch?v=HbzSv0s-S68&t=18764s) (2m 26s)
 
 ### Votes
 

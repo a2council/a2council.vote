@@ -46,6 +46,10 @@ The agenda includes 8 consent agenda item(s), 1 public hearing(s), 1 ordinance s
 9. [John Byers](https://www.youtube.com/watch?v=AEToXBcNVzg&t=1763s) (2m 51s)
 10. [Ryan Hughes](https://www.youtube.com/watch?v=AEToXBcNVzg&t=1938s) (3m 35s)
 
+**General Public Comment (Continued)** ([start](https://www.youtube.com/watch?v=AEToXBcNVzg&t=9276s)) — 2 speakers:
+1. [Richard Taylor](https://www.youtube.com/watch?v=AEToXBcNVzg&t=9311s) (2m 48s)
+2. [Unidentified resident (climate action)](https://www.youtube.com/watch?v=AEToXBcNVzg&t=9503s) (2m 00s)
+
 ### Votes
 
 {{< voting_chart path="chart.csv" header="true" caption="Voting Chart" >}}

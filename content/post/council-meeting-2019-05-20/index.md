@@ -61,6 +61,10 @@ The agenda includes 1 mayoral appointment(s), 4 consent agenda item(s), 3 public
 
 **Public Hearing (`PH-3`: An Ordinance to Amend Chapter 55 (Unified Development Code), Rezoning of 0.52 Acre from TWP (Township District) to R1B (Single-Family District), Ganger Property, 2660 Apple Way)** ([start](https://www.youtube.com/watch?v=yhln5GIpfOY&t=7025s)) — 0 speakers.
 
+**General Public Comment (Continued)** ([start](https://www.youtube.com/watch?v=yhln5GIpfOY&t=22503s)) — 2 speakers:
+1. [Unknown resident (Boards and Commissions approval process)](https://www.youtube.com/watch?v=yhln5GIpfOY&t=22536s) (2m 45s)
+2. [Vivian Chang](https://www.youtube.com/watch?v=yhln5GIpfOY&t=22714s) (2m 30s)
+
 ### Votes
 
 {{< voting_chart path="chart.csv" header="true" caption="Voting Chart" >}}

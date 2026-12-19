@@ -54,6 +54,9 @@ The meeting opened with 3 introduction(s): [Proclamation Recognizing September 1
 1. [Alan Haber](https://www.youtube.com/watch?v=MUEAVIU4opg&t=5168s) (0m 20s)
 2. [Edward Vielmetti](https://www.youtube.com/watch?v=MUEAVIU4opg&t=5188s) (1m 33s)
 
+**General Public Comment (Continued)** ([start](https://www.youtube.com/watch?v=MUEAVIU4opg&t=17606s)) — 1 speaker:
+1. [Edward Vielmetti](https://www.youtube.com/watch?v=MUEAVIU4opg&t=17635s) (2m 55s)
+
 ### Votes
 
 {{< voting_chart path="chart.csv" header="true" caption="Voting Chart" >}}

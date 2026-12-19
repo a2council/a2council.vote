@@ -52,6 +52,11 @@ The agenda includes 1 mayoral appointment(s), 14 consent agenda item(s), 1 publi
 3. [James D'Amour](https://www.youtube.com/watch?v=0cU0Ab8u36Q&t=4765s) (1m 14s)
 4. [Adam Hughes](https://www.youtube.com/watch?v=0cU0Ab8u36Q&t=4843s) (3m 16s)
 
+**General Public Comment (Continued)** ([start](https://www.youtube.com/watch?v=0cU0Ab8u36Q&t=16716s)) — 3 speakers:
+1. [Unknown resident (undue influence)](https://www.youtube.com/watch?v=0cU0Ab8u36Q&t=16742s) (3m 15s)
+2. [Lauren Tatarsky](https://www.youtube.com/watch?v=0cU0Ab8u36Q&t=16943s) (2m 56s)
+3. [Kai Petainen](https://www.youtube.com/watch?v=0cU0Ab8u36Q&t=17129s) (1m 17s)
+
 ### Votes
 
 {{< voting_chart path="chart.csv" header="true" caption="Voting Chart" >}}

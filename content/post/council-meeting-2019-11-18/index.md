@@ -47,6 +47,13 @@ The meeting opened with 1 introduction(s): [Analysis of the Financial Feasibilit
 9. [Kurt Sonen](https://archive.org/details/ctnaa-City_Council_Meeting_11-18-19?start=4717) (2m 24s)
 10. [Ed Saunders](https://archive.org/details/ctnaa-City_Council_Meeting_11-18-19?start=4863) (3m 03s)
 
+**General Public Comment (Continued)** ([start](https://archive.org/details/ctnaa-City_Council_Meeting_11-18-19?start=21850)) — 5 speakers:
+1. [Lauren Saper](https://archive.org/details/ctnaa-City_Council_Meeting_11-18-19?start=21880) (2m 27s)
+2. [Resident of Carmel Street](https://archive.org/details/ctnaa-City_Council_Meeting_11-18-19?start=22035) (1m 44s)
+3. [Dan Village](https://archive.org/details/ctnaa-City_Council_Meeting_11-18-19?start=22148) (1m 40s)
+4. [Unidentified resident (affordable housing and mental health services)](https://archive.org/details/ctnaa-City_Council_Meeting_11-18-19?start=22260) (2m 57s)
+5. [Karen White](https://archive.org/details/ctnaa-City_Council_Meeting_11-18-19?start=22447) (1m 26s)
+
 ### Votes
 
 {{< voting_chart path="chart.csv" header="true" caption="Voting Chart" >}}

@@ -46,6 +46,14 @@ The agenda includes 1 mayoral appointment(s), 16 consent agenda item(s), 4 publi
 9. [Tom Wieder](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=6373s) (3m 21s)
 10. [Tom Stulberg](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=6576s) (2m 58s)
 
+**Public Hearing (`PH-1`: Malletts Wood 1 & 2 PUD Zoning, 3300 Cardinal Avenue)** ([start](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=8108s)) — 2 speakers:
+1. [Jerry Sosnowski (landscape architect)](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=8152s) (3m 07s)
+2. [Bill Kinley (project owner)](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=8341s) (0m 53s)
+
+**Public Hearing (`PH-2`: Malletts Wood 2 Amended PUD Site Plan and Development Agreement, 3300 Cardinal Avenue)** ([start](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=8406s)) — 0 speakers.
+
+**Public Hearing (`PH-3`: Durling Annexation, 0.106 Acre, South Side of Valley Drive, West of Dexter Road)** ([start](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=8427s)) — 0 speakers.
+
 **Public Hearing (`PH-4`: Lockwood of Ann Arbor PUD)** ([start](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=8450s)) — 47 speakers:
 1. [Ethel Potts](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=8493s) (3m 08s)
 2. [Larry Works](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=8685s) (2m 06s)
@@ -94,6 +102,9 @@ The agenda includes 1 mayoral appointment(s), 16 consent agenda item(s), 4 publi
 45. [Priscilla Cheever](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=14464s) (0m 10s)
 46. [James D'Amour](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=14475s) (3m 04s)
 47. [Mark Lockwood](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=14672s) (3m 04s)
+
+**General Public Comment (Continued)** ([start](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=27841s)) — 1 speaker:
+1. [Kai Petainen](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=27893s) (0m 39s)
 
 ### Votes
 
