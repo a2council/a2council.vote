@@ -51,8 +51,8 @@ Here's the [YouTube video](https://www.youtube.com/watch?v=znIefdfAInM) of the m
 10. [David Grand](https://www.youtube.com/watch?v=znIefdfAInM&t=2127s) (6m 31s)
 
 **Public Hearing (`PH-1`: Chapter 55 Unified Development Code Ordinance (190-Parcel TC1 Rezoning))** ([start](https://www.youtube.com/watch?v=znIefdfAInM&t=5791s)) — 35 speakers:
-1. [Ellen Gryniewicz](https://www.youtube.com/watch?v=znIefdfAInM&t=5821s) (0m 58s)
-2. [Bonita Singal](https://www.youtube.com/watch?v=znIefdfAInM&t=5889s) (3m 01s)
+1. [Ellen Gryniewicz](https://www.youtube.com/watch?v=znIefdfAInM&t=5818s) (1m 02s)
+2. [Bonita Singal](https://www.youtube.com/watch?v=znIefdfAInM&t=5878s) (3m 12s)
 3. [Elliott Greenberg](https://www.youtube.com/watch?v=znIefdfAInM&t=6080s) (1m 37s)
 4. [Alane Starko](https://www.youtube.com/watch?v=znIefdfAInM&t=6185s) (2m 41s)
 5. [Patrick Sweeney](https://www.youtube.com/watch?v=znIefdfAInM&t=6359s) (1m 15s)
@@ -61,7 +61,7 @@ Here's the [YouTube video](https://www.youtube.com/watch?v=znIefdfAInM) of the m
 8. [Rich Typolito (Brixmor Properties representative)](https://www.youtube.com/watch?v=znIefdfAInM&t=6653s) (2m 09s)
 9. [Brandon Dimcheff](https://www.youtube.com/watch?v=znIefdfAInM&t=6794s) (1m 49s)
 10. [Janet Distelzweig](https://www.youtube.com/watch?v=znIefdfAInM&t=6911s) (1m 56s)
-11. [Zachary Storey](https://www.youtube.com/watch?v=znIefdfAInM&t=7035s) (1m 21s)
+11. [Zachary Storey](https://www.youtube.com/watch?v=znIefdfAInM&t=7027s) (1m 29s)
 12. [Steve Lewis](https://www.youtube.com/watch?v=znIefdfAInM&t=7118s) (0m 47s)
 13. [Luis Vasquez](https://www.youtube.com/watch?v=znIefdfAInM&t=7190s) (1m 13s)
 14. [Rich Midland](https://www.youtube.com/watch?v=znIefdfAInM&t=7295s) (2m 26s)
