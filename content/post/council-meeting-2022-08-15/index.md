@@ -56,14 +56,14 @@ Of particular interest:
 1. [Jeff Sentos (213 W. Madison)](https://www.youtube.com/watch?v=tiNmM2CDpPM&t=5755s) (3m 08s)
 
 **Public Hearing (`PH-2`: Chapter 55 UDC Ordinance (Amend Parking Standards))** ([start](https://www.youtube.com/watch?v=tiNmM2CDpPM&t=5961s)) — 10 speakers:
-1. [Unknown resident](https://www.youtube.com/watch?v=tiNmM2CDpPM&t=6011s) (1m 54s)
-2. [Adam Jaskiewicz](https://www.youtube.com/watch?v=tiNmM2CDpPM&t=6140s) (1m 51s)
+1. [Unknown resident](https://www.youtube.com/watch?v=tiNmM2CDpPM&t=6000s) (1m 54s)
+2. [Adam Jaskiewicz](https://www.youtube.com/watch?v=tiNmM2CDpPM&t=6139s) (1m 51s)
 3. [Abdul Rahman](https://www.youtube.com/watch?v=tiNmM2CDpPM&t=6251s) (3m 32s)
 4. [Alex Lowe](https://www.youtube.com/watch?v=tiNmM2CDpPM&t=6463s) (1m 25s)
-5. [Sandra Miselem](https://www.youtube.com/watch?v=tiNmM2CDpPM&t=6548s) (1m 25s)
+5. [Sandra Miselem](https://www.youtube.com/watch?v=tiNmM2CDpPM&t=6545s) (1m 25s)
 6. [Nishant Kheterpal](https://www.youtube.com/watch?v=tiNmM2CDpPM&t=6633s) (1m 11s)
 7. [Tom Stulberg](https://www.youtube.com/watch?v=tiNmM2CDpPM&t=6714s) (3m 11s)
-8. [Michelle Hughes](https://www.youtube.com/watch?v=tiNmM2CDpPM&t=6918s) (2m 27s)
+8. [Michelle Hughes](https://www.youtube.com/watch?v=tiNmM2CDpPM&t=6917s) (2m 27s)
 9. [Jaime Magiera](https://www.youtube.com/watch?v=tiNmM2CDpPM&t=7081s) (3m 17s)
 10. [Jim Pyke](https://www.youtube.com/watch?v=tiNmM2CDpPM&t=7289s) (1m 30s)
 

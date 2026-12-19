@@ -48,7 +48,7 @@ Here's the [YouTube video](https://www.youtube.com/watch?v=kgF6LlWXgTw) of the m
 **Public Hearing (`PH-1`: Chapter 49 Sidewalks Ordinance (Responsibility to Repair))** ([start](https://www.youtube.com/watch?v=kgF6LlWXgTw&t=1818s)) — 0 speakers.
 
 **Public Hearing (`PH-2`: Fiber Optic Network Commercial Access (22-1750))** ([start](https://www.youtube.com/watch?v=kgF6LlWXgTw&t=1865s)) — 1 speakers:
-1. [Edward Vielmetti](https://www.youtube.com/watch?v=kgF6LlWXgTw&t=1895s) (2m 05s)
+1. [Edward Vielmetti](https://www.youtube.com/watch?v=kgF6LlWXgTw&t=1894s) (2m 05s)
 
 ### Votes
 

@@ -66,11 +66,11 @@ Of particular interest:
 3. [Evan Souliotis](https://www.youtube.com/watch?v=2X7WjvPMfQs&t=1532s) (4m 11s)
 
 **Public Hearing (`PH-1`: Chapter 55 Unified Development Code Ordinance)** ([start](https://www.youtube.com/watch?v=2X7WjvPMfQs&t=2227s)) — 3 speakers:
-1. [Tom Stulberg](https://www.youtube.com/watch?v=2X7WjvPMfQs&t=2269s) (3m 03s)
-2. [Adam Jaskiewicz](https://www.youtube.com/watch?v=2X7WjvPMfQs&t=2464s) (0m 49s)
-3. [Michelle Hughes](https://www.youtube.com/watch?v=2X7WjvPMfQs&t=2523s) (2m 04s)
+1. [Tom Stulberg](https://www.youtube.com/watch?v=2X7WjvPMfQs&t=2258s) (3m 03s)
+2. [Adam Jaskiewicz](https://www.youtube.com/watch?v=2X7WjvPMfQs&t=2463s) (0m 49s)
+3. [Michelle Hughes](https://www.youtube.com/watch?v=2X7WjvPMfQs&t=2522s) (2m 04s)
 
-**General Public Comment (Continued)** — 7 speakers (1 no-show):
+**General Public Comment (Continued)** — 7 speakers:
 1. [Evan Souliotis](https://www.youtube.com/watch?v=2X7WjvPMfQs&t=4755s) (5m 16s)
 2. [Brandon Dimcheff](https://www.youtube.com/watch?v=2X7WjvPMfQs&t=5075s) (0m 40s)
 3. [Zachary Storey](https://www.youtube.com/watch?v=2X7WjvPMfQs&t=5127s) (no-show)
