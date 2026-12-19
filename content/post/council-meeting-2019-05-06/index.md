@@ -42,7 +42,7 @@ The agenda includes 21 consent agenda item(s), 10 public hearing(s), 3 ordinance
 5. [Lu Anne Bullington](https://www.youtube.com/watch?v=N-lKpmymAq0&t=5020s) (no-show)
 6. [Doug Kelbaugh](https://www.youtube.com/watch?v=N-lKpmymAq0&t=5171s) (3m 35s)
 
-**General Public Comment (Continued)** ([start](https://www.youtube.com/watch?v=N-lKpmymAq0&t=19909s)) — 1 speaker:
+**General Public Comment (Continued)** ([start](https://www.youtube.com/watch?v=N-lKpmymAq0&t=19909s)) — 1 speakers:
 1. [Kai Petainen](https://www.youtube.com/watch?v=N-lKpmymAq0&t=19937s) (2m 35s)
 
 ### Votes

@@ -30,7 +30,7 @@ youtube_id: "Ex9cMzANo-Q"
 
 Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=9395&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1) and the [YouTube video](https://www.youtube.com/watch?v=Ex9cMzANo-Q) of the meeting.
 
-The agenda includes 2 mayoral appointment(s), 18 consent agenda item(s), 7 public hearing(s), 4 ordinance second reading(s), and 7 resolution(s).
+The agenda includes 2 mayoral appointment(s), 18 consent agenda item(s), 7 public hearing(s), 4 ordinance second reading(s), 1 ordinance first reading(s), and 7 resolution(s).
 
 The meeting opened with 1 introduction(s): [Proclamation Recognizing Roger Moon as Volunteer of the Month for July 2019](https://www.youtube.com/watch?v=Ex9cMzANo-Q&t=566s) (`INT-1`).
 

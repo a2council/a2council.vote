@@ -43,7 +43,7 @@ The agenda includes 1 mayoral appointment(s), 36 consent agenda item(s), 2 publi
 6. [Blaine Coleman](https://www.youtube.com/watch?v=w860MrptyXI&t=1194s) (3m 04s)
 7. [Mozhgan Savabieasfahani](https://www.youtube.com/watch?v=w860MrptyXI&t=1382s) (3m 35s)
 
-**General Public Comment (Continued)** ([start](https://www.youtube.com/watch?v=w860MrptyXI&t=9220s)) — 1 speaker:
+**General Public Comment (Continued)** ([start](https://www.youtube.com/watch?v=w860MrptyXI&t=9220s)) — 1 speakers:
 1. [Edward Vielmetti](https://www.youtube.com/watch?v=w860MrptyXI&t=9262s) (1m 45s)
 
 ### Votes
