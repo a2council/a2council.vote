@@ -25,10 +25,27 @@ image:
 #   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
 #   Otherwise, set `projects = []`.
 projects: []
+youtube_id: "a0zF4ZovUSE"
 ---
 
 Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?ID=1141279&GUID=EEF6DE3F-0874-4C20-B627-F53262B61E3F). 
 
 Here's the [YouTube video](https://www.youtube.com/watch?v=a0zF4ZovUSE) of the meeting.
+
+### Public Comment
+
+**General Public Comment (Reserved Time)** ([start](https://www.youtube.com/watch?v=a0zF4ZovUSE&t=394s)) — 10 speakers:
+1. [Rita Turner-Sheerin](https://www.youtube.com/watch?v=a0zF4ZovUSE&t=410s) (2m 44s)
+2. [Eric Ivancich](https://www.youtube.com/watch?v=a0zF4ZovUSE&t=602s) (2m 08s)
+3. [Adam Goodman](https://www.youtube.com/watch?v=a0zF4ZovUSE&t=745s) (3m 03s)
+4. [James Sheerin](https://www.youtube.com/watch?v=a0zF4ZovUSE&t=932s) (1m 46s)
+5. [Rita Mitchell](https://www.youtube.com/watch?v=a0zF4ZovUSE&t=1042s) (3m 01s)
+6. [Robert Stencel](https://www.youtube.com/watch?v=a0zF4ZovUSE&t=1228s) (1m 51s)
+7. [Ralph Mckee](https://www.youtube.com/watch?v=a0zF4ZovUSE&t=1345s) (2m 57s)
+8. [Kathy Griswold](https://www.youtube.com/watch?v=a0zF4ZovUSE&t=1526s) (3m 04s)
+9. [Matthew Dreisbach](https://www.youtube.com/watch?v=a0zF4ZovUSE&t=1712s) (2m 19s)
+10. [Evan Souliotis](https://www.youtube.com/watch?v=a0zF4ZovUSE&t=1854s) (3m 08s)
+
+### Votes
 
 {{< voting_chart path="chart.csv" header="true" caption="Voting Chart" >}}

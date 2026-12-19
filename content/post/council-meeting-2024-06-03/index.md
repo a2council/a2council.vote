@@ -25,6 +25,7 @@ image:
 #   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
 #   Otherwise, set `projects = []`.
 projects: []
+youtube_id: "guFi0K3e7CY"
 ---
 
 Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?ID=1141275&GUID=98D6185A-D2FF-4471-A990-3DAFACBD5496&Options=info|&Search=).
@@ -44,5 +45,26 @@ There was a long, 34-item Consent Agenda at this meeting. Mayor Taylor recused h
 [DC-3](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6709371&GUID=E676B8CB-C628-4A20-8BFE-D87B022E3C30&Options=&Search=) was a resolution that hopes to ensure that facial recognition technology is used responsibly and equitably by the Ann Arbor Police Department.
 
 [DC-4](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6709653&GUID=A9D1541E-67AF-4767-BB3A-FD1736F77743&Options=&Search=) was a Resolution Authorizing Application and Implementation of Michigan Shared Streets and Spaces Grant.
+
+### Public Comment
+
+**General Public Comment (Reserved Time)** ([start](https://www.youtube.com/watch?v=guFi0K3e7CY&t=2022s)) — 6 speakers:
+1. [Rita Mitchell](https://www.youtube.com/watch?v=guFi0K3e7CY&t=2045s) (3m 36s)
+2. [Peter Eckstein](https://www.youtube.com/watch?v=guFi0K3e7CY&t=2265s) (2m 27s)
+3. [Ralph Mckee](https://www.youtube.com/watch?v=guFi0K3e7CY&t=2418s) (3m 12s)
+4. [Tom Stulberg](https://www.youtube.com/watch?v=guFi0K3e7CY&t=2613s) (4m 04s)
+5. [Holly Eliot](https://www.youtube.com/watch?v=guFi0K3e7CY&t=2861s) (3m 21s)
+6. [Alan Haber](https://www.youtube.com/watch?v=guFi0K3e7CY&t=3068s) (3m 25s)
+
+**Public Hearing (`PH-1`: Campus Business Residential & Planned Unit Development Ordinance)** ([start](https://www.youtube.com/watch?v=guFi0K3e7CY&t=6615s)) — 1 speakers:
+1. [Adam Jaskiewicz](https://www.youtube.com/watch?v=guFi0K3e7CY&t=6654s) (0m 59s)
+
+**Public Hearing (`PH-2`: Chapter 49 Sidewalks Ordinance)** ([start](https://www.youtube.com/watch?v=guFi0K3e7CY&t=6739s)) — 0 speakers.
+
+**Public Hearing (`PH-3`: 24-0935   Enactment No:       R-24-212                                     Held and Closed Held and Closed Resolution to Approve 732 Packard “5 Corners” PUD Site Plan and Development Agreement)** ([start](https://www.youtube.com/watch?v=guFi0K3e7CY&t=6789s)) — 2 speakers:
+1. [Andy Sugarman](https://www.youtube.com/watch?v=guFi0K3e7CY&t=6811s) (3m 31s)
+2. [Alex Lowe](https://www.youtube.com/watch?v=guFi0K3e7CY&t=7066s) (0m 54s)
+
+### Votes
 
 {{< voting_chart path="chart.csv" header="true" caption="Voting Chart" >}}

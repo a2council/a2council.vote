@@ -25,6 +25,7 @@ image:
 #   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
 #   Otherwise, set `projects = []`.
 projects: []
+youtube_id: "oEAiGd1wvuM"
 ---
 
 
@@ -58,5 +59,23 @@ The following amendments passed:
 -   $100k to send out a mailer of factual information. The idea is to help out people who have a hard time using the internet. Let them know who their council members are, and about city programs people can take advantage of, and have phone numbers of who to call for what. The money just covers printing and mailing. The council intends to write this themselves, at the Administration Committee. They haven't decided exactly what will go in it yet.
 
 One more amendment, to prioritize flashing warning lights at an individual crosswalk on Stone School rather than have it go through the normal prioritization process, failed.
+
+### Public Comment
+
+**General Public Comment (Reserved Time)** ([start](https://www.youtube.com/watch?v=oEAiGd1wvuM&t=899s)) — 10 speakers:
+1. [Ken Garber](https://www.youtube.com/watch?v=oEAiGd1wvuM&t=929s) (3m 16s)
+2. [Jeane Ross](https://www.youtube.com/watch?v=oEAiGd1wvuM&t=1127s) (1m 48s)
+3. [Kathy Griswold](https://www.youtube.com/watch?v=oEAiGd1wvuM&t=1240s) (3m 01s)
+4. [Jeff Hayner](https://www.youtube.com/watch?v=oEAiGd1wvuM&t=1423s) (3m 14s)
+5. [Sean Higgins](https://www.youtube.com/watch?v=oEAiGd1wvuM&t=1619s) (1m 20s)
+6. [Michelle Hughes](https://www.youtube.com/watch?v=oEAiGd1wvuM&t=1715s) (3m 03s)
+7. [Tom Stulberg](https://www.youtube.com/watch?v=oEAiGd1wvuM&t=1901s) (3m 02s)
+8. [Jeff Crockett](https://www.youtube.com/watch?v=oEAiGd1wvuM&t=2088s) (3m 19s)
+9. [Alan Haber](https://www.youtube.com/watch?v=oEAiGd1wvuM&t=2289s) (2m 50s)
+10. [Christine Crockett](https://www.youtube.com/watch?v=oEAiGd1wvuM&t=2463s) (4m 21s)
+
+**Public Hearing (`PH-1`: Chapter 55 Zoning Ordinance)** ([start](https://www.youtube.com/watch?v=oEAiGd1wvuM&t=3238s)) — 0 speakers.
+
+### Votes
 
 {{< voting_chart path="chart.csv" header="true" caption="Voting Chart" >}}

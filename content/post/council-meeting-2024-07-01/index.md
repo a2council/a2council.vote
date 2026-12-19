@@ -25,6 +25,7 @@ image:
 #   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
 #   Otherwise, set `projects = []`.
 projects: []
+youtube_id: "IP4uaH2Vtsk"
 ---
 
 Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?ID=1141277&GUID=914AAFC9-65C9-4E9B-8CE0-C2B441CB71F5&Options=&Search=). 
@@ -51,5 +52,17 @@ There were no public hearings on the docket. 
 -   Bicentennial Park Improvements ($400K)
 -   Support for Safe House ($100K)
 
+
+### Public Comment
+
+**General Public Comment (Reserved Time)** ([start](https://www.youtube.com/watch?v=IP4uaH2Vtsk&t=205s)) — 6 speakers:
+1. [Greg Pratt](https://www.youtube.com/watch?v=IP4uaH2Vtsk&t=225s) (2m 39s)
+2. [Kathy Griswold](https://www.youtube.com/watch?v=IP4uaH2Vtsk&t=388s) (2m 58s)
+3. [Ralph Mckee](https://www.youtube.com/watch?v=IP4uaH2Vtsk&t=571s) (4m 25s)
+4. [Alan Haber](https://www.youtube.com/watch?v=IP4uaH2Vtsk&t=904s) (3m 16s)
+5. [Eleanore Ablan-Owen](https://www.youtube.com/watch?v=IP4uaH2Vtsk&t=1121s) (2m 29s)
+6. [Ann Hanson](https://www.youtube.com/watch?v=IP4uaH2Vtsk&t=1280s) (2m 58s)
+
+### Votes
 
 {{< voting_chart path="chart.csv" header="true" caption="Voting Chart" >}}

@@ -25,6 +25,7 @@ image:
 #   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
 #   Otherwise, set `projects = []`.
 projects: []
+youtube_id: "7Y00CIIktIU"
 ---
 
 Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?ID=1141232&GUID=16540AE6-CE61-473A-BA09-7A98513BFE03&Options=&Search=). 
@@ -38,5 +39,25 @@ There is one public hearing on the agenda tonight. [PH-1/B-1](https://a2gov.leg
 There is one ordinance first reading. [C-1](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6516922&GUID=DABF7458-A183-4F5A-A102-E77B6E06DF00&Options=&Search=&FullText=1) is on changes to the early leasing ordinance that prevents landlords from making renewal offers to current tenants earlier than 180 days from the start of the current lease; clarifies and adds to the list of required information that landlords must include in a written renewal offer, including a requirement that the landlord list all changes in the terms and conditions from the current lease; merges two sections into one to reduce duplicate and conflicting provisions; and modifies all deadlines and timing to be counted from the start of the lease instead of counted from the end of the lease for clarity.
 
 For resolutions, [DC-1](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6516295&GUID=2E43A248-B6F5-4AC5-B90C-F0D4281B3CB2&Options=&Search=) is for approving an agreement for legal services for help with acquisition of easements. [DC-2](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6516858&GUID=5BCC9E66-F4A8-454F-A81E-69C87EC0D770&Options=&Search=) is in support of strengthening the city of Ann Arbor's Fair Chance Hiring Practices. Finally [DS-1](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6516942&GUID=D3588E0B-1336-4FCE-91AF-85113EBB9852&Options=&Search=) is for publication of the ordinance changes from PH-1/B-1.
+
+### Public Comment
+
+**General Public Comment (Reserved Time)** ([start](https://www.youtube.com/watch?v=7Y00CIIktIU&t=639s)) — 12 speakers:
+1. [Brian Donovan](https://www.youtube.com/watch?v=7Y00CIIktIU&t=659s) (3m 05s)
+2. [Adam Goodman](https://www.youtube.com/watch?v=7Y00CIIktIU&t=866s) (3m 13s)
+3. [James Nichols](https://www.youtube.com/watch?v=7Y00CIIktIU&t=1069s) (2m 54s)
+4. [Alvin Poon](https://www.youtube.com/watch?v=7Y00CIIktIU&t=1245s) (3m 08s)
+5. [Adam Grant](https://www.youtube.com/watch?v=7Y00CIIktIU&t=1437s) (2m 51s)
+6. [Arthur Thomas](https://www.youtube.com/watch?v=7Y00CIIktIU&t=1610s) (3m 15s)
+7. [Tom Stulberg](https://www.youtube.com/watch?v=7Y00CIIktIU&t=1835s) (3m 50s)
+8. [Henry Herskovitz](https://www.youtube.com/watch?v=7Y00CIIktIU&t=2067s) (3m 06s)
+9. [Alex Zittleman](https://www.youtube.com/watch?v=7Y00CIIktIU&t=2257s) (3m 19s)
+10. [Ralph McKee](https://www.youtube.com/watch?v=7Y00CIIktIU&t=2461s) (3m 13s)
+11. [Mozhgan Savabieasfahani](https://www.youtube.com/watch?v=7Y00CIIktIU&t=2657s) (3m 21s)
+12. [Blaine Coleman](https://www.youtube.com/watch?v=7Y00CIIktIU&t=2860s) (2m 22s)
+
+**Public Hearing (`PH-1`: Chapter 55 Unified Development Code Ordinance)** ([start](https://www.youtube.com/watch?v=7Y00CIIktIU&t=5093s)) — 0 speakers.
+
+### Votes
 
 {{< voting_chart path="chart.csv" header="true" caption="Voting Chart" >}}
