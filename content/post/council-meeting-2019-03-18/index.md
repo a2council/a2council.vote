@@ -103,7 +103,7 @@ The agenda includes 1 mayoral appointment(s), 16 consent agenda item(s), 4 publi
 46. [James D'Amour](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=14475s) (3m 04s)
 47. [Mark Lockwood](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=14672s) (3m 04s)
 
-**General Public Comment (Continued)** ([start](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=27841s)) — 1 speaker:
+**General Public Comment (Continued)** ([start](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=27841s)) — 1 speakers:
 1. [Kai Petainen](https://www.youtube.com/watch?v=RwJtTL_UM3E&t=27893s) (0m 39s)
 
 ### Votes

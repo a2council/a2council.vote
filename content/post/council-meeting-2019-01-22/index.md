@@ -65,7 +65,7 @@ The agenda includes 23 consent agenda item(s), 8 public hearing(s), 5 ordinance 
 **Public Hearing (`PH-8`: Resolution to Approve ITC Phoenix Utility Substation Planned Project Site Plan, at 2001 Dhu Varren Road)** ([start](https://www.youtube.com/watch?v=fk2sKsMiD2Q&t=3721s)) — 1 speakers:
 1. [Adelaide Pascaris](https://www.youtube.com/watch?v=fk2sKsMiD2Q&t=3730s) (1m 58s)
 
-**General Public Comment (Continued)** ([start](https://www.youtube.com/watch?v=fk2sKsMiD2Q&t=13809s)) — 1 speaker:
+**General Public Comment (Continued)** ([start](https://www.youtube.com/watch?v=fk2sKsMiD2Q&t=13809s)) — 1 speakers:
 1. [Kai Petainen](https://www.youtube.com/watch?v=fk2sKsMiD2Q&t=13837s) (3m 36s)
 
 ### Votes
