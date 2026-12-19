@@ -30,7 +30,7 @@ youtube_id: "uTRAZqzMot0"
 
 Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=9406&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1) and the [YouTube video](https://www.youtube.com/watch?v=uTRAZqzMot0) of the meeting.
 
-The agenda includes 23 consent agenda item(s), 3 public hearing(s), 1 ordinance second reading(s), and 10 resolution(s).
+The agenda includes 23 consent agenda item(s), 3 public hearing(s), 1 ordinance second reading(s), 1 ordinance first reading(s), and 10 resolution(s).
 
 ### Public Comment
 
