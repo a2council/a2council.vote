@@ -48,8 +48,8 @@ Of particular interest:
 4. [Zackariah Farah](https://www.youtube.com/watch?v=STACL2Ab50A&t=1150s) (2m 40s)
 5. [Jonathan Hoard](https://www.youtube.com/watch?v=STACL2Ab50A&t=1315s) (3m 20s)
 6. [Kathleen Murphey](https://www.youtube.com/watch?v=STACL2Ab50A&t=1519s) (1m 50s)
-7. [Gus Teschke](https://www.youtube.com/watch?v=STACL2Ab50A&t=1633s) (0m 48s)
-8. [Robert Benko](https://www.youtube.com/watch?v=STACL2Ab50A&t=1685s) (2m 20s)
+7. [Gus Teschke](https://www.youtube.com/watch?v=STACL2Ab50A&t=1660s) (2m 48s)
+8. [Robert Benko](https://www.youtube.com/watch?v=STACL2Ab50A&t=1846s) (1m 51s)
 
 **General Public Comment (Continued)** — 5 speakers:
 1. [Eric Lipson](https://www.youtube.com/watch?v=STACL2Ab50A&t=7505s) (3m 05s)

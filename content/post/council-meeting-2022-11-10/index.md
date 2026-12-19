@@ -50,7 +50,7 @@ Here's the [YouTube video](https://www.youtube.com/watch?v=znIefdfAInM) of the m
 9. [Ralph McKee](https://www.youtube.com/watch?v=znIefdfAInM&t=2017s) (1m 45s)
 10. [David Grand](https://www.youtube.com/watch?v=znIefdfAInM&t=2127s) (6m 31s)
 
-**Public Hearing (`PH-1`: Chapter 55 Unified Development Code Ordinance (190-Parcel TC1 Rezoning))** ([start](https://www.youtube.com/watch?v=znIefdfAInM&t=5791s)) — 33 speakers (2 no-shows):
+**Public Hearing (`PH-1`: Chapter 55 Unified Development Code Ordinance (190-Parcel TC1 Rezoning))** ([start](https://www.youtube.com/watch?v=znIefdfAInM&t=5791s)) — 35 speakers:
 1. [Ellen Gryniewicz](https://www.youtube.com/watch?v=znIefdfAInM&t=5821s) (0m 58s)
 2. [Bonita Singal](https://www.youtube.com/watch?v=znIefdfAInM&t=5889s) (3m 01s)
 3. [Elliott Greenberg](https://www.youtube.com/watch?v=znIefdfAInM&t=6080s) (1m 37s)
@@ -60,9 +60,9 @@ Here's the [YouTube video](https://www.youtube.com/watch?v=znIefdfAInM) of the m
 7. [Liz Lusk](https://www.youtube.com/watch?v=znIefdfAInM&t=6566s) (1m 10s)
 8. [Rich Typolito (Brixmor Properties representative)](https://www.youtube.com/watch?v=znIefdfAInM&t=6653s) (2m 09s)
 9. [Brandon Dimcheff](https://www.youtube.com/watch?v=znIefdfAInM&t=6794s) (1m 49s)
-10. [Janet Distelzweig](https://www.youtube.com/watch?v=znIefdfAInM&t=6911s) (3m 17s)
-11. [Steve Lewis](https://www.youtube.com/watch?v=znIefdfAInM&t=7118s) (0m 47s)
-12. [Zachary Storey](https://www.youtube.com/watch?v=znIefdfAInM&t=7174s) (no-show)
+10. [Janet Distelzweig](https://www.youtube.com/watch?v=znIefdfAInM&t=6911s) (1m 56s)
+11. [Zachary Storey](https://www.youtube.com/watch?v=znIefdfAInM&t=7035s) (1m 21s)
+12. [Steve Lewis](https://www.youtube.com/watch?v=znIefdfAInM&t=7118s) (0m 47s)
 13. [Luis Vasquez](https://www.youtube.com/watch?v=znIefdfAInM&t=7190s) (1m 13s)
 14. [Rich Midland](https://www.youtube.com/watch?v=znIefdfAInM&t=7295s) (2m 26s)
 15. [Vince Caruso](https://www.youtube.com/watch?v=znIefdfAInM&t=7465s) (3m 16s)
@@ -76,11 +76,11 @@ Here's the [YouTube video](https://www.youtube.com/watch?v=znIefdfAInM) of the m
 23. [Michelle Hughes](https://www.youtube.com/watch?v=znIefdfAInM&t=8806s) (1m 57s)
 24. [Ralph McKee](https://www.youtube.com/watch?v=znIefdfAInM&t=8934s) (3m 06s)
 25. [Tom Stulberg](https://www.youtube.com/watch?v=znIefdfAInM&t=9129s) (3m 16s)
-26. [Molly Gaines](https://www.youtube.com/watch?v=znIefdfAInM&t=9332s) (3m 03s)
-27. [Anne Bannister](https://www.youtube.com/watch?v=znIefdfAInM&t=9524s) (3m 25s)
-28. [Adam Goodman](https://www.youtube.com/watch?v=znIefdfAInM&t=9729s) (3m 07s)
-29. [Alex Lowe](https://www.youtube.com/watch?v=znIefdfAInM&t=9934s) (3m 02s)
-30. [Phillip Christman](https://www.youtube.com/watch?v=znIefdfAInM&t=10134s) (no-show)
+26. [Molly Gaines](https://www.youtube.com/watch?v=znIefdfAInM&t=9332s) (0m 52s)
+27. [Phillip Christman](https://www.youtube.com/watch?v=znIefdfAInM&t=9401s) (1m 56s)
+28. [Anne Bannister](https://www.youtube.com/watch?v=znIefdfAInM&t=9524s) (3m 25s)
+29. [Adam Goodman](https://www.youtube.com/watch?v=znIefdfAInM&t=9729s) (3m 07s)
+30. [Alex Lowe](https://www.youtube.com/watch?v=znIefdfAInM&t=9934s) (3m 02s)
 31. [Linda Berauer](https://www.youtube.com/watch?v=znIefdfAInM&t=10153s) (2m 50s)
 32. [Jim Pyke](https://www.youtube.com/watch?v=znIefdfAInM&t=10341s) (2m 20s)
 33. [Dee Leverich](https://www.youtube.com/watch?v=znIefdfAInM&t=10496s) (3m 16s)
@@ -91,7 +91,7 @@ Here's the [YouTube video](https://www.youtube.com/watch?v=znIefdfAInM) of the m
 1. [Tom Stulberg](https://www.youtube.com/watch?v=znIefdfAInM&t=11065s) (2m 54s)
 2. [Alex Lowe](https://www.youtube.com/watch?v=znIefdfAInM&t=11255s) (0m 12s)
 
-**General Public Comment (Continued)** — 12 speakers (1 no-show):
+**General Public Comment (Continued)** — 12 speakers:
 1. [Kai Petainen](https://www.youtube.com/watch?v=znIefdfAInM&t=20360s) (2m 40s)
 2. [Zachary Storey](https://www.youtube.com/watch?v=znIefdfAInM&t=20542s) (2m 52s)
 3. [Evan Souliotis (Ward 5)](https://www.youtube.com/watch?v=znIefdfAInM&t=20729s) (3m 29s)
