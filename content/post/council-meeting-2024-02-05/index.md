@@ -62,7 +62,7 @@ On to the Resolutions. [DC-1](https://a2gov.legistar.com/LegislationDetail.aspx
 2. [Michelle Hughes](https://www.youtube.com/watch?v=Dt3TsAPXKk0&t=4979s) (1m 37s)
 
 **Public Hearing (`PH-2`: 24-0129   Public Hearing for the Stone School Road Sidewalk Special Assessment (District No. 64 - Eisenhower to Packard))** ([start](https://www.youtube.com/watch?v=Dt3TsAPXKk0&t=5111s)) — 5 speakers:
-1. [Scott Munzel](https://www.youtube.com/watch?v=Dt3TsAPXKk0&t=5130s) (2m 52s)
+1. [Scott Munzel](https://www.youtube.com/watch?v=Dt3TsAPXKk0&t=5120s) (2m 52s)
 2. [Brandon Dimcheff](https://www.youtube.com/watch?v=Dt3TsAPXKk0&t=5343s) (0m 27s)
 3. [Luiz Vazquez](https://www.youtube.com/watch?v=Dt3TsAPXKk0&t=5384s) (1m 03s)
 4. [Adam Jaskiewicz](https://www.youtube.com/watch?v=Dt3TsAPXKk0&t=5451s) (0m 27s)

@@ -60,7 +60,7 @@ On to the resolutions. [DS-2](https://a2gov.legistar.com/LegislationDetail.aspx
 
 **Public Hearing (`PH-2`: 711 Church St PUD Rezoning (R4C to PUD))** ([start](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=2128s)) — 23 speakers:
 1. [A resident at 1321 Forest Court](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=2158s) (2m 33s)
-2. [Hank Berry](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=2321s) (2m 25s)
+2. [Hank Berry](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=2320s) (2m 25s)
 3. [Ellen Ramsburgh](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=2476s) (2m 49s)
 4. [Bradley Moore](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=2656s) (0m 49s)
 5. [Jeff Hayner](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=2713s) (3m 10s)
@@ -68,19 +68,19 @@ On to the resolutions. [DS-2](https://a2gov.legistar.com/LegislationDetail.aspx
 7. [Kirk Westphal](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=3125s) (1m 14s)
 8. [A teacher at Towsley School](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=3210s) (2m 25s)
 9. [A parent with a child at Towsley School](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=3383s) (3m 13s)
-10. [A resident of Ward 3](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=3594s) (1m 05s)
+10. [A resident of Ward 3](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=3593s) (1m 05s)
 11. [Adam Jaskiewicz](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=3671s) (2m 21s)
 12. [Vince Caruso](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=3829s) (3m 03s)
 13. [Mark Scerbo](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=4025s) (1m 06s)
-14. [Adam Goodman](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=4108s) (3m 08s)
-15. [Alex Lowe](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=4306s) (2m 24s)
+14. [Adam Goodman](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=4107s) (3m 08s)
+15. [Alex Lowe](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=4305s) (2m 24s)
 16. [Luiz Vazquez](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=4461s) (1m 14s)
-17. [Michelle Hughes](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=4548s) (1m 57s)
+17. [Michelle Hughes](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=4547s) (1m 57s)
 18. [Ross Smith](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=4666s) (1m 12s)
 19. [Greg Matthews](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=4744s) (2m 10s)
 20. [Kitty Kahn](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=4883s) (3m 17s)
 21. [SaraEllen Strongman](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=5088s) (2m 16s)
-22. [Brandon Dimcheff](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=5243s) (0m 59s)
+22. [Brandon Dimcheff](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=5242s) (0m 59s)
 23. [Tom Stulberg](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=5313s) (3m 09s)
 
 **Public Hearing (`PH-3`: 711 Church St PUD Site Plan and Development Agreement)** ([start](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=5526s)) — 6 speakers:
@@ -92,10 +92,10 @@ On to the resolutions. [DS-2](https://a2gov.legistar.com/LegislationDetail.aspx
 6. [Greg Matthews](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=6142s) (0m 30s)
 
 **Public Hearing (`PH-4`: Chapter 29 Water Rates Ordinance)** ([start](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=6196s)) — 1 speakers:
-1. [Jeff Hayner](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=6219s) (3m 02s)
+1. [Jeff Hayner](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=6217s) (3m 02s)
 
 **Public Hearing (`PH-5`: Chapter 29 Stormwater Rates Ordinance)** ([start](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=6439s)) — 4 speakers:
-1. [Jeff Hayner](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=6458s) (2m 06s)
+1. [Jeff Hayner](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=6457s) (2m 06s)
 2. [Brandon Dimcheff](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=6606s) (1m 00s)
 3. [Alex Lowe](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=6678s) (0m 32s)
 4. [Adam Jaskiewicz](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=6734s) (0m 22s)
@@ -104,18 +104,18 @@ On to the resolutions. [DS-2](https://a2gov.legistar.com/LegislationDetail.aspx
 1. [Jeff Hayner](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=6803s) (2m 59s)
 
 **Public Hearing (`PH-7`: FY 2025 Fee Adjustments: Public Services Area)** ([start](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=7029s)) — 1 speakers:
-1. [Jeff Hayner](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=7061s) (3m 04s)
+1. [Jeff Hayner](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=7060s) (3m 04s)
 
 **Public Hearing (`PH-8`: FY 2025 Fee Adjustments: Community Services Area)** ([start](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=7280s)) — 0 speakers.
 
 **Public Hearing (`PH-9`: FY 2025 City Budget and Property Tax Millage Rates)** ([start](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=7321s)) — 9 speakers:
 1. [Sharon Lapides](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=7343s) (2m 20s)
-2. [Elizabeth Fink](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=7493s) (2m 23s)
-3. [Rich Ward](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=7651s) (1m 29s)
-4. [Joseph Meyer](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=7757s) (2m 48s)
+2. [Elizabeth Fink](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=7492s) (2m 23s)
+3. [Rich Ward](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=7650s) (1m 29s)
+4. [Joseph Meyer](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=7756s) (2m 48s)
 5. [Jeff Hayner](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=7939s) (3m 05s)
 6. [Ken Garber](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=8139s) (3m 05s)
-7. [Bryan Garringer](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=8332s) (1m 00s)
+7. [Bryan Garringer](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=8331s) (1m 00s)
 8. [Michelle Hughes](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=8414s) (3m 12s)
 9. [Dan Kelly](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=8612s) (1m 37s)
 
