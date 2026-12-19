@@ -44,7 +44,7 @@ The meeting opened with 2 introduction(s): [Annual Historic District Commission 
 5. [Peter Avram](https://www.youtube.com/watch?v=GvJr7Yt-qS0&t=3357s) (3m 12s)
 6. [Tom Covert](https://www.youtube.com/watch?v=GvJr7Yt-qS0&t=3550s) (3m 13s)
 7. [Rosemary Bogdan](https://www.youtube.com/watch?v=GvJr7Yt-qS0&t=3744s) (2m 57s)
-8. [Rob Vanrenterghem](https://www.youtube.com/watch?v=GvJr7Yt-qS0&t=3924s) (2m 51s)
+8. [Rob Vanrenterghem](https://www.youtube.com/watch?v=GvJr7Yt-qS0&t=3924s) (2m 11s)
 9. [Laura Strowe](https://www.youtube.com/watch?v=GvJr7Yt-qS0&t=4066s) (2m 45s)
 10. [Mozhgan Savabieasfahani](https://www.youtube.com/watch?v=GvJr7Yt-qS0&t=4240s) (3m 09s)
 
