@@ -25,6 +25,7 @@ image:
 #   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
 #   Otherwise, set `projects = []`.
 projects: []
+youtube_id: "7d7lVAcKZEE"
 ---
 
 Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?ID=1062173&GUID=74EEC7D8-359A-4593-ABC9-46B99E70F86B&Options=&Search=).
@@ -37,5 +38,26 @@ There are no public hearings nor ordinance second readings tonight, but there ar
 
 There are 8 resolutions. [DC-1](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6194536&GUID=12596987-5224-4E73-997C-3CEB711DF5AF&Options=&Search=) is a resolution to reappoint non-resident electors to city boards and commissions. [DC-2](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6209367&GUID=44D663AF-6101-455A-A051-1F688B316342&Options=&Search=) is a resolution to direct planning commission to prioritize TC1 for the Plymouth and Washtenaw Corridors.  [DC-3](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6227693&GUID=4F6355B2-C82D-488F-AEA5-D12D9A1C74D6&Options=&Search=) is a resolution to dissolve the Council of the Commons, after the council voted to recommend dissolution at their last meeting. [DC-4](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6209374&GUID=CAD50903-4075-40F0-B39B-C2C33F17E841&Options=&Search=) revises the 2023 council meeting calendar. [DC-5](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6227694&GUID=623D39A7-4293-4656-AAA9-FF8EE52DA300&Options=&Search=) revises council rules to allow people to sign up for public comment by topic until 4pm. [DC-6](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6209545&GUID=18FBE8D6-0E23-4796-B4CC-4942ABBF118D&Options=&Search=) authorizes the City Attorney to initiate and pursue legal action on behalf of the city. [DC-7](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6234259&GUID=2DA568F2-D63B-41EE-AB59-2B0517D02AA5&Options=&Search=) directs the administrator to evaluate bonding the affordable housing millage. [DC-8](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6235225&GUID=DF7BB50E-8D7E-4F5A-AAAF-9B0CA712430A&Options=&Search=) is a resolution directing the city administrator to identify incentives that would support voluntary efforts to increase emissions reductions. And finally, [DC-9](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6248775&GUID=329FB0AC-CAAA-4583-8B0A-37FC43B7D8BC&Options=&Search=) is a resolution to approve a memorandum of understanding between the city and the Economic Development of the City.
 
+
+### Public Comment
+
+**General Public Comment (Reserved Time)** ([start](https://www.youtube.com/watch?v=7d7lVAcKZEE&t=1202s)) — 15 speakers:
+1. [Wendy Carman](https://www.youtube.com/watch?v=7d7lVAcKZEE&t=1217s) (3m 02s)
+2. [Dana Thompson](https://www.youtube.com/watch?v=7d7lVAcKZEE&t=1403s) (2m 22s)
+3. [Peter Long](https://www.youtube.com/watch?v=7d7lVAcKZEE&t=1549s) (2m 46s)
+4. [Emily Scroggie](https://www.youtube.com/watch?v=7d7lVAcKZEE&t=1719s) (2m 06s)
+5. [Tom Stulberg](https://www.youtube.com/watch?v=7d7lVAcKZEE&t=1849s) (3m 09s)
+6. [Baylee Rogers](https://www.youtube.com/watch?v=7d7lVAcKZEE&t=2046s) (3m 08s)
+7. [Chandler Meyers](https://www.youtube.com/watch?v=7d7lVAcKZEE&t=2242s) (2m 38s)
+8. [Mozhgan Savabieasfahani](https://www.youtube.com/watch?v=7d7lVAcKZEE&t=2404s) (3m 16s)
+9. [Henry Herskovitz](https://www.youtube.com/watch?v=7d7lVAcKZEE&t=2604s) (3m 10s)
+10. [Blaine Coleman](https://www.youtube.com/watch?v=7d7lVAcKZEE&t=2796s) (4m 24s)
+11. [Alan Haber](https://www.youtube.com/watch?v=7d7lVAcKZEE&t=3065s) (1m 58s)
+12. [Luis Vazquez](https://www.youtube.com/watch?v=7d7lVAcKZEE&t=3189s) (3m 23s)
+13. [Praveena Ramaswami](https://www.youtube.com/watch?v=7d7lVAcKZEE&t=3396s) (1m 32s)
+14. [Libby Benton](https://www.youtube.com/watch?v=7d7lVAcKZEE&t=3492s) (1m 39s)
+15. [Jean Leverich](https://www.youtube.com/watch?v=7d7lVAcKZEE&t=3595s) (3m 07s)
+
+### Votes
 
 {{< voting_chart path="chart.csv" header="true" caption="Voting Chart" >}}

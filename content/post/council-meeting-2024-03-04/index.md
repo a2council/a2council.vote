@@ -25,6 +25,7 @@ image:
 #   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
 #   Otherwise, set `projects = []`.
 projects: []
+youtube_id: "-HUnjluKjgQ"
 ---
 
 Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?ID=1141233&GUID=8A928EF6-9508-435A-90F0-DF5BC453680C&Options=&Search=). 
@@ -38,5 +39,29 @@ There are 3 public hearings on the agenda this evening. [PH-1/B-1](https://a2go
 There is one ordinance first reading on the docket tonight. [C-1](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6551472&GUID=4D77DEE9-94F7-42DA-B405-3018DC6F9078&Options=&Search=) is on some changes to the Greenbelt ordinance, including expanding the target area for the program.
 
 On to the resolutions! DC-1 is a resolution to appoint Sean Duval to the Economic Development Corporation Board as a Non-resident Elector. [DC-2](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6562071&GUID=5C7C7CD6-B6C8-4FA0-A351-E7993511862C&Options=&Search=) is a motion to reconsider Reconsider the February 20, 2024 vote that defeated the resolution to approve a golf cart lease and appropriate funds for the purchase of lawnmowers. At the last meeting in February, a motion to drop $500k on leasing golf carts was defeated. Councilmember Radina is bringing a motion for reconsideration.
+
+### Public Comment
+
+**General Public Comment (Reserved Time)** ([start](https://www.youtube.com/watch?v=-HUnjluKjgQ&t=893s)) — 6 speakers (1 no-show):
+1. [Peter Houk](https://www.youtube.com/watch?v=-HUnjluKjgQ&t=910s) (2m 36s)
+2. [Alan Haber](https://www.youtube.com/watch?v=-HUnjluKjgQ&t=1072s) (3m 27s)
+3. [Valerie Snowdon](https://www.youtube.com/watch?v=-HUnjluKjgQ&t=1281s) (no-show)
+4. [Kirk Westphal](https://www.youtube.com/watch?v=-HUnjluKjgQ&t=1326s) (2m 46s)
+5. [Mozhgan Savabieasfahani](https://www.youtube.com/watch?v=-HUnjluKjgQ&t=1495s) (3m 45s)
+6. [Kathy Griswold](https://www.youtube.com/watch?v=-HUnjluKjgQ&t=1739s) (2m 51s)
+7. [Blaine Coleman](https://www.youtube.com/watch?v=-HUnjluKjgQ&t=1914s) (3m 11s)
+
+**Public Hearing (`PH-1`: Chapter 105 Housing Code Ordinance)** ([start](https://www.youtube.com/watch?v=-HUnjluKjgQ&t=2634s)) — 5 speakers:
+1. [Zachariah Farah](https://www.youtube.com/watch?v=-HUnjluKjgQ&t=2646s) (3m 03s)
+2. [State Rep. Carrie Rheingans](https://www.youtube.com/watch?v=-HUnjluKjgQ&t=2840s) (2m 57s)
+3. [A Ward 5 resident](https://www.youtube.com/watch?v=-HUnjluKjgQ&t=3027s) (1m 12s)
+4. [Aiden Ross (Washtenaw Community College)](https://www.youtube.com/watch?v=-HUnjluKjgQ&t=3102s) (1m 42s)
+5. [A member of the Ann Arbor Tenants Union](https://www.youtube.com/watch?v=-HUnjluKjgQ&t=3229s) (1m 58s)
+
+**Public Hearing (`PH-2`: Fire Department Ambulance Transport and Lift Assists and Appropriate Funding Fees (8 Votes Required))** ([start](https://www.youtube.com/watch?v=-HUnjluKjgQ&t=3390s)) — 0 speakers.
+
+**Public Hearing (`PH-3`: Fire Department Ambulance Transport and Appropriate Funding Fees (8 Votes Required))** ([start](https://www.youtube.com/watch?v=-HUnjluKjgQ&t=3431s)) — 0 speakers.
+
+### Votes
 
 {{< voting_chart path="chart.csv" header="true" caption="Voting Chart" >}}
