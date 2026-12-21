@@ -25,6 +25,7 @@ image:
 #   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
 #   Otherwise, set `projects = []`.
 projects: []
+youtube_id: "EgXoaFI4x50"
 ---
 
 Today's [agenda](http://a2gov.legistar.com/MeetingDetail.aspx?ID=914285&GUID=C4934EEC-9F4C-49F9-8F96-FC565743EC41&Options=&Search=) is short. A few items of note:
@@ -37,5 +38,16 @@ Here's the [YouTube video](https://www.youtube.com/watch?v=EgXoaFI4x50) of the m
 * [DC-6](http://a2gov.legistar.com/LegislationDetail.aspx?ID=5953546&GUID=E614F3B6-5532-4665-A669-4999EF1392E8&Options=&Search=) is a motion to bring back a previous resolution looking into taking over State trunklines: Washtenaw, Huron, Jackson, and N. Main. The state would pay the city to take them over, and the city would receive more revenue share for maintenance. This agenda item is a budget allocation for a feasibility study.
 
 **Correction December 6, 2022:** Removed [erroneous](https://github.com/a2council/a2council.vote/issues/41) nomination votes.
+
+### Public Comment
+
+**General Public Comment (Reserved Time)** ([start](https://www.youtube.com/watch?v=EgXoaFI4x50&t=699s)) — 5 speakers:
+1. [Michelle Hughes](https://www.youtube.com/watch?v=EgXoaFI4x50&t=728s) (3m 30s)
+2. [Tom Stulberg](https://www.youtube.com/watch?v=EgXoaFI4x50&t=942s) (3m 20s)
+3. [Alex Lowe](https://www.youtube.com/watch?v=EgXoaFI4x50&t=1146s) (2m 48s)
+4. [Thomas McKernan](https://www.youtube.com/watch?v=EgXoaFI4x50&t=1318s) (3m 58s)
+5. [Erich Zechar](https://www.youtube.com/watch?v=EgXoaFI4x50&t=1568s) (3m 06s)
+
+### Votes
 
 {{< voting_chart path="chart.csv" header="true" caption="Voting Chart" >}}

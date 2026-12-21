@@ -28,7 +28,7 @@ projects: []
 youtube_id: "0mQUS7yKvSA"
 ---
 
-Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?ID=1141237&GUID=D829935B-65FC-47F0-AF06-05E74B934FCF&Options=&Search=) and the [YouTube video](https://www.youtube.com/watch?v=0mQUS7yKvSA) of the meeting.
+Here's the [official meeting details](https://a2gov.legistar.com/MeetingDetail.aspx?ID=1141237&GUID=D829935B-65FC-47F0-AF06-05E74B934FCF&Options=info%7C&Search=), the [agenda](https://a2gov.legistar.com/View.ashx?M=A&ID=1141237&GUID=D829935B-65FC-47F0-AF06-05E74B934FCF), and the [YouTube video](https://www.youtube.com/watch?v=0mQUS7yKvSA) of the meeting. .
 
 
 The evening kicks off with a 26-item consent agenda. The first 4 items are all street closures. [CA-1](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6647521&GUID=8548B812-119E-4F7B-81F8-83E9D51D100F&Options=&Search=) is for the Bicentennial Birthday Celebration. [CA-2](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6646479&GUID=51DA5F74-7A5F-4A2F-9F6C-B3079D2C0F28&Options=&Search=) is for Top of the Park. [CA-3](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6646481&GUID=0FF35578-21ED-4BB9-A25E-36A89CBBE112&Options=&Search=) is for the YMCA Community Block Party. And [CA-4](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6646480&GUID=A9E69763-D49F-4DE5-8C9D-CF1C12D410A2&Options=&Search=) is for Sonic Lunch. There is also [CA-12](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6643534&GUID=589304DF-5BE8-4CA1-89DC-FD64BC958D3A&Options=&Search=) which is a special assessment for closing the Stone School sidewalk gap. 
@@ -45,51 +45,78 @@ There is one ordinance first reading tonight. [C-1](https://a2gov.legistar.com/
 
 On to the resolutions. [DS-2](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6637918&GUID=0AEB7D44-414D-40C8-B1DC-0498FCCA3AE7&Options=&Search=) is a resolution authorize a summary publication of the Multimodal Transportation Impact Analysis. [DC-1](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6655739&GUID=87D05057-38B4-4BC0-B67B-CE3B2D129AC4&Options=&Search=) is a resolution to determine a ballot question for a charter amendment for the creation of a sustainable energy utility (SEU).
 
-The meeting opened with 1 introduction(s): [Independent Community Police Oversight Commission (ICPOC) Update](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=297s) (`INT-1`).
-
 ### Public Comment
 
-**General Public Comment (Reserved Time)** ([start](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=480s)) — 6 speakers:
-1. [Andrew Sugerman](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=516s) (3m 30s)
-2. [Adam Goodman](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=747s) (2m 58s)
-3. [Alex Lowe](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=929s) (0m 55s)
-4. [Thomas Stulberg](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=990s) (3m 30s)
-5. [Michelle Hughes](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=1219s) (3m 07s)
-6. [Kathy Stroud](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=1416s) (3m 00s)
+**General Public Comment (Reserved Time)** ([start](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=493s)) — 6 speakers:
+1. [Andrew Sugerman](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=515s) (3m 50s)
+2. [Adam Goodman](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=749s) (2m 55s)
+3. [Alex Lowe](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=929s) (0m 56s)
+4. [Thomas Stulberg](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=1002s) (3m 22s)
+5. [Michelle Hughes](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=1207s) (3m 22s)
+6. [Kathy Stroud](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=1410s) (2m 54s)
 
-**Public Hearing (`PH-2`: An Ordinance to Amend Chapter 55, 711 Church St. PUD)** ([start](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=2140s)) — 22 speakers:
-1. [Mark Irwin (1321 Forest Ct.)](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=2158s) (2m 32s)
-2. [Hank Berry](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=2315s) (2m 30s)
-3. [Ellen Ramsburgh](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=2476s) (2m 48s)
-4. [Bradley Moore](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=2656s) (0m 48s)
-5. [Jeff Hayner](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=2713s) (3m 09s)
-6. [Eleanor Linn](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=2916s) (3m 17s)
-7. [Kirk Westphal](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=3125s) (1m 13s)
-8. [Teacher at Towsley School (Emily)](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=3221s) (2m 49s)
-9. [Parent at Towsley School (Dan)](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=3394s) (2m 57s)
-10. [Ward 3 resident (Eric)](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=3593s) (1m 05s)
-11. [Vince Caruso / Adam Jaskiewicz](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=3671s) (2m 40s)
-12. [Caller](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=3835s) (2m 56s)
-13. [Mark Scerbo](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=4024s) (1m 06s)
-14. [Adam Goodman](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=4107s) (3m 30s)
-15. [Alex Lowe](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=4321s) (2m 07s)
-16. [Luiz Vazquez](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=4461s) (1m 10s)
-17. [Michelle Hughes](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=4547s) (1m 55s)
-18. [Ross Smith](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=4666s) (1m 09s)
-19. [Greg Matthews](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=4748s) (2m 02s)
-20. [Kitty Kahn](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=4891s) (3m 07s)
-21. [SaraEllen Strongman](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=5087s) (2m 16s)
-22. [Brandon Dimcheff](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=5244s) (0m 56s)
-23. [Tom Stulberg](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=5321s) (3m 21s)
+**Public Hearing (`PH-1`: Chapter 55 UDC: Multimodal Transportation Impact Analysis (MTIA))** ([start](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=2016s)) — 0 speakers.
 
-**Public Hearing (`PH-3`: 711 Church PUD Site Plan and Development Agreement)** ([start](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=5526s)) — 1 speaker:
-1. [Speaker](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=5535s) (3m 03s)
+**Public Hearing (`PH-2`: 711 Church St PUD Rezoning (R4C to PUD))** ([start](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=2128s)) — 23 speakers:
+1. [A resident at 1321 Forest Court](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=2158s) (2m 33s)
+2. [Hank Berry](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=2320s) (2m 25s)
+3. [Ellen Ramsburgh](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=2476s) (2m 49s)
+4. [Bradley Moore](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=2656s) (0m 49s)
+5. [Jeff Hayner](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=2713s) (3m 10s)
+6. [Eleanor Linn](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=2916s) (3m 23s)
+7. [Kirk Westphal](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=3125s) (1m 14s)
+8. [A teacher at Towsley School](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=3210s) (2m 25s)
+9. [A parent with a child at Towsley School](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=3383s) (3m 13s)
+10. [A resident of Ward 3](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=3593s) (1m 05s)
+11. [Adam Jaskiewicz](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=3671s) (2m 21s)
+12. [Vince Caruso](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=3829s) (3m 03s)
+13. [Mark Scerbo](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=4025s) (1m 06s)
+14. [Adam Goodman](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=4107s) (3m 08s)
+15. [Alex Lowe](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=4305s) (2m 24s)
+16. [Luiz Vazquez](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=4461s) (1m 14s)
+17. [Michelle Hughes](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=4547s) (1m 57s)
+18. [Ross Smith](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=4666s) (1m 12s)
+19. [Greg Matthews](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=4744s) (2m 10s)
+20. [Kitty Kahn](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=4883s) (3m 17s)
+21. [SaraEllen Strongman](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=5088s) (2m 16s)
+22. [Brandon Dimcheff](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=5242s) (0m 59s)
+23. [Tom Stulberg](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=5313s) (3m 09s)
 
-**Public Hearing (`PH-5`: An Ordinance to Amend Section 2:69 of Chapter 29 (Stormwater Rates) of)** ([start](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=6436s)) — 4 speakers:
-1. [Jeff Hayner](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=6441s) (2m 21s)
-2. [Brandon Dimcheff](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=6605s) (1m 09s)
-3. [Alex Lowe](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=6677s) (0m 53s)
-4. [Adam Jaskiewicz](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=6733s) (0m 44s)
+**Public Hearing (`PH-3`: 711 Church St PUD Site Plan and Development Agreement)** ([start](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=5526s)) — 6 speakers:
+1. [A teacher at Towsley School](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=5550s) (2m 51s)
+2. [Chris Johnson](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=5730s) (0m 51s)
+3. [Ellen Ramsburgh](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=5793s) (0m 55s)
+4. [An Ann Arbor resident](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=5878s) (1m 01s)
+5. [Alex Lowe](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=5961s) (1m 44s)
+6. [Greg Matthews](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=6142s) (0m 30s)
+
+**Public Hearing (`PH-4`: Chapter 29 Water Rates Ordinance)** ([start](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=6196s)) — 1 speakers:
+1. [Jeff Hayner](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=6217s) (3m 02s)
+
+**Public Hearing (`PH-5`: Chapter 29 Stormwater Rates Ordinance)** ([start](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=6439s)) — 4 speakers:
+1. [Jeff Hayner](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=6457s) (2m 06s)
+2. [Brandon Dimcheff](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=6606s) (1m 00s)
+3. [Alex Lowe](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=6678s) (0m 32s)
+4. [Adam Jaskiewicz](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=6734s) (0m 22s)
+
+**Public Hearing (`PH-6`: Chapter 29 Sewer Rates Ordinance)** ([start](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=6780s)) — 1 speakers:
+1. [Jeff Hayner](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=6803s) (2m 59s)
+
+**Public Hearing (`PH-7`: FY 2025 Fee Adjustments: Public Services Area)** ([start](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=7029s)) — 1 speakers:
+1. [Jeff Hayner](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=7060s) (3m 04s)
+
+**Public Hearing (`PH-8`: FY 2025 Fee Adjustments: Community Services Area)** ([start](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=7280s)) — 0 speakers.
+
+**Public Hearing (`PH-9`: FY 2025 City Budget and Property Tax Millage Rates)** ([start](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=7321s)) — 9 speakers:
+1. [Sharon Lapides](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=7343s) (2m 20s)
+2. [Elizabeth Fink](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=7492s) (2m 23s)
+3. [Rich Ward](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=7650s) (1m 29s)
+4. [Joseph Meyer](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=7756s) (2m 48s)
+5. [Jeff Hayner](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=7939s) (3m 05s)
+6. [Ken Garber](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=8139s) (3m 05s)
+7. [Bryan Garringer](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=8331s) (1m 00s)
+8. [Michelle Hughes](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=8414s) (3m 12s)
+9. [Dan Kelly](https://www.youtube.com/watch?v=0mQUS7yKvSA&t=8612s) (1m 37s)
 
 ### Votes
 

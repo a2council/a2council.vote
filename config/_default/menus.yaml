@@ -8,6 +8,9 @@ main:
   - name: Calendar
     url: /calendar/
     weight: 17
+  - name: Newsletters
+    url: /newsletters/
+    weight: 18
   - name: About
     url: /about/
     weight: 20
