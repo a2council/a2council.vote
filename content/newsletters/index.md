@@ -26,8 +26,4 @@ Councilmembers whose terms ended in November 2026:
 - **Councilmember Ayesha Ghazi Edwin (Ward 3)** — [archive](https://www.ayeshaforannarbor.com/updates) · [sign-up](https://www.ayeshaforannarbor.com/sign-up-for-my-newsletter)
 - **Councilmember Chris Watson (Ward 2)** — [sign-up](https://www.votechriswatson.com/join-our-campaign)
 
-## Independent coverage
-
-- **Elizabeth Nelson (former Ward 3 councilmember)** publishes an independent [Ann Arbor City Council Newsletter](https://a2elnel.com/post/category/newsletter/) before every meeting ([subscribe](https://a2elnel.com/subscribe/)).
-
 Know of a newsletter that is missing? [Open an issue](https://github.com/a2council/a2council.vote/issues) or submit a pull request.
