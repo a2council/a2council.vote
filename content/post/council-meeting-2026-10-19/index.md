@@ -106,7 +106,7 @@ Council unanimously [adopted the glue trap ban](https://www.youtube.com/watch?v=
 **Public Hearing (`PH-5`: South University Avenue Right-of-Way Vacation)** ([start](https://www.youtube.com/watch?v=kPihGnXCoZk&t=10123s)) — 1 speaker:
 1. [Mike Grain (U-M government relations)](https://www.youtube.com/watch?v=kPihGnXCoZk&t=10136s) (0m 12s)
 
-**Public Comment Overflow** ([start](https://www.youtube.com/watch?v=kPihGnXCoZk&t=17261s)) — 13 speakers (6 no-shows):
+**Public Comment Overflow** ([start](https://www.youtube.com/watch?v=kPihGnXCoZk&t=17261s)) — 13 speakers (7 no-shows):
 
 26. Brian Chambers (no-show)
 27. Kathy Griswold (no-show)
