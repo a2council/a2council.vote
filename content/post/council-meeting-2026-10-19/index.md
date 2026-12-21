@@ -108,19 +108,19 @@ Council unanimously [adopted the glue trap ban](https://www.youtube.com/watch?v=
 
 **Public Comment Overflow** ([start](https://www.youtube.com/watch?v=kPihGnXCoZk&t=17261s)) — 12 speakers:
 
-26. [Brian Chambers](https://www.youtube.com/watch?v=kPihGnXCoZk&t=17287s)
-27. [Kathy Griswold](https://www.youtube.com/watch?v=kPihGnXCoZk&t=17293s)
-28. [Adam Goodman](https://www.youtube.com/watch?v=kPihGnXCoZk&t=17304s)
-29. [Adam Jaskiewicz](https://www.youtube.com/watch?v=kPihGnXCoZk&t=17430s)
-30. [Sam Homan](https://www.youtube.com/watch?v=kPihGnXCoZk&t=17516s)
-31. [Jaime Magiera](https://www.youtube.com/watch?v=kPihGnXCoZk&t=17519s)
-32. [Petals Sandcastle](https://www.youtube.com/watch?v=kPihGnXCoZk&t=17635s)
-33. [Alison Choi](https://www.youtube.com/watch?v=kPihGnXCoZk&t=17646s)
-34. [Theresa Taylor](https://www.youtube.com/watch?v=kPihGnXCoZk&t=17881s)
-35. [Julia Cabiano](https://www.youtube.com/watch?v=kPihGnXCoZk&t=17888s)
-36. [Blaine Coleman](https://www.youtube.com/watch?v=kPihGnXCoZk&t=17897s)
-37. [Mozhgan Savabieasfahani](https://www.youtube.com/watch?v=kPihGnXCoZk&t=17903s)
-38. [Jeremy Haley](https://www.youtube.com/watch?v=kPihGnXCoZk&t=17908s)
+26. Brian Chambers (no-show)
+27. Kathy Griswold (no-show)
+28. [Adam Goodman](https://www.youtube.com/watch?v=kPihGnXCoZk&t=17311s) (1m 17s)
+29. [Adam Jaskiewicz](https://www.youtube.com/watch?v=kPihGnXCoZk&t=17437s) (0m 39s)
+30. [Sam Homan](https://www.youtube.com/watch?v=kPihGnXCoZk&t=17527s) (1m 05s)
+31. Jaime Magiera (no-show)
+32. [Petals Sandcastle (phone number ending in 469)](https://www.youtube.com/watch?v=kPihGnXCoZk&t=17754s) (2m 07s)
+33. [Alison Choi](https://www.youtube.com/watch?v=kPihGnXCoZk&t=17656s) (1m 21s)
+34. Theresa Taylor (no-show)
+35. Julia Cabiano (no-show)
+36. Blaine Coleman (no-show)
+37. Mozhgan Savabieasfahani (no-show)
+38. [Jeremy Haley](https://www.youtube.com/watch?v=kPihGnXCoZk&t=17920s) (2m 16s)
 
 ### Votes
 
