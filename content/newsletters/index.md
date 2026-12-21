@@ -18,6 +18,14 @@ Several members of the Ann Arbor City Council send email newsletters to their co
 - **Councilmember Sandy Aldrich (Ward 2)** — [sign-up](https://actionnetwork.org/forms/sign-up-for-email-updates-76)
 - **Councilmember Ryan Bartholomew (Ward 3)** — [sign-up](https://www.ryanbforward3.com/get-campaign-updates)
 
+## Former councilmembers
+
+Councilmembers whose terms ended in November 2026:
+
+- **Councilmember Dharma Akmon (Ward 4)** — [archive](https://www.dharmafora2.com/news)
+- **Councilmember Ayesha Ghazi Edwin (Ward 3)** — [archive](https://www.ayeshaforannarbor.com/updates) · [sign-up](https://www.ayeshaforannarbor.com/sign-up-for-my-newsletter)
+- **Councilmember Chris Watson (Ward 2)** — [sign-up](https://www.votechriswatson.com/join-our-campaign)
+
 ## Independent coverage
 
 - **Elizabeth Nelson (former Ward 3 councilmember)** publishes an independent [Ann Arbor City Council Newsletter](https://a2elnel.com/post/category/newsletter/) before every meeting ([subscribe](https://a2elnel.com/subscribe/)).
