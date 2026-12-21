@@ -78,12 +78,12 @@ Council unanimously [adopted the glue trap ban](https://www.youtube.com/watch?v=
 14. [Jakob Shaw (PETA)](https://www.youtube.com/watch?v=kPihGnXCoZk&t=7032s)
 15. [Unidentified caller](https://www.youtube.com/watch?v=kPihGnXCoZk&t=7175s)
 
-**Public Hearing (`PH-3`: 1310 Wisteria Drive Rezoning)** ([start](https://www.youtube.com/watch?v=kPihGnXCoZk&t=7282s)) — 17 speakers:
+**Public Hearing (`PH-3`: 1310 Wisteria Drive Rezoning)** ([start](https://www.youtube.com/watch?v=kPihGnXCoZk&t=7282s)) — 19 speakers:
 1. [Jack Benson](https://www.youtube.com/watch?v=kPihGnXCoZk&t=7306s) (2m 45s)
 2. [Eric Lipson](https://www.youtube.com/watch?v=kPihGnXCoZk&t=7471s)
-3. [Unidentified resident](https://www.youtube.com/watch?v=kPihGnXCoZk&t=7486s)
-4. [Sam Homan](https://www.youtube.com/watch?v=kPihGnXCoZk&t=7774s)
-5. Adam Jaskiewicz
+3. Adam Jaskiewicz
+4. [Unidentified resident](https://www.youtube.com/watch?v=kPihGnXCoZk&t=7486s)
+5. [Sam Homan](https://www.youtube.com/watch?v=kPihGnXCoZk&t=7774s)
 6. Ralph McKee
 7. Ellie Algase
 8. [Ann Marshall](https://www.youtube.com/watch?v=kPihGnXCoZk&t=8181s)
@@ -93,9 +93,11 @@ Council unanimously [adopted the glue trap ban](https://www.youtube.com/watch?v=
 12. [Resident near Woodbury Gardens](https://www.youtube.com/watch?v=kPihGnXCoZk&t=8828s)
 13. [Brad Moore (project architect)](https://www.youtube.com/watch?v=kPihGnXCoZk&t=8956s)
 14. [Mark Pearlman](https://www.youtube.com/watch?v=kPihGnXCoZk&t=9135s)
-15. [Kathy Boris](https://www.youtube.com/watch?v=kPihGnXCoZk&t=9378s)
-16. Tom Stulberg
-17. Unknown caller
+15. Luiz Vazquez
+16. [Kathy Boris](https://www.youtube.com/watch?v=kPihGnXCoZk&t=9378s)
+17. Tom Stulberg
+18. Unknown caller
+19. Ward 5 resident
 
 **Public Hearing (`PH-4`: University Inn Brownfield Plan)** ([start](https://www.youtube.com/watch?v=kPihGnXCoZk&t=9798s)) — 2 speakers:
 1. [Ken Garber](https://www.youtube.com/watch?v=kPihGnXCoZk&t=9818s) (3m 44s)
@@ -105,6 +107,7 @@ Council unanimously [adopted the glue trap ban](https://www.youtube.com/watch?v=
 1. [Mike Grain (U-M government relations)](https://www.youtube.com/watch?v=kPihGnXCoZk&t=10136s) (0m 12s)
 
 **Public Comment Overflow** ([start](https://www.youtube.com/watch?v=kPihGnXCoZk&t=17261s)) — 12 speakers:
+
 26. [Brian Chambers](https://www.youtube.com/watch?v=kPihGnXCoZk&t=17287s)
 27. [Kathy Griswold](https://www.youtube.com/watch?v=kPihGnXCoZk&t=17293s)
 28. [Adam Goodman](https://www.youtube.com/watch?v=kPihGnXCoZk&t=17304s)
