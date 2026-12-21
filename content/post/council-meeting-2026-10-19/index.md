@@ -63,41 +63,41 @@ Council unanimously [adopted the glue trap ban](https://www.youtube.com/watch?v=
 
 **Public Hearing (`PH-1`: Glue Trap Ban Ordinance)** ([start](https://www.youtube.com/watch?v=kPihGnXCoZk&t=5623s)) — 15 speakers:
 1. [Blaine Coleman](https://www.youtube.com/watch?v=kPihGnXCoZk&t=5633s) (1m 05s)
-2. Ward 3 resident
-3. [Mozhgan Savabiesafahani](https://www.youtube.com/watch?v=kPihGnXCoZk&t=5801s)
-4. Unknown speaker
-5. [Rachelle](https://www.youtube.com/watch?v=kPihGnXCoZk&t=6037s)
-6. [Ann Arbor resident](https://www.youtube.com/watch?v=kPihGnXCoZk&t=6080s)
-7. [Professor of Psychology](https://www.youtube.com/watch?v=kPihGnXCoZk&t=6168s)
-8. Ellie Algase
-9. [Angela Davis](https://www.youtube.com/watch?v=kPihGnXCoZk&t=6419s)
-10. [Betsy Stix](https://www.youtube.com/watch?v=kPihGnXCoZk&t=6556s)
-11. [Julie Kobylarz](https://www.youtube.com/watch?v=kPihGnXCoZk&t=6680s)
-12. [Maura McKeon](https://www.youtube.com/watch?v=kPihGnXCoZk&t=6816s)
-13. [Alison (caller)](https://www.youtube.com/watch?v=kPihGnXCoZk&t=6895s)
-14. [Jakob Shaw (PETA)](https://www.youtube.com/watch?v=kPihGnXCoZk&t=7032s)
-15. [Unidentified caller](https://www.youtube.com/watch?v=kPihGnXCoZk&t=7175s)
+2. [Ward 3 resident](https://www.youtube.com/watch?v=kPihGnXCoZk&t=5702s) (2m 55s)
+3. [Mozhgan Savabiesafahani](https://www.youtube.com/watch?v=kPihGnXCoZk&t=6003s) (0m 32s)
+4. [Unknown speaker](https://www.youtube.com/watch?v=kPihGnXCoZk&t=6029s) (0m 06s)
+5. [Rachelle](https://www.youtube.com/watch?v=kPihGnXCoZk&t=6037s) (0m 31s)
+6. [Ann Arbor resident](https://www.youtube.com/watch?v=kPihGnXCoZk&t=6080s) (1m 16s)
+7. [Professor of Psychology](https://www.youtube.com/watch?v=kPihGnXCoZk&t=6168s) (3m 01s)
+8. [Ellie Algase](https://www.youtube.com/watch?v=kPihGnXCoZk&t=6358s) (0m 48s)
+9. [Angela Davis](https://www.youtube.com/watch?v=kPihGnXCoZk&t=6419s) (2m 24s)
+10. [Betsy Stix](https://www.youtube.com/watch?v=kPihGnXCoZk&t=6556s) (2m 20s)
+11. [Julie Kobylarz](https://www.youtube.com/watch?v=kPihGnXCoZk&t=6680s) (2m 18s)
+12. [Maura McKeon](https://www.youtube.com/watch?v=kPihGnXCoZk&t=6816s) (1m 17s)
+13. [Alison (caller)](https://www.youtube.com/watch?v=kPihGnXCoZk&t=6895s) (2m 07s)
+14. [Jakob Shaw (PETA)](https://www.youtube.com/watch?v=kPihGnXCoZk&t=7032s) (1m 54s)
+15. [Unidentified caller](https://www.youtube.com/watch?v=kPihGnXCoZk&t=7175s) (1m 14s)
 
 **Public Hearing (`PH-3`: 1310 Wisteria Drive Rezoning)** ([start](https://www.youtube.com/watch?v=kPihGnXCoZk&t=7282s)) — 19 speakers:
 1. [Jack Benson](https://www.youtube.com/watch?v=kPihGnXCoZk&t=7306s) (2m 45s)
-2. [Eric Lipson](https://www.youtube.com/watch?v=kPihGnXCoZk&t=7471s)
-3. Adam Jaskiewicz
-4. [Unidentified resident](https://www.youtube.com/watch?v=kPihGnXCoZk&t=7486s)
-5. [Sam Homan](https://www.youtube.com/watch?v=kPihGnXCoZk&t=7774s)
-6. Ralph McKee
-7. Ellie Algase
-8. [Ann Marshall](https://www.youtube.com/watch?v=kPihGnXCoZk&t=8181s)
-9. [Donna Ainsworth](https://www.youtube.com/watch?v=kPihGnXCoZk&t=8369s)
-10. [Katie Devoto](https://www.youtube.com/watch?v=kPihGnXCoZk&t=8552s)
-11. [Richard Smith](https://www.youtube.com/watch?v=kPihGnXCoZk&t=8757s)
-12. [Resident near Woodbury Gardens](https://www.youtube.com/watch?v=kPihGnXCoZk&t=8828s)
-13. [Brad Moore (project architect)](https://www.youtube.com/watch?v=kPihGnXCoZk&t=8956s)
-14. [Mark Pearlman](https://www.youtube.com/watch?v=kPihGnXCoZk&t=9135s)
-15. Luiz Vazquez
-16. [Kathy Boris](https://www.youtube.com/watch?v=kPihGnXCoZk&t=9378s)
-17. Tom Stulberg
-18. Unknown caller
-19. Ward 5 resident
+2. [Eric Lipson](https://www.youtube.com/watch?v=kPihGnXCoZk&t=7471s) (0m 12s)
+3. [Unidentified resident](https://www.youtube.com/watch?v=kPihGnXCoZk&t=7486s) (2m 51s)
+4. [Adam Jaskiewicz](https://www.youtube.com/watch?v=kPihGnXCoZk&t=7657s) (1m 57s)
+5. [Sam Homan](https://www.youtube.com/watch?v=kPihGnXCoZk&t=7774s) (0m 59s)
+6. [Ralph McKee](https://www.youtube.com/watch?v=kPihGnXCoZk&t=7833s) (2m 53s)
+7. [Ellie Algase](https://www.youtube.com/watch?v=kPihGnXCoZk&t=8026s) (2m 55s)
+8. [Ann Marshall](https://www.youtube.com/watch?v=kPihGnXCoZk&t=8181s) (3m 08s)
+9. [Donna Ainsworth](https://www.youtube.com/watch?v=kPihGnXCoZk&t=8369s) (3m 03s)
+10. [Katie Devoto](https://www.youtube.com/watch?v=kPihGnXCoZk&t=8552s) (3m 25s)
+11. [Richard Smith](https://www.youtube.com/watch?v=kPihGnXCoZk&t=8757s) (1m 11s)
+12. [Resident near Woodbury Gardens](https://www.youtube.com/watch?v=kPihGnXCoZk&t=8828s) (2m 08s)
+13. [Brad Moore (project architect)](https://www.youtube.com/watch?v=kPihGnXCoZk&t=8956s) (2m 59s)
+14. [Mark Pearlman](https://www.youtube.com/watch?v=kPihGnXCoZk&t=9135s) (2m 47s)
+15. [Luiz Vazquez](https://www.youtube.com/watch?v=kPihGnXCoZk&t=9282s) (1m 36s)
+16. [Kathy Boris](https://www.youtube.com/watch?v=kPihGnXCoZk&t=9378s) (1m 00s)
+17. [Tom Stulberg](https://www.youtube.com/watch?v=kPihGnXCoZk&t=9438s) (2m 27s)
+18. [Unknown caller](https://www.youtube.com/watch?v=kPihGnXCoZk&t=9618s) (1m 05s)
+19. [Ward 5 resident](https://www.youtube.com/watch?v=kPihGnXCoZk&t=9747s) (0m 41s)
 
 **Public Hearing (`PH-4`: University Inn Brownfield Plan)** ([start](https://www.youtube.com/watch?v=kPihGnXCoZk&t=9798s)) — 2 speakers:
 1. [Ken Garber](https://www.youtube.com/watch?v=kPihGnXCoZk&t=9818s) (3m 44s)
