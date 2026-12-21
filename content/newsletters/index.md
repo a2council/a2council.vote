@@ -14,7 +14,8 @@ Several members of the Ann Arbor City Council send email newsletters to their co
 
 ## Newsletters with sign-up only
 
-- **Mayor Yousef Rabhi** and **Councilmember Travis Radina (Ward 3)** — [Radina's updates page](https://www.travisradina.com/updates.html)
+- **Mayor Yousef Rabhi** — [sign-up](https://www.voteyousef.com/)
+- **Councilmember Travis Radina (Ward 3)** — [updates page](https://www.travisradina.com/updates.html)
 - **Councilmember Sandy Aldrich (Ward 2)** — [sign-up](https://actionnetwork.org/forms/sign-up-for-email-updates-76)
 - **Councilmember Ryan Bartholomew (Ward 3)** — [sign-up](https://www.ryanbforward3.com/get-campaign-updates)
 
