@@ -89,9 +89,9 @@ The evening centered on the proposed [Arbor South project](https://www.youtube.c
 18. [Unknown DDA district resident](https://www.youtube.com/watch?v=SNI4W-IF_eA&t=7603s) (3m 51s)
 19. [Jeff Crockett](https://www.youtube.com/watch?v=SNI4W-IF_eA&t=7834s) (3m 02s)
 20. [Phil Santer (Ann Arbor SPARK)](https://www.youtube.com/watch?v=SNI4W-IF_eA&t=8035s) (1m 13s)
-21. [Raymond Majewski](https://www.youtube.com/watch?v=SNI4W-IF_eA&t=8152s) (3m 24s)
-22. Luis Vazquez
-23. [Peter Houk](https://www.youtube.com/watch?v=SNI4W-IF_eA&t=8388s) (1m 26s)
+21. [Raymond Majewski](https://www.youtube.com/watch?v=SNI4W-IF_eA&t=8152s) (1m 42s)
+22. [Luis Vazquez](https://www.youtube.com/watch?v=SNI4W-IF_eA&t=8258s) (1m 54s)
+23. [Peter Houk](https://www.youtube.com/watch?v=SNI4W-IF_eA&t=8381s) (1m 31s)
 
 ### Votes
 
