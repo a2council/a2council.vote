@@ -59,7 +59,7 @@ There were three public hearings on small township annexations. DB-1, 2, and 3 w
 **Public Hearing (`PH-2`: 24-0838   Enactment No:       R-24-254                                    Held and Closed Held and Closed Resolution to Approve the 3474 East Huron River Drive Annexation, 1.66 Acres)** ([start](https://www.youtube.com/watch?v=MWj5B5ZKGxY&t=4654s)) — 0 speakers.
 
 **Public Hearing (`PH-3`: 24-0848   Enactment No:       R-24-255                                     Held and Closed Held and Closed Resolution to Approve the Loo Annexation , 0.51 Acres, 444 Huntington Place)** ([start](https://www.youtube.com/watch?v=MWj5B5ZKGxY&t=4694s)) — 1 speakers:
-1. [An unknown speaker](https://www.youtube.com/watch?v=MWj5B5ZKGxY&t=4712s) (0m 37s)
+1. [An unknown speaker](https://www.youtube.com/watch?v=MWj5B5ZKGxY&t=4706s) (0m 37s)
 
 ### Votes
 

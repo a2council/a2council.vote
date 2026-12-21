@@ -62,8 +62,8 @@ There was a long, 34-item Consent Agenda at this meeting. Mayor Taylor recused h
 **Public Hearing (`PH-2`: Chapter 49 Sidewalks Ordinance)** ([start](https://www.youtube.com/watch?v=guFi0K3e7CY&t=6739s)) — 0 speakers.
 
 **Public Hearing (`PH-3`: 24-0935   Enactment No:       R-24-212                                     Held and Closed Held and Closed Resolution to Approve 732 Packard “5 Corners” PUD Site Plan and Development Agreement)** ([start](https://www.youtube.com/watch?v=guFi0K3e7CY&t=6789s)) — 2 speakers:
-1. [Andy Sugarman](https://www.youtube.com/watch?v=guFi0K3e7CY&t=6811s) (3m 31s)
-2. [Alex Lowe](https://www.youtube.com/watch?v=guFi0K3e7CY&t=7066s) (0m 54s)
+1. [Andy Sugarman](https://www.youtube.com/watch?v=guFi0K3e7CY&t=6797s) (3m 31s)
+2. [Alex Lowe](https://www.youtube.com/watch?v=guFi0K3e7CY&t=7062s) (0m 54s)
 
 ### Votes
 
