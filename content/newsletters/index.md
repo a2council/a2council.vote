@@ -25,5 +25,6 @@ Councilmembers whose terms ended in November 2026:
 - **Councilmember Dharma Akmon (Ward 4)** — [archive](https://www.dharmafora2.com/news)
 - **Councilmember Ayesha Ghazi Edwin (Ward 3)** — [archive](https://www.ayeshaforannarbor.com/updates) · [sign-up](https://www.ayeshaforannarbor.com/sign-up-for-my-newsletter)
 - **Councilmember Chris Watson (Ward 2)** — [sign-up](https://www.votechriswatson.com/join-our-campaign)
+- **Former Councilmember Elizabeth Nelson (Ward 4, 2018–2022)** — [Fourth Ward Newsletter archive](https://a2elnel.com/post/category/ward-4-news/) (from her time in office)
 
 Know of a newsletter that is missing? [Open an issue](https://github.com/a2council/a2council.vote/issues) or submit a pull request.
