@@ -27,7 +27,7 @@ image:
 projects: []
 ---
 
-Here's the [official meeting details](https://a2gov.legistar.com/MeetingDetail.aspx?ID=1368517&GUID=367602AD-7914-42F1-8808-73E915EA10AD&Options=info%7C&Search=), the [agenda](https://a2gov.legistar.com/View.ashx?M=A&ID=1368517&GUID=367602AD-7914-42F1-8808-73E915EA10AD), and the [accessible agenda](https://a2gov.legistar.com/View.ashx?M=AADA&ID=1368517&GUID=367602AD-7914-42F1-8808-73E915EA10AD). The [meeting video](http://a2gov.org/livemeetings/) will be broadcast live; the YouTube recording will be linked here after the meeting.
+Here are the [official meeting details](https://a2gov.legistar.com/MeetingDetail.aspx?ID=1368517&GUID=367602AD-7914-42F1-8808-73E915EA10AD&Options=info%7C&Search=), the [agenda](https://a2gov.legistar.com/View.ashx?M=A&ID=1368517&GUID=367602AD-7914-42F1-8808-73E915EA10AD), and the [accessible agenda](https://a2gov.legistar.com/View.ashx?M=AADA&ID=1368517&GUID=367602AD-7914-42F1-8808-73E915EA10AD). The [meeting video](http://a2gov.org/livemeetings/) will be broadcast live; the YouTube recording will be linked here after the meeting.
 
 Voting chart will be added after the meeting.
 
