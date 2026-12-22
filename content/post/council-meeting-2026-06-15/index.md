@@ -36,27 +36,27 @@ The meeting opened with City Administrator Matt Dehoney's [detailed prepared sta
 
 **General Public Comment (Reserved Time)** ([start](https://www.youtube.com/watch?v=Jn1r_evSLd0&t=1621s)) — 16 speakers:
 1. [Ken Garber](https://www.youtube.com/watch?v=Jn1r_evSLd0&t=1663s) (2m 52s)
-2. [Richard Duckus](https://www.youtube.com/watch?v=Jn1r_evSLd0&t=1847s) (3m 04s)
-3. [Kitty Kong](https://www.youtube.com/watch?v=Jn1r_evSLd0&t=2041s) (2m 01s)
+2. [Richard Dokas](https://www.youtube.com/watch?v=Jn1r_evSLd0&t=1847s) (3m 04s)
+3. [Kitty Kahn](https://www.youtube.com/watch?v=Jn1r_evSLd0&t=2041s) (2m 01s)
 4. [Kathy Boris](https://www.youtube.com/watch?v=Jn1r_evSLd0&t=2229s) (1m 56s)
-5. [Jim Kohley](https://www.youtube.com/watch?v=Jn1r_evSLd0&t=2356s) (3m 09s)
+5. [Jim Koli](https://www.youtube.com/watch?v=Jn1r_evSLd0&t=2356s) (3m 09s)
 6. [John Godfrey](https://www.youtube.com/watch?v=Jn1r_evSLd0&t=2556s) (2m 49s)
-7. [Ralph McKe](https://www.youtube.com/watch?v=Jn1r_evSLd0&t=2732s) (2m 14s)
+7. [Ralph McKee](https://www.youtube.com/watch?v=Jn1r_evSLd0&t=2732s) (2m 14s)
 8. [Kathy Griswold](https://www.youtube.com/watch?v=Jn1r_evSLd0&t=2876s) (2m 50s)
 9. [Jeremy Haley](https://www.youtube.com/watch?v=Jn1r_evSLd0&t=3062s) (2m 59s)
 10. [Jason Davis](https://www.youtube.com/watch?v=Jn1r_evSLd0&t=3249s) (3m 01s)
 11. [Ian Robinson](https://www.youtube.com/watch?v=Jn1r_evSLd0&t=3448s) (3m 06s)
 12. [Andrew O'Neal](https://www.youtube.com/watch?v=Jn1r_evSLd0&t=3645s) (1m 59s)
-13. [Amir Jade Lenth](https://www.youtube.com/watch?v=Jn1r_evSLd0&t=3785s) (2m 45s)
-14. [Paul Seiferth](https://www.youtube.com/watch?v=Jn1r_evSLd0&t=3968s) (2m 52s)
+13. [Emir Jade Lathan Pey](https://www.youtube.com/watch?v=Jn1r_evSLd0&t=3785s) (2m 45s)
+14. [Paul Seyfarth](https://www.youtube.com/watch?v=Jn1r_evSLd0&t=3968s) (2m 52s)
 15. [Blaine Coleman](https://www.youtube.com/watch?v=Jn1r_evSLd0&t=4169s) (3m 01s)
-16. [David Kastner](https://www.youtube.com/watch?v=Jn1r_evSLd0&t=4384s) (2m 47s)
+16. [David Kasner](https://www.youtube.com/watch?v=Jn1r_evSLd0&t=4384s) (2m 47s)
 
 **Public Hearing (`PH-1`: Solid Waste Management Ordinance)** ([start](https://www.youtube.com/watch?v=Jn1r_evSLd0&t=6820s)) — 0 speakers.
 
 **Public Hearing (`PH-2`: 34000 Dexter Road Annexation)** ([start](https://www.youtube.com/watch?v=Jn1r_evSLd0&t=6863s)) — 0 speakers.
 
 **Public Hearing (`PH-3`: John Street Right-of-Way Vacation and U-M Utilities Transfer)** ([start](https://www.youtube.com/watch?v=Jn1r_evSLd0&t=6904s)) — 1 speaker:
-1. [Mike Rain (U-M Office of Government Relations)](https://www.youtube.com/watch?v=Jn1r_evSLd0&t=6925s) (0m 12s)
+1. [Michael Rein (U-M Office of Government Relations)](https://www.youtube.com/watch?v=Jn1r_evSLd0&t=6925s) (0m 12s)
 
 {{< voting_chart path="chart.csv" header="true" caption="Voting Chart" >}}
