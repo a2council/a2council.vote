@@ -35,7 +35,7 @@ A short, holiday-season meeting: after the [AAATA/TheRide update on bus rapid tr
 
 **General Public Comment (Reserved Time)** ([start](https://www.youtube.com/watch?v=Yp-r9WeYzxA&t=815s)) — 6 speakers:
 1. [Tom Stulberg](https://www.youtube.com/watch?v=Yp-r9WeYzxA&t=840s) (2m 50s)
-2. [Jenny Gennick (via phone)](https://www.youtube.com/watch?v=Yp-r9WeYzxA&t=1033s) (1m 52s)
+2. [Jenny Gennick](https://www.youtube.com/watch?v=Yp-r9WeYzxA&t=1033s) (1m 52s)
 3. [Dominykas Siaudvytis](https://www.youtube.com/watch?v=Yp-r9WeYzxA&t=1163s) (2m 22s)
 4. [Jeremy Hailey (Ypsilanti Township)](https://www.youtube.com/watch?v=Yp-r9WeYzxA&t=1325s) (2m 49s)
 5. [Blaine Coleman](https://www.youtube.com/watch?v=Yp-r9WeYzxA&t=1511s) (2m 55s)
