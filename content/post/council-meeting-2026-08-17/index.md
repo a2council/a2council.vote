@@ -31,4 +31,15 @@ Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14157&GI
 
 Here's the [YouTube video](https://www.youtube.com/watch?v=FYTUS-iIC1I) of the meeting.
 
+A light summer meeting held with five members absent (Mayor Taylor and Councilmembers Ghazi Edwin, Eyer, Briggs, and Cornell). Public commenters urged action on Ann Arbor's [15-year-high pedestrian crash rate](https://www.youtube.com/watch?v=FYTUS-iIC1I&t=379s) (Kathy Griswold), repeated calls to [cut off U.S. military aid to Israel](https://www.youtube.com/watch?v=FYTUS-iIC1I&t=568s) (Blaine Coleman), and [downtown stewardship](https://www.youtube.com/watch?v=FYTUS-iIC1I&t=1041s) (Rebecca Arons), before Council [confirmed Hannah Stanton-Gockel to the Renters Commission](https://www.youtube.com/watch?v=FYTUS-iIC1I&t=1296s), approved the consent agenda, and passed [community events fund disbursements from the FY2027 budget](https://www.youtube.com/watch?v=FYTUS-iIC1I&t=1423s) (`DC-1`). There were no public hearings.
+
+### Public Comment
+
+**General Public Comment (Reserved Time)** ([start](https://www.youtube.com/watch?v=FYTUS-iIC1I&t=354s)) — 5 speakers:
+1. [Kathy Griswold](https://www.youtube.com/watch?v=FYTUS-iIC1I&t=379s) (3m 08s)
+2. [Blaine Coleman](https://www.youtube.com/watch?v=FYTUS-iIC1I&t=568s) (3m 18s)
+3. [Jeremy Haley](https://www.youtube.com/watch?v=FYTUS-iIC1I&t=766s) (1m 09s)
+4. [Mojgan Savobiaswani](https://www.youtube.com/watch?v=FYTUS-iIC1I&t=838s) (3m 23s)
+5. [Rebecca Arons](https://www.youtube.com/watch?v=FYTUS-iIC1I&t=1041s) (3m 11s)
+
 {{< voting_chart path="chart.csv" header="true" caption="Voting Chart" >}}
