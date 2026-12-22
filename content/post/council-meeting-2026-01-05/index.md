@@ -47,7 +47,7 @@ Ann Arbor City Council held its first regular meeting of 2026, wrapping up in un
 4. [Chuck Kieffer](https://www.youtube.com/watch?v=WucljxkFKdY&t=691s) (3m 12s)
 5. [Alex Lowe](https://www.youtube.com/watch?v=WucljxkFKdY&t=883s) (2m 09s)
 6. [Jeremy Haley](https://www.youtube.com/watch?v=WucljxkFKdY&t=1012s) (3m 29s)
-7. [Katherine James](https://www.youtube.com/watch?v=WucljxkFKdY&t=1221s) (2m 13s)
+7. [Catherine James](https://www.youtube.com/watch?v=WucljxkFKdY&t=1221s) (2m 13s)
 8. [Henry Herskovitz](https://www.youtube.com/watch?v=WucljxkFKdY&t=1354s) (3m 03s)
 9. [Kathy Griswold](https://www.youtube.com/watch?v=WucljxkFKdY&t=1537s) (3m 15s)
 10. [Blaine Coleman](https://www.youtube.com/watch?v=WucljxkFKdY&t=1732s) (3m 25s)
