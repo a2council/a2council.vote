@@ -55,7 +55,7 @@ Council heard an [Independent Community Police Oversight Commission update](http
 13. [Sheila Rasuli](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=2799s) (1m 33s)
 14. [Kathy Griswold](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=2892s) (3m 09s)
 15. [Jade Nathan](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=3082s) (3m 39s)
-16. [Odi Hugo Habber](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=3301s) (1m 47s)
+16. [Odile Huguenot Haber](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=3301s) (1m 47s)
 17. [Laura George](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=3409s) (2m 39s)
 18. [Jeff Khan](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=3568s) (3m 12s)
 
