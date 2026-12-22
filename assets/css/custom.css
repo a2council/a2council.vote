@@ -243,3 +243,17 @@ table.voting-chart {
     border-bottom-color: #3a4252;
   }
 }
+
+/* Screenreader-only text inside voting charts (issue #15): spoken instead of
+   the emoji/dash glyphs, which screen readers announce visually. */
+.voting-chart-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

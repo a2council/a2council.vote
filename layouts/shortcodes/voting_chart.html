@@ -36,7 +36,7 @@
     {{ $description := index . 3 }}
     {{ $timestamp := cond $hasTimestamp (index . 4) "" }}
     {{ $col := after $colStart . }}
-    <td>
+    <th scope="row" class="voting-chart-item">
       <strong>
       {{ if $link }}
         <a href="{{ $link }}" target="_blank">{{ $item | markdownify | emojify }}</a>
@@ -44,19 +44,19 @@
         {{ $item | markdownify | emojify }}
       {{ end }}
       {{ if and $youtubeID $timestamp }}
-        <a href="https://www.youtube.com/watch?v={{ $youtubeID }}&t={{ $timestamp }}s" target="_blank" title="Watch discussion on YouTube">🎥</a>
+        <a href="https://www.youtube.com/watch?v={{ $youtubeID }}&t={{ $timestamp }}s" target="_blank" title="Watch discussion on YouTube" aria-label="Watch discussion on YouTube">🎥</a>
       {{ end }}
 
       </strong>
       <p class="small">{{ $description | markdownify | emojify }}</p>
-    </td>
+    </th>
     {{ range $col }}
     {{ if (findRE "^TRUE$" .) }}
-    <td class="yes">✅️</td>
+    <td class="yes"><span aria-hidden="true">✅️</span><span class="voting-chart-sr">Yes</span></td>
     {{ else if (findRE "^FALSE$" .) }}
-    <td class="no">❌</td>
+    <td class="no"><span aria-hidden="true">❌</span><span class="voting-chart-sr">No</span></td>
     {{ else if (findRE "(?i)^absent$" .) }}
-    <td class="absent">—</td>
+    <td class="absent"><span aria-hidden="true">—</span><span class="voting-chart-sr">Absent</span></td>
     {{ else }}
     <td>{{ . | markdownify | emojify }}</td>
     {{ end }}
