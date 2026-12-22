@@ -41,7 +41,7 @@ Ann Arbor City Council met with Councilmembers Harrison, Watson, and Eyer absent
 ### Public Comment
 
 **General Public Comment (Reserved Time)** ([start](https://www.youtube.com/watch?v=csuQ78NjYl4&t=705s)) — 4 speakers:
-1. [Jan (surname inaudible)](https://www.youtube.com/watch?v=csuQ78NjYl4&t=736s) (3m 40s)
+1. [Jan Bower](https://www.youtube.com/watch?v=csuQ78NjYl4&t=736s) (3m 40s)
 2. [Blaine Coleman](https://www.youtube.com/watch?v=csuQ78NjYl4&t=976s) (3m 15s)
 3. [Kathy Griswold](https://www.youtube.com/watch?v=csuQ78NjYl4&t=1171s) (3m 15s)
 4. [Jeremy Haley](https://www.youtube.com/watch?v=csuQ78NjYl4&t=1366s) (3m 12s)
