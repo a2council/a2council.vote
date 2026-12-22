@@ -56,9 +56,9 @@ Ann Arbor City Council met with Councilmembers Disch and Harrison absent, leavin
 4. [Richard Jacobson](https://www.youtube.com/watch?v=c4eTzK4pBUE&t=3329s) (3m 23s)
 5. [President of the Germantown Neighborhood Association (name inaudible)](https://www.youtube.com/watch?v=c4eTzK4pBUE&t=3532s) (3m 43s)
 6. [Unknown speaker](https://www.youtube.com/watch?v=c4eTzK4pBUE&t=3755s) (3m 09s)
-7. [Unknown speaker (Ward 1 resident)](https://www.youtube.com/watch?v=c4eTzK4pBUE&t=3944s) (3m 27s)
-8. [Adam Duskevich](https://www.youtube.com/watch?v=c4eTzK4pBUE&t=4151s) (1m 24s)
+7. [Jeff Hayner (Ward 1 resident)](https://www.youtube.com/watch?v=c4eTzK4pBUE&t=3944s) (3m 27s)
+8. [Adam Jaskiewicz](https://www.youtube.com/watch?v=c4eTzK4pBUE&t=4151s) (1m 24s)
 9. [Tom Stulberg](https://www.youtube.com/watch?v=c4eTzK4pBUE&t=4235s) (3m 18s)
-10. [Architect for the developer (name garbled in captions)](https://www.youtube.com/watch?v=c4eTzK4pBUE&t=4433s) (1m 43s)
+10. [Bradley Moore (architect for the developer)](https://www.youtube.com/watch?v=c4eTzK4pBUE&t=4433s) (1m 43s)
 
 {{< voting_chart path="chart.csv" header="true" caption="Voting Chart" >}}
