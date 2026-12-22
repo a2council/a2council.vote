@@ -37,6 +37,10 @@ A short, holiday-season meeting: after the [AAATA/TheRide update on bus rapid tr
 - [Erica Briggs (Ward 5)](https://mailchi.mp/ericafora2/dec_19_26-5875637) ([sign-up](https://www.ericafora2.com/communications))
 - [Jen Eyer (Ward 4)](https://us3.campaign-archive.com/?u=5bc02815e7f43b061b80dc52c&id=78e5de3946) ([sign-up](https://votejeneyer.us3.list-manage.com/subscribe?u=5bc02815e7f43b061b80dc52c&id=2019807442))
 
+### Upcoming events
+
+- [Ward 4 coffee hour with Councilmembers Eyer and Sova](https://www.youtube.com/watch?v=Yp-r9WeYzxA&t=2462s) — January 24 at 2 p.m. at York.
+
 ### Public Comment
 
 **General Public Comment (Reserved Time)** ([start](https://www.youtube.com/watch?v=Yp-r9WeYzxA&t=815s)) — 6 speakers:
