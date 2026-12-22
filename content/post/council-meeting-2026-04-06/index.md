@@ -42,11 +42,11 @@ A light agenda. Chief Judge Miriam Perry introduced [new 15th District Court Jud
 
 **General Public Comment (Reserved Time)** ([start](https://www.youtube.com/watch?v=ywMwfcXgwQM&t=811s)) — 10 speakers:
 1. [Kathy Griswold](https://www.youtube.com/watch?v=ywMwfcXgwQM&t=859s) (2m 56s)
-2. [Vincent Pace](https://www.youtube.com/watch?v=ywMwfcXgwQM&t=1042s) (1m 08s)
-3. [Jade Prang](https://www.youtube.com/watch?v=ywMwfcXgwQM&t=1119s) (2m 59s)
-4. [Saya Cheda](https://www.youtube.com/watch?v=ywMwfcXgwQM&t=1330s) (2m 25s)
-5. [Eric Brown](https://www.youtube.com/watch?v=ywMwfcXgwQM&t=1485s) (3m 08s)
-6. [Teresa Taylor](https://www.youtube.com/watch?v=ywMwfcXgwQM&t=1684s) (2m 56s)
+2. [Vincent Bates](https://www.youtube.com/watch?v=ywMwfcXgwQM&t=1042s) (1m 08s)
+3. [Jade Prange](https://www.youtube.com/watch?v=ywMwfcXgwQM&t=1119s) (2m 59s)
+4. [Neha Chheda](https://www.youtube.com/watch?v=ywMwfcXgwQM&t=1330s) (2m 25s)
+5. [Erick Brown](https://www.youtube.com/watch?v=ywMwfcXgwQM&t=1485s) (3m 08s)
+6. [Theresa Taylor](https://www.youtube.com/watch?v=ywMwfcXgwQM&t=1684s) (2m 56s)
 7. [Alan Haber](https://www.youtube.com/watch?v=ywMwfcXgwQM&t=1870s) (3m 50s)
 8. [Blaine Coleman](https://www.youtube.com/watch?v=ywMwfcXgwQM&t=2100s) (3m 36s)
 9. [Henry Herskovitz](https://www.youtube.com/watch?v=ywMwfcXgwQM&t=2316s) (3m 18s)
