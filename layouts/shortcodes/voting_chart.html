@@ -30,6 +30,19 @@
   </thead>
   {{ range $rows }}
   {{ $class := index . 1 }}
+  {{/* Outcome badge as a non-color cue for the row shading (issue #8): */}}
+  {{ $badge := "" }}
+  {{ if (findRE "fail" $class) }}
+    {{ $badge = "Failed" }}
+  {{ else if (findRE "postponed" $class) }}
+    {{ $badge = "Postponed" }}
+  {{ else if (findRE "pulled" $class) }}
+    {{ $badge = "Pulled" }}
+  {{ else if (findRE "referred" $class) }}
+    {{ $badge = "Referred" }}
+  {{ else if (findRE "pass" $class) }}
+    {{ $badge = "Passed" }}
+  {{ end }}
   <tr class="{{ $class }}">
     {{ $link := index . 0 }}
     {{ $item := index . 2 }}
@@ -37,7 +50,7 @@
     {{ $timestamp := cond $hasTimestamp (index . 4) "" }}
     {{ $col := after $colStart . }}
     <th scope="row" class="voting-chart-item">
-      <strong>
+      {{ if $badge }}<span class="voting-chart-badge voting-chart-badge-{{ $badge }}">{{ $badge }}</span> {{ end }}<strong>
       {{ if $link }}
         <a href="{{ $link }}" target="_blank">{{ $item | markdownify | emojify }}</a>
       {{ else }}
