@@ -158,9 +158,62 @@ table.voting-chart {
   tr.amendment td:first-child {
     padding-left: 1.5rem;
   }
+
+  /* Non-color outcome badges (issue #8, red/green color blindness): */
+  .voting-chart-badge {
+    display: inline-block;
+    font-size: 0.6875rem;
+    font-weight: 600;
+    line-height: 1.4;
+    padding: 0 0.4rem;
+    border-radius: 999px;
+    vertical-align: 0.1em;
+    color: #1a202c;
+  }
+  .voting-chart-badge-Passed {
+    background-color: #9ae6b4;
+  }
+  .voting-chart-badge-Failed {
+    background-color: #feb2b2;
+    border: 1px dashed #9b2c2c;
+  }
+  .voting-chart-badge-Postponed,
+  .voting-chart-badge-Referred {
+    background-color: #fbd38d;
+  }
+  .voting-chart-badge-Pulled {
+    background-color: #cbd5e0;
+  }
+
+  /* Failed rows also get a stripe pattern so outcome is readable by
+     pattern, not color alone. */
+  tr.fail {
+    background-image: repeating-linear-gradient(
+      45deg,
+      transparent 0 6px,
+      rgba(155, 44, 44, 0.18) 6px 10px
+    );
+  }
 }
 
 .dark table.voting-chart {
+  .voting-chart-badge {
+    color: #e2e8f0;
+  }
+  .voting-chart-badge-Passed {
+    background-color: #276749;
+  }
+  .voting-chart-badge-Failed {
+    background-color: #822727;
+    border: 1px dashed #feb2b2;
+  }
+  .voting-chart-badge-Postponed,
+  .voting-chart-badge-Referred {
+    background-color: #975a16;
+  }
+  .voting-chart-badge-Pulled {
+    background-color: #4a5568;
+  }
   th,
   td {
     border-color: #3a4252;
@@ -242,4 +295,18 @@ table.voting-chart {
   .calendar-month-name {
     border-bottom-color: #3a4252;
   }
+}
+
+/* Screenreader-only text inside voting charts (issue #15): spoken instead of
+   the emoji/dash glyphs, which screen readers announce visually. */
+.voting-chart-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }

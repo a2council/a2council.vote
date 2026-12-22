@@ -30,33 +30,46 @@
   </thead>
   {{ range $rows }}
   {{ $class := index . 1 }}
+  {{/* Outcome badge as a non-color cue for the row shading (issue #8): */}}
+  {{ $badge := "" }}
+  {{ if (findRE "fail" $class) }}
+    {{ $badge = "Failed" }}
+  {{ else if (findRE "postponed" $class) }}
+    {{ $badge = "Postponed" }}
+  {{ else if (findRE "pulled" $class) }}
+    {{ $badge = "Pulled" }}
+  {{ else if (findRE "referred" $class) }}
+    {{ $badge = "Referred" }}
+  {{ else if (findRE "pass" $class) }}
+    {{ $badge = "Passed" }}
+  {{ end }}
   <tr class="{{ $class }}">
     {{ $link := index . 0 }}
     {{ $item := index . 2 }}
     {{ $description := index . 3 }}
     {{ $timestamp := cond $hasTimestamp (index . 4) "" }}
     {{ $col := after $colStart . }}
-    <td>
-      <strong>
+    <th scope="row" class="voting-chart-item">
+      {{ if $badge }}<span class="voting-chart-badge voting-chart-badge-{{ $badge }}">{{ $badge }}</span> {{ end }}<strong>
       {{ if $link }}
         <a href="{{ $link }}" target="_blank">{{ $item | markdownify | emojify }}</a>
       {{ else }}
         {{ $item | markdownify | emojify }}
       {{ end }}
       {{ if and $youtubeID $timestamp }}
-        <a href="https://www.youtube.com/watch?v={{ $youtubeID }}&t={{ $timestamp }}s" target="_blank" title="Watch discussion on YouTube">🎥</a>
+        <a href="https://www.youtube.com/watch?v={{ $youtubeID }}&t={{ $timestamp }}s" target="_blank" title="Watch discussion on YouTube" aria-label="Watch discussion on YouTube">🎥</a>
       {{ end }}
 
       </strong>
       <p class="small">{{ $description | markdownify | emojify }}</p>
-    </td>
+    </th>
     {{ range $col }}
     {{ if (findRE "^TRUE$" .) }}
-    <td class="yes">✅️</td>
+    <td class="yes"><span aria-hidden="true">✅️</span><span class="voting-chart-sr">Yes</span></td>
     {{ else if (findRE "^FALSE$" .) }}
-    <td class="no">❌</td>
+    <td class="no"><span aria-hidden="true">❌</span><span class="voting-chart-sr">No</span></td>
     {{ else if (findRE "(?i)^absent$" .) }}
-    <td class="absent">—</td>
+    <td class="absent"><span aria-hidden="true">—</span><span class="voting-chart-sr">Absent</span></td>
     {{ else }}
     <td>{{ . | markdownify | emojify }}</td>
     {{ end }}
