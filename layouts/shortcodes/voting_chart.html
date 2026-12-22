@@ -63,6 +63,11 @@
       </strong>
       <p class="small">{{ $description | markdownify | emojify }}</p>
     </th>
+    {{ if (findRE "(?i)voice" $class) }}
+    {{/* Voice votes have no individual votes; collapse the member columns. */}}
+    {{ $memberCount := len $col }}
+    <td class="voting-chart-voice" colspan="{{ $memberCount }}"><span aria-hidden="true">🗣️</span> Voice vote</td>
+    {{ else }}
     {{ range $col }}
     {{ if (findRE "^TRUE$" .) }}
     <td class="yes"><span aria-hidden="true">✅️</span><span class="voting-chart-sr">Yes</span></td>
@@ -72,6 +77,7 @@
     <td class="absent"><span aria-hidden="true">—</span><span class="voting-chart-sr">Absent</span></td>
     {{ else }}
     <td>{{ . | markdownify | emojify }}</td>
+    {{ end }}
     {{ end }}
     {{ end }}
   </tr>
