@@ -41,27 +41,27 @@ Council heard an [Independent Community Police Oversight Commission update](http
 ### Public Comment
 
 **General Public Comment (Reserved Time)** ([start](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=869s)) — 18 speakers:
-1. [Ellen Haber](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=897s) (3m 15s)
-2. [Aiden Silva](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=1093s) (2m 07s)
-3. [Mark Badana](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=1220s) (2m 09s)
-4. [Maryanne James](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=1349s) (3m 15s)
+1. [Alan Haber](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=897s) (3m 15s)
+2. [Aidan Sova](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=1093s) (2m 07s)
+3. [Mark Madonna](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=1220s) (2m 09s)
+4. [Marianne James](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=1349s) (3m 15s)
 5. [Jeff Crockett](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=1548s) (3m 01s)
-6. [Ralph McKe](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=1730s) (3m 04s)
+6. [Ralph McKee](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=1730s) (3m 04s)
 7. [Christian Barrett](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=1915s) (2m 07s)
-8. [Ashley Schaefer](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=2043s) (2m 27s)
-9. [Tyler (first name not captured)](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=2190s) (2m 04s)
-10. [Elliot Phillips](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=2315s) (1m 45s)
-11. [Edward Viletti](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=2422s) (3m 06s)
-12. [Sarah Bres](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=2608s) (3m 10s)
-13. [Sheila Rasuli](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=2799s) (1m 33s)
+8. [Ashley Schafer](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=2043s) (2m 27s)
+9. [Ilene Tyler](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=2190s) (2m 04s)
+10. [Elliott Phillips](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=2315s) (1m 45s)
+11. [Edward Vielmetti](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=2422s) (3m 06s)
+12. [Sarah Brabbs](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=2608s) (3m 10s)
+13. [Sheila Rasouli](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=2799s) (1m 33s)
 14. [Kathy Griswold](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=2892s) (3m 09s)
-15. [Jade Nathan](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=3082s) (3m 39s)
-16. [Odile Huguenot Haber](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=3301s) (1m 47s)
+15. [Jade Lathan](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=3082s) (3m 39s)
+16. [Odile Hugonot-Haber](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=3301s) (1m 47s)
 17. [Laura George](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=3409s) (2m 39s)
-18. [Jeff Khan](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=3568s) (3m 12s)
+18. [Jeff Kahan](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=3568s) (3m 12s)
 
 **General Public Comment (Overflow)** ([start](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=9544s)) — 2 speakers:
-1. [Nathan Curillo](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=9572s) (2m 29s)
+1. [Nathan Carrillo](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=9572s) (2m 29s)
 2. [Jeremy Haley](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=9722s) (3m 31s)
 
 **Public Hearing (`PH-1`: 2958 Shady Lane Annexation)** ([start](https://www.youtube.com/watch?v=lUBYUBtMOJw&t=9002s)) — 0 speakers.
