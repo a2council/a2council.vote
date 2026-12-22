@@ -41,17 +41,17 @@ Public comment was dominated by the proposed [special events ordinance](https://
 ### Public Comment
 
 **General Public Comment (Reserved Time)** ([start](https://www.youtube.com/watch?v=Il943QOvetY&t=107s)) — 14 speakers (1 no-show):
-1. [Bella Mazeri](https://www.youtube.com/watch?v=Il943QOvetY&t=143s) (2m 21s)
-2. Lionel Galvin (no-show)
-3. [Alex Low](https://www.youtube.com/watch?v=Il943QOvetY&t=352s) (0m 27s)
-4. [Manish Nagari](https://www.youtube.com/watch?v=Il943QOvetY&t=389s) (2m 09s)
-5. [Martin Blouet](https://www.youtube.com/watch?v=Il943QOvetY&t=526s) (2m 16s)
-6. [Andy Brussias](https://www.youtube.com/watch?v=Il943QOvetY&t=678s) (0m 30s)
+1. [Bella Mazzarese](https://www.youtube.com/watch?v=Il943QOvetY&t=143s) (2m 21s)
+2. Lionel Galvan (no-show)
+3. [Alex Lowe](https://www.youtube.com/watch?v=Il943QOvetY&t=352s) (0m 27s)
+4. [Manish Megeri](https://www.youtube.com/watch?v=Il943QOvetY&t=389s) (2m 09s)
+5. [Martin Vloet](https://www.youtube.com/watch?v=Il943QOvetY&t=526s) (2m 16s)
+6. [Andy Brosius](https://www.youtube.com/watch?v=Il943QOvetY&t=678s) (0m 30s)
 7. [Edward Platt](https://www.youtube.com/watch?v=Il943QOvetY&t=727s) (2m 08s)
 8. [Kathy Griswold](https://www.youtube.com/watch?v=Il943QOvetY&t=867s) (2m 52s)
-9. [Luis Vasquez](https://www.youtube.com/watch?v=Il943QOvetY&t=1045s) (3m 04s)
-10. [Danielle Desano Smith](https://www.youtube.com/watch?v=Il943QOvetY&t=1246s) (2m 44s)
-11. [Nathan Carillo](https://www.youtube.com/watch?v=Il943QOvetY&t=1421s) (2m 46s)
+9. [Luis Vazquez](https://www.youtube.com/watch?v=Il943QOvetY&t=1045s) (3m 04s)
+10. [Danielle Desano-Smith](https://www.youtube.com/watch?v=Il943QOvetY&t=1246s) (2m 44s)
+11. [Nathan Carrillo](https://www.youtube.com/watch?v=Il943QOvetY&t=1421s) (2m 46s)
 12. [Henry Herskovitz](https://www.youtube.com/watch?v=Il943QOvetY&t=1598s) (2m 55s)
 13. [Blaine Coleman](https://www.youtube.com/watch?v=Il943QOvetY&t=1787s) (3m 05s)
 14. [Jeremy Haley](https://www.youtube.com/watch?v=Il943QOvetY&t=1991s) (3m 03s)
@@ -63,8 +63,8 @@ Public comment was dominated by the proposed [special events ordinance](https://
 
 **Public Hearing (`PH-3` / `B-3`: 315 West Huron Street PUD Rezoning)** ([start](https://www.youtube.com/watch?v=Il943QOvetY&t=2800s)) — 3 speakers:
 1. [Jeremy Haley](https://www.youtube.com/watch?v=Il943QOvetY&t=2835s) (0m 58s)
-2. [Luis Vasquez](https://www.youtube.com/watch?v=Il943QOvetY&t=2900s) (1m 33s)
-3. [Adam Driskell](https://www.youtube.com/watch?v=Il943QOvetY&t=3018s) (1m 23s)
+2. [Luis Vazquez](https://www.youtube.com/watch?v=Il943QOvetY&t=2900s) (1m 33s)
+3. [Adam Jaskiewicz](https://www.youtube.com/watch?v=Il943QOvetY&t=3018s) (1m 23s)
 
 **Public Hearing (`PH-4` / `B-4`: UDC Section 5.19 Bicycle and Vehicle Parking)** ([start](https://www.youtube.com/watch?v=Il943QOvetY&t=3131s)) — 0 speakers.
 
