@@ -28,9 +28,10 @@ projects: []
 youtube_id: "JdpE0o47D3k"
 ---
 
-Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?ID=1141278&GUID=AF5CC25D-96B1-49F9-8764-7F24381D0FFA). 
+Here's the [official meeting details](https://a2gov.legistar.com/MeetingDetail.aspx?ID=1141278&GUID=AF5CC25D-96B1-49F9-8764-7F24381D0FFA&Options=info%7C&Search=), the [agenda](https://a2gov.legistar.com/View.ashx?M=A&ID=1141278&GUID=AF5CC25D-96B1-49F9-8764-7F24381D0FFA), and the [YouTube video](https://www.youtube.com/watch?v=JdpE0o47D3k) of the meeting.
 
-Here's the [YouTube video](https://www.youtube.com/watch?v=JdpE0o47D3k) of the meeting.
+### Votes
+
 
 ### Public Comment
 

@@ -28,9 +28,8 @@ projects: []
 youtube_id: "guFi0K3e7CY"
 ---
 
-Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?ID=1141275&GUID=98D6185A-D2FF-4471-A990-3DAFACBD5496&Options=info|&Search=).
+Here's the [official meeting details](https://a2gov.legistar.com/MeetingDetail.aspx?ID=1141275&GUID=98D6185A-D2FF-4471-A990-3DAFACBD5496&Options=info%7C&Search=), the [agenda](https://a2gov.legistar.com/View.ashx?M=A&ID=1141275&GUID=98D6185A-D2FF-4471-A990-3DAFACBD5496), and the [YouTube video](https://www.youtube.com/watch?v=guFi0K3e7CY) of the meeting. , the [agenda](https://a2gov.legistar.com/View.ashx?M=A&ID=1141275&GUID=98D6185A-D2FF-4471-A990-3DAFACBD5496), and the [YouTube video](https://www.youtube.com/watch?v=guFi0K3e7CY) of the meeting..
 
-Here's the [YouTube video](https://www.youtube.com/watch?v=guFi0K3e7CY) of the meeting.
 
 There was a long, 34-item Consent Agenda at this meeting. Mayor Taylor recused himself from [CA-30](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6702376&GUID=E759F056-13F7-4678-9AAC-FE147E6D3FF3&Options=&Search=), an agreement with the Sam Bernstein Law Firm to pursue insulin pricing litigation, due to a conflict of interest. [CA-9](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6702495&GUID=3D3CACBD-3295-476D-9A9A-6FC3EB058FAE&Options=&Search=) was an agreement for an exclusive negotiating period for 4M to develop the long-blighted site at 415 W. Washington. CMs Eyer and Radina voted no, preferring a more traditional RFC process for the site. [CA-13](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6702366&GUID=C7B98D61-5B4A-48C1-9C5A-61A79C3C1791&Options=&Search=) was the renewal for the Spin scooter/e-bike contract. It was amended to shorten the term to 3mo instead of 1y with the city having an option to extend each quarter up to the original term.
 

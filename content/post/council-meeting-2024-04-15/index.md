@@ -28,9 +28,8 @@ projects: []
 youtube_id: "YefVgCvuTVk"
 ---
 
-Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?ID=1141236&GUID=45D6C613-7D4A-4BE7-9F06-667BDE2B91D2&Options=&Search=). 
+Here's the [official meeting details](https://a2gov.legistar.com/MeetingDetail.aspx?ID=1141236&GUID=45D6C613-7D4A-4BE7-9F06-667BDE2B91D2&Options=info%7C&Search=), the [agenda](https://a2gov.legistar.com/View.ashx?M=A&ID=1141236&GUID=45D6C613-7D4A-4BE7-9F06-667BDE2B91D2), and the [YouTube video](https://www.youtube.com/watch?v=YefVgCvuTVk) of the meeting. .
 
-Here's the [YouTube video](https://www.youtube.com/watch?v=YefVgCvuTVk) of the meeting.
 
 The evening kicks off with the Administrator's proposed 2025 [budget](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6610021&GUID=62199D56-014A-40F1-B207-370A3E9A32B5&Options=&Search=) presentation. 
 

@@ -28,9 +28,8 @@ projects: []
 youtube_id: "Dt3TsAPXKk0"
 ---
 
-Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?ID=1141231&GUID=181C1BAF-EFAE-4F78-9B9C-CA9142D298C7&Options=&Search=).
+Here's the [official meeting details](https://a2gov.legistar.com/MeetingDetail.aspx?ID=1141231&GUID=181C1BAF-EFAE-4F78-9B9C-CA9142D298C7&Options=info%7C&Search=), the [agenda](https://a2gov.legistar.com/View.ashx?M=A&ID=1141231&GUID=181C1BAF-EFAE-4F78-9B9C-CA9142D298C7), and the [YouTube video](https://www.youtube.com/watch?v=Dt3TsAPXKk0) of the meeting. .
 
-Here's the [YouTube video](https://www.youtube.com/watch?v=Dt3TsAPXKk0) of the meeting.
 
 The evening kicks off with a modest, 12-item consent agenda. Of note, [CA-2](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6495939&GUID=336BA872-01E5-4AF4-964E-EA0A6E303930&Options=&Search=), $534k for golf course equipment.
 

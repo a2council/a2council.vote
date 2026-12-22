@@ -28,9 +28,8 @@ projects: []
 youtube_id: "MWj5B5ZKGxY"
 ---
 
-Here's the [agenda](http://a2gov.legistar.com/MeetingDetail.aspx?ID=1141276&GUID=8A63AB9A-1230-422D-B976-3D95BE614497&Options=info%7c&Search=).
+Here's the [official meeting details](https://a2gov.legistar.com/MeetingDetail.aspx?ID=1141276&GUID=8A63AB9A-1230-422D-B976-3D95BE614497&Options=info%7C&Search=), the [agenda](https://a2gov.legistar.com/View.ashx?M=A&ID=1141276&GUID=8A63AB9A-1230-422D-B976-3D95BE614497), and the [YouTube video](https://www.youtube.com/watch?v=MWj5B5ZKGxY) of the meeting. , the [agenda](https://a2gov.legistar.com/View.ashx?M=A&ID=1141276&GUID=8A63AB9A-1230-422D-B976-3D95BE614497), and the [YouTube video].
 
-Here's the [YouTube video](https://www.youtube.com/watch?v=MWj5B5ZKGxY) of the meeting.
 
 There were 28 items on the consent agenda. [CA-5](http://a2gov.legistar.com/LegislationDetail.aspx?ID=6717071&GUID=C1ADDC71-22A3-408E-B890-FE22E57DB99E&Options=&Search=) was pulled for Jennifer Hall of the Housing Commission to [explain](https://www.youtube.com/live/MWj5B5ZKGxY?si=9Zc7Ug4ZkfldZjJ0&t=2024) the [changes](http://a2gov.legistar.com/View.ashx?M=F&ID=13008353&GUID=B1D47500-4EBF-4DD2-849F-6EF716A2B6EF) proposed to the Affordable Housing Fund. All consent agenda items were approved unanimously.
 

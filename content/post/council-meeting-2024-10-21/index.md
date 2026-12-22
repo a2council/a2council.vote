@@ -28,7 +28,7 @@ projects: []
 youtube_id: "7JjiJvF5JTM"
 ---
 
-Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=12832&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1) and the [YouTube video](https://www.youtube.com/watch?v=7JjiJvF5JTM) of the meeting. Councilmember Briggs was absent.
+Here's the [official meeting details](https://a2gov.legistar.com/MeetingDetail.aspx?ID=1141284&GUID=80596A69-98D4-407C-902D-4F0C8BFECDB7&Options=info%7C&Search=), the [agenda](https://a2gov.legistar.com/View.ashx?M=A&ID=1141284&GUID=80596A69-98D4-407C-902D-4F0C8BFECDB7), and the [YouTube video](https://www.youtube.com/watch?v=7JjiJvF5JTM) of the meeting. Councilmember Briggs was absent.
 
 The meeting opened with one introduction: an [Ann Arbor Area Transportation Authority (AAATA) Update](https://www.youtube.com/watch?v=7JjiJvF5JTM&t=169s) (`INT-1`) from TheRide CEO Matt Carpenter. Council went on to pass a 6-item consent agenda (`CA-1`–`CA-6`), adopt six ordinances on second reading (`B-1`–`B-6`, including UDC height exceptions/stormwater/finished grade updates and non-discrimination and code citation amendments), approve a fire prevention ordinance on first reading (`C-1`), and pass three resolutions (`DC-1`–`DC-3`) before recessing into closed session.
 

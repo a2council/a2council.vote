@@ -28,9 +28,8 @@ projects: []
 youtube_id: "fTdLRSb3lT8"
 ---
 
-Here's the [agenda](https://a2gov.legistar.com/MeetingDetail.aspx?ID=1147230&GUID=F5664319-5B18-4098-8D6E-2D30B9FEF8B8&Options=&Search=). 
+Here's the [official meeting details](https://a2gov.legistar.com/MeetingDetail.aspx?ID=1147230&GUID=F5664319-5B18-4098-8D6E-2D30B9FEF8B8&Options=info%7C&Search=), the [agenda](https://a2gov.legistar.com/View.ashx?M=A&ID=1147230&GUID=F5664319-5B18-4098-8D6E-2D30B9FEF8B8), and the [YouTube video](https://www.youtube.com/watch?v=fTdLRSb3lT8) of the meeting. .
 
-Here's the [YouTube video](https://www.youtube.com/watch?v=fTdLRSb3lT8) of the meeting.
 
 The evening kicks off with an 8-item consent agenda. [CA-1](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6476018&GUID=077D4167-842E-449B-9407-4BED3D5D4B7B&Options=&Search=) is the street closure for the Shamrocks & Shenanigans Run. Elsewhere in the consent agenda we have [CA-7](https://a2gov.legistar.com/LegislationDetail.aspx?ID=6476046&GUID=76563B3C-0930-4AC4-B8B6-356C8174A018&Options=&Search=), the development agreement for the affordable housing project going in at 121 Catherine. 
 
