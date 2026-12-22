@@ -44,7 +44,7 @@ A short, holiday-season meeting: after the [AAATA/TheRide update on bus rapid tr
 2. [Jenny Gennick](https://www.youtube.com/watch?v=Yp-r9WeYzxA&t=1033s) (1m 52s)
 3. [Dominykas Siaudvytis](https://www.youtube.com/watch?v=Yp-r9WeYzxA&t=1163s) (2m 22s)
 4. [Jeremy Hailey (Ypsilanti Township)](https://www.youtube.com/watch?v=Yp-r9WeYzxA&t=1325s) (2m 49s)
-5. [Blaine Coleman](https://www.youtube.com/watch?v=Yp-r9WeYzxA&t=1511s) (2m 55s)
+5. [Blaine Coleman](https://www.youtube.com/watch?v=Yp-r9WeYzxA&t=1502s) (3m 03s)
 6. [Kathy Griswold](https://www.youtube.com/watch?v=Yp-r9WeYzxA&t=1699s) (2m 59s)
 
 ### Votes
