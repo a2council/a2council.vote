@@ -25,6 +25,7 @@ image:
 #   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
 #   Otherwise, set `projects = []`.
 projects: []
+youtube_id: "Jn1r_evSLd0"
 ---
 
 Here's the [YouTube video](https://www.youtube.com/watch?v=Jn1r_evSLd0) of the meeting.
